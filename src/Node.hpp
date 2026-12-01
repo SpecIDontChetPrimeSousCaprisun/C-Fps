@@ -11,6 +11,8 @@ public:
     Node(Node* parent);
     virtual ~Node();
 
+    static glm::mat4 rotAroundPoint(float rad, glm::vec3 point, glm::vec3 axis);
+
     Node* getParent();
     std::vector<Node*> getChildren();
     void setParent(Node* parent);

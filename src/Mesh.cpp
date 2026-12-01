@@ -66,13 +66,6 @@ void Mesh::draw() {
     glBindVertexArray(0);
 }
 
-glm::mat4 rotAroundPoint(float rad, const glm::vec3& point, const glm::vec3& axis) {
-    auto t1 = glm::translate(glm::mat4(1),-point);
-    auto r = glm::rotate(glm::mat4(1),rad,axis);
-    auto t2 = glm::translate(glm::mat4(1),point);
-    return t2 * r * t1;
-}
-
 void Mesh::sendMatrix() {
     glm::mat4 model = glm::mat4(1.0f);
 
@@ -82,19 +75,13 @@ void Mesh::sendMatrix() {
 	glm::vec3(0.0f, 1.0f, 0.0f)
     );
 
-    glm::vec4 worldPos = glm::vec4(getWorldPosition(), 1.0f);
+    glm::vec3 worldPos = getWorldPosition();
     glm::vec3 worldRotation = getWorldRotation();
 
-    if (getParent()->getParent()) {
-	worldPos = rotAroundPoint(glm::radians(getParent()->getParent()->getWorldRotation().x), getParent()->getParent()->getWorldPosition(), glm::vec3(1.0f, 0.0f, 0.0f)) * worldPos;
-	worldPos = rotAroundPoint(glm::radians(-getParent()->getParent()->getWorldRotation().y), getParent()->getParent()->getWorldPosition(), glm::vec3(0.0f, 1.0f, 0.0f)) * worldPos;
-	worldPos = rotAroundPoint(glm::radians(getParent()->getParent()->getWorldRotation().z), getParent()->getParent()->getWorldPosition(), glm::vec3(0.0f, 0.0f, 1.0f)) * worldPos;
-    }
-
     model = glm::translate(model, glm::vec3(worldPos));
-    /*model = glm::rotate(model, glm::radians(worldRotation.x), glm::vec3(1.0f, 0.0f, 0.0f));
+    model = glm::rotate(model, glm::radians(worldRotation.x), glm::vec3(1.0f, 0.0f, 0.0f));
     model = glm::rotate(model, glm::radians(worldRotation.y), glm::vec3(0.0f, 1.0f, 0.0f));
-    model = glm::rotate(model, glm::radians(worldRotation.z), glm::vec3(0.0f, 0.0f, 1.0f));*/
+    model = glm::rotate(model, glm::radians(worldRotation.z), glm::vec3(0.0f, 0.0f, 1.0f));
     model = glm::scale(model, size);
 
     glm::mat4 projection = glm::perspective(
