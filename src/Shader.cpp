@@ -87,6 +87,8 @@ void Shader::setMaterial(std::string name, Material material) {
     setInt(name + ".diffuse", 0);
     setInt(name + ".specular", 1);
     setFloat(name + ".shininess", material.shininess);
+    setBool(name + ".useColor", material.useColor);
+    setVec3(name + ".color", material.color);
 }
 
 void Shader::setDirLight(std::string name, DirLight light) {

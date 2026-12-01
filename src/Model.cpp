@@ -66,7 +66,6 @@ Model::Model(std::string path) : Node() {
 	    indices.push_back(static_cast<unsigned int>(vertices.size() - 1));
 	}
 
-	std::cout << fullTexPath << "\n";
 	new Mesh(this, vertices, indices, fullTexPath);
     }
 

@@ -9,6 +9,8 @@ struct Material {
     sampler2D diffuse;
     sampler2D specular;
     float shininess;
+    bool useColor;
+    vec3 color;
 };
 
 struct DirLight {
@@ -31,10 +33,19 @@ vec3 CalcDirLight(DirLight light, vec3 normal, vec3 viewDir) {
     vec3 reflectDir = reflect(-lightDir, normal);
     float spec = pow(max(dot(viewDir, reflectDir), 0.0), material.shininess);
     // combine results
-    vec3 ambient  = light.ambient  * vec3(texture(material.diffuse, TexCoords));
-    vec3 diffuse  = light.diffuse  * diff * vec3(texture(material.diffuse, TexCoords));
-    vec3 specular = light.specular * spec * vec3(texture(material.specular, TexCoords));
-    return (ambient + diffuse + specular);
+    if (material.useColor) {
+	vec3 ambient  = light.ambient  * material.color;
+	vec3 diffuse  = light.diffuse  * diff * material.color;
+	vec3 specular = light.specular * spec * material.color;
+
+	return (ambient + diffuse + specular);
+    } else {
+	vec3 ambient  = light.ambient  * vec3(texture(material.diffuse, TexCoords));
+	vec3 diffuse  = light.diffuse  * diff * vec3(texture(material.diffuse, TexCoords));
+	vec3 specular = light.specular * spec * vec3(texture(material.specular, TexCoords));
+
+	return (ambient + diffuse + specular);
+    }
 }
 
 void main() {

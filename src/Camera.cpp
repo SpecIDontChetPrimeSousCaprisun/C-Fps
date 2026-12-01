@@ -2,8 +2,7 @@
 #include "Window.hpp"
 
 Camera::Camera() : Node() {
-    rotation.y = -90.0f;
-    position.z = 10.0f;
+    rotation.y = 270.0f;
 }
 
 void Camera::update() {
@@ -33,13 +32,17 @@ void Camera::update() {
 
     updateWorldCoordinates();
     glm::vec3 worldRot = getWorldRotation();    
+
+    float yaw   = glm::radians(worldRot.y);
+    float pitch = glm::radians(worldRot.x);
+
     glm::vec3 dir;
-    dir.x = cos(glm::radians(worldRot.y)) * cos(glm::radians(worldRot.x));
-    dir.y = sin(glm::radians(worldRot.x));
-    dir.z = sin(glm::radians(worldRot.y)) * cos(glm::radians(worldRot.x));
+    dir.x =  cos(pitch) * sin(yaw);
+    dir.y =  sin(pitch);
+    dir.z = -cos(pitch) * cos(yaw);
 
     forward = glm::normalize(dir);
-    right = glm::normalize(glm::cross(glm::normalize(dir), glm::vec3(0.0f, 1.0f, 0.0f)));
+    right = normalize(cross(forward, glm::vec3(0.0f, 1.0f, 0.0f)));
 
     if (glfwGetKey(Window::window, GLFW_KEY_W) == GLFW_PRESS) {
 	position += forward * (speed * (float)Window::dt);

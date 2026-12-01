@@ -8,7 +8,7 @@ Texture::Texture() {
     glGenTextures(1, &id);    
 }
 
-void Texture::gen(std::string path) {
+bool Texture::gen(std::string path) {
     unsigned char *data = stbi_load(path.c_str(), &width, &height, &nrChannels, 0);
     
     glBindTexture(GL_TEXTURE_2D, id);
@@ -22,7 +22,9 @@ void Texture::gen(std::string path) {
 	glGenerateMipmap(GL_TEXTURE_2D);
     } else {
 	std::cout << "Failed to load texture with path: " << path << "\n";
+	return false;
     }
 
     stbi_image_free(data);
+    return true;
 }
