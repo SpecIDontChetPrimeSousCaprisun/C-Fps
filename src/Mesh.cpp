@@ -76,7 +76,6 @@ void Mesh::sendMatrix() {
     );
 
     glm::vec3 worldPos = getWorldPosition();
-    glm::vec3 worldRotation = getWorldRotation();
 
     model = glm::translate(model, glm::vec3(worldPos));
     model *= glm::mat4_cast(getWorldRotationQ());
