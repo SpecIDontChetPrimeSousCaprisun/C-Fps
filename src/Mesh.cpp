@@ -79,9 +79,7 @@ void Mesh::sendMatrix() {
     glm::vec3 worldRotation = getWorldRotation();
 
     model = glm::translate(model, glm::vec3(worldPos));
-    model = glm::rotate(model, glm::radians(worldRotation.x), glm::vec3(1.0f, 0.0f, 0.0f));
-    model = glm::rotate(model, glm::radians(worldRotation.y), glm::vec3(0.0f, 1.0f, 0.0f));
-    model = glm::rotate(model, glm::radians(worldRotation.z), glm::vec3(0.0f, 0.0f, 1.0f));
+    model *= glm::mat4_cast(getWorldRotationQ());
     model = glm::scale(model, size);
 
     glm::mat4 projection = glm::perspective(

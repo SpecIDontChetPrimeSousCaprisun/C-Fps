@@ -22,6 +22,9 @@ public:
     void setWorldPosition(glm::vec3 pos);
     glm::vec3 getWorldPosition();
     glm::vec3 getWorldRotation();
+    glm::vec3 getForward();
+    glm::quat localQuat();
+    glm::quat getWorldRotationQ();
 
     glm::vec3 position = glm::vec3(0.0f, 0.0f, 0.0f);
     glm::vec3 size = glm::vec3(1.0f, 1.0f, 1.0f);
@@ -41,5 +44,5 @@ private:
 
     std::vector<Node*> children;
     glm::vec3 worldPosition;
-    glm::vec3 worldRotation;
+    glm::quat worldRotationQ = glm::quat(1, 0, 0, 0);
 };

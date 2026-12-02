@@ -10,7 +10,7 @@ class Material {
 public:
     Texture diffuse;
     Texture specular;
-    glm::vec3 color = glm::vec3(200, 200, 200);
+    glm::vec3 color = glm::vec3(100, 100, 100);
     bool useColor = false;
     float shininess = 32.0f;
 };

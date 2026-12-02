@@ -24,24 +24,15 @@ void Camera::update() {
     yoffset *= sensitivity;
 
     // yaw / pitch
-    rotation.y += xoffset;
+    rotation.y -= xoffset;
     rotation.x += yoffset;
 
     if (rotation.x > 89.0f) rotation.x = 89.0f;
     if (rotation.x < -89.0f) rotation.x = -89.0f;
 
     updateWorldCoordinates();
-    glm::vec3 worldRot = getWorldRotation();    
 
-    float yaw   = glm::radians(worldRot.y);
-    float pitch = glm::radians(worldRot.x);
-
-    glm::vec3 dir;
-    dir.x =  cos(pitch) * sin(yaw);
-    dir.y =  sin(pitch);
-    dir.z = -cos(pitch) * cos(yaw);
-
-    forward = glm::normalize(dir);
+    forward = getForward();
     right = normalize(cross(forward, glm::vec3(0.0f, 1.0f, 0.0f)));
 
     if (glfwGetKey(Window::window, GLFW_KEY_W) == GLFW_PRESS) {

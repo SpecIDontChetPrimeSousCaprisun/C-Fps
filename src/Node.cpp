@@ -68,7 +68,11 @@ glm::vec3 Node::getWorldPosition() {
 }
 
 glm::vec3 Node::getWorldRotation() {
-    return worldRotation;
+    return glm::degrees(glm::eulerAngles(worldRotationQ));
+}
+
+glm::quat Node::getWorldRotationQ() {
+    return worldRotationQ; 
 }
 
 void Node::preUpdate() {
@@ -88,26 +92,32 @@ glm::mat4 Node::rotAroundPoint(float rad, glm::vec3 point, glm::vec3 axis) {
     return t2 * r * t1;
 }
 
+glm::quat Node::localQuat() {
+    glm::quat qYaw   = glm::angleAxis(glm::radians(rotation.y), glm::vec3(0,1,0));
+    glm::quat qPitch = glm::angleAxis(glm::radians(rotation.x), glm::vec3(1,0,0));
+    glm::quat qRoll  = glm::angleAxis(glm::radians(rotation.z), glm::vec3(0,0,1));
+    return qYaw * qPitch * qRoll;   // roll last, usually 0
+}
+
 void Node::updateWorldCoordinates() {
     if (!parent) { 
 	worldPosition = position;
-	worldRotation = rotation;
+	worldRotationQ = localQuat();
 
 	return;
     }
 
-    glm::vec4 worldPos = glm::vec4(position + parent->getWorldPosition(), 1.0f);
-
-    worldPos = rotAroundPoint(glm::radians(getParent()->getWorldRotation().x), getParent()->getWorldPosition(), glm::vec3(1.0f, 0.0f, 0.0f)) * worldPos;
-    worldPos = rotAroundPoint(glm::radians(-getParent()->getWorldRotation().y), getParent()->getWorldPosition(), glm::vec3(0.0f, 1.0f, 0.0f)) * worldPos;
-    worldPos = rotAroundPoint(glm::radians(getParent()->getWorldRotation().z), getParent()->getWorldPosition(), glm::vec3(0.0f, 0.0f, 1.0f)) * worldPos;
-
-    worldPosition = glm::vec3(worldPos);
-    worldRotation = rotation;
+    glm::quat pq = parent->getWorldRotationQ();
+    worldPosition = parent->getWorldPosition() + pq * position;
+    worldRotationQ = pq * localQuat();
 }
 
 void Node::setWorldPosition(glm::vec3 pos) {
     glm::vec3 offset = pos - parent->getWorldPosition();
 
     position += offset;
+}
+
+glm::vec3 Node::getForward() {
+    return glm::normalize(worldRotationQ * glm::vec3(0, 0, -1));
 }

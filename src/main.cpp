@@ -11,7 +11,7 @@ int main() {
     gun->position.z = -5.0f;
     gun->position.x = 2.0f;
     gun->position.y = -1.0f;
-    //gun->rotation.y = 90.0f;
+    gun->rotation.y = 270.0f;
 
     Model* ground = new Model("models/Ground.obj");
     ground->position.y = -10.0f;
