@@ -5,13 +5,15 @@
 #include "Shader.hpp"
 #include "Material.hpp"
 
-class Mesh : Node {
+class Mesh : public Node {
 public:
     Mesh(Node* parent, std::vector<Vertex> vertices, std::vector<unsigned int> indices, std::string texPath);
 
     static void init();
 
     static Shader* shader;
+
+    std::vector<Vertex> getVertices();
 protected:
     void update() override;
     void draw() override;

@@ -121,3 +121,14 @@ void Node::setWorldPosition(glm::vec3 pos) {
 glm::vec3 Node::getForward() {
     return glm::normalize(worldRotationQ * glm::vec3(0, 0, -1));
 }
+
+glm::mat4 Node::getWorldMatrix() {
+    glm::mat4 model(1.0f);
+    glm::vec3 worldPos = getWorldPosition();
+
+    model = glm::translate(model, glm::vec3(worldPos));
+    model *= glm::mat4_cast(getWorldRotationQ());
+    model = glm::scale(model, size);
+
+    return model;
+}

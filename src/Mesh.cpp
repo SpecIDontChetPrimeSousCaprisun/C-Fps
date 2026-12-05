@@ -3,6 +3,7 @@
 
 #include "Mesh.hpp"
 #include "Window.hpp"
+#include "OBB.hpp"
 
 Shader* Mesh::shader;
 
@@ -49,7 +50,9 @@ Mesh::Mesh(
 }
 
 void Mesh::update() {
+    OBB* obb = new OBB(this);
 
+    delete obb;
 }
 
 void Mesh::draw() {
@@ -67,19 +70,13 @@ void Mesh::draw() {
 }
 
 void Mesh::sendMatrix() {
-    glm::mat4 model = glm::mat4(1.0f);
+    glm::mat4 model = getWorldMatrix();
 
     glm::mat4 view = glm::lookAt(
 	Window::camera->getWorldPosition(),
 	Window::camera->getWorldPosition() + Window::camera->forward,
 	glm::vec3(0.0f, 1.0f, 0.0f)
     );
-
-    glm::vec3 worldPos = getWorldPosition();
-
-    model = glm::translate(model, glm::vec3(worldPos));
-    model *= glm::mat4_cast(getWorldRotationQ());
-    model = glm::scale(model, size);
 
     glm::mat4 projection = glm::perspective(
 	glm::radians(70.0f),
@@ -91,4 +88,8 @@ void Mesh::sendMatrix() {
     shader->setMatrix("model", model);
     shader->setMatrix("view", view);
     shader->setMatrix("projection", projection);
+}
+
+std::vector<Vertex> Mesh::getVertices() {
+    return vertices;
 }

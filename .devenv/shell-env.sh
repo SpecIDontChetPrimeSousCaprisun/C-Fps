@@ -2,96 +2,91 @@ PATH=${PATH:-}
 nix_saved_PATH="$PATH"
 XDG_DATA_DIRS=${XDG_DATA_DIRS:-}
 nix_saved_XDG_DATA_DIRS="$XDG_DATA_DIRS"
-doInstallCheck=''
-export doInstallCheck
-DEVENV_TASK_FILE='/nix/store/rjpqdkw7wa9ki10r3c397cslg1wqz4jg-tasks.json'
-export DEVENV_TASK_FILE
-depsHostHost=''
-export depsHostHost
-NIX_HARDENING_ENABLE='bindnow format fortify fortify3 libcxxhardeningfast pic relro stackclashprotection stackprotector strictflexarrays1 strictoverflow zerocallusedregs'
-export NIX_HARDENING_ENABLE
-pkg='/nix/store/ii6p6kc1brz3vycqg88q4zb4xd2dmqwp-gcc-wrapper-16.2.0'
-PKG_CONFIG='pkg-config'
-export PKG_CONFIG
-MACHTYPE='x86_64-pc-linux-gnu'
-name='devenv-shell-env'
-export name
-outputBin='out'
-system='x86_64-linux'
-export system
-SOURCE_DATE_EPOCH='315532800'
-export SOURCE_DATE_EPOCH
-nativeBuildInputs='/nix/store/07pismcxcb118acfjxq9kkiqvbrkry43-bash-interactive-5.3p20-dev /nix/store/k2jxjvfh80wzdw0r11rybb7vcmiccwyy-clang-tools-21.1.8 /nix/store/9xdayymn5yh1c98hg12d13d3ir0sxd4x-cmake-4.4.4 /nix/store/i06k0vff51bd0w1drji9jm70ilgp5qja-ccls-0.20250815.1 /nix/store/qmgkff2y21flgnvzhmq95hsh1b2a81g5-glfw-3.4-dev /nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2 /nix/store/116jyy1j92hh36f1qpggp13f9cbhq0l9-libx11-1.8.14-dev /nix/store/9zvbir9x39wgxzpp8k6sw9rzqv54z1mz-libxrandr-1.5.5-dev /nix/store/l2pzrx43a8ccn9nhvmynd280g0saskk0-libxi-1.8.4-dev /nix/store/65nx2bp96aplylvq0bmrr38xqlcd883f-libxxf86vm-1.1.7-dev /nix/store/04w65w967q2ml4zfibkmqyw23klbv8md-libxcursor-1.2.3-dev /nix/store/ngba5y3mf7w6xfjbxalfxg3wh0j79h65-assimp-6.0.5-dev /nix/store/qmgkff2y21flgnvzhmq95hsh1b2a81g5-glfw-3.4-dev /nix/store/xjvnndnlp58385j5wvb55xzfyvh8zdmp-clang-wrapper-21.1.8 /nix/store/xjvnndnlp58385j5wvb55xzfyvh8zdmp-clang-wrapper-21.1.8 /nix/store/wmjr8nfd1hrwdfvqd5msj7lc677vcxxq-x86_64-w64-mingw32-clang-wrapper-21.1.8 /nix/store/mhq8zg6nwlv2fjhqac0ikvl9f541irp3-pkg-config-wrapper-0.29.2'
-export nativeBuildInputs
-DEVENV_TASKS=''
-export DEVENV_TASKS
-NIX_CC_WRAPPER_TARGET_HOST_x86_64_unknown_linux_gnu='1'
-export NIX_CC_WRAPPER_TARGET_HOST_x86_64_unknown_linux_gnu
-STRIP='strip'
-export STRIP
-iframework_seen=''
-NIX_ENFORCE_NO_NATIVE='1'
-export NIX_ENFORCE_NO_NATIVE
-XDG_DATA_DIRS='/nix/store/lfm00fnq66xfgbn099vqckabyl5jllz6-bash-interactive-5.3p20/share:/nix/store/9xdayymn5yh1c98hg12d13d3ir0sxd4x-cmake-4.4.4/share:/nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/share:/nix/store/vmk9saz7p9k5g94k6387qyfy4w1gl45c-xorgproto-2025.1/share:/nix/store/nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14/share:/nix/store/s50a95k9yig5a9y1v014yg47kj0cy638-libxrandr-1.5.5/share:/nix/store/1vf3gs73myaha9a90w4s29z0v0vprs5w-libxau-1.0.12/share:/nix/store/hhp85inw9g37xmgqny2ii4bdrfy06fwj-libxfixes-6.0.2/share:/nix/store/hnc70ljl3bkjd21979s3r5pqwn8kar3q-libxxf86vm-1.1.7/share:/nix/store/r3j78xcnqf1jl46gj7jj3bdvijyk0nvv-libxcursor-1.2.3/share:/nix/store/mhq8zg6nwlv2fjhqac0ikvl9f541irp3-pkg-config-wrapper-0.29.2/share:/nix/store/61x24n3w879ayzpcjzijqsg1pc2lvavy-patchelf-0.15.2/share'
-export XDG_DATA_DIRS
-IN_NIX_SHELL='impure'
-export IN_NIX_SHELL
-RC='x86_64-w64-mingw32-windres'
-export RC
-DEVENV_STATE='/home/chevre/Coding/fps/.devenv/state'
-export DEVENV_STATE
-__structuredAttrs=''
-export __structuredAttrs
-cmakeFlags=''
-export cmakeFlags
-configureFlags=''
-export configureFlags
-STRINGS='strings'
-export STRINGS
-mesonFlags=''
-export mesonFlags
-declare -a postHooks=('makeCmakeFindLibs' )
-configurePhase='cmakeConfigurePhase'
-PS4='+ '
-dontAddDisableDepTrack='1'
-export dontAddDisableDepTrack
-NIX_STORE='/nix/store'
-export NIX_STORE
-declare -a envHostHostHooks=('addCMakeParams' 'ccWrapper_addCVars' 'bintoolsWrapper_addLDVars' 'ccWrapper_addCVars' 'bintoolsWrapper_addLDVars' 'pkgConfigWrapper_addPkgConfigPath' 'ccWrapper_addCVars' 'bintoolsWrapper_addLDVars' )
-CC='gcc'
-export CC
-NIX_BUILD_CORES='4'
-export NIX_BUILD_CORES
-depsBuildBuildPropagated=''
-export depsBuildBuildPropagated
-depsTargetTargetPropagated=''
-export depsTargetTargetPropagated
-CXX='g++'
-export CXX
-outputDevdoc='REMOVE'
-outputMan='out'
+IFS=' 	
+'
+declare -a envTargetTargetHooks=()
 patches=''
 export patches
-declare -a propagatedTargetDepFiles=('propagated-target-target-deps' )
+DEVENV_DOTFILE='/home/chevre/Coding/fps/.devenv'
+export DEVENV_DOTFILE
+WINDRES='x86_64-w64-mingw32-windres'
+export WINDRES
+XDG_DATA_DIRS='/nix/store/lfm00fnq66xfgbn099vqckabyl5jllz6-bash-interactive-5.3p20/share:/nix/store/9xdayymn5yh1c98hg12d13d3ir0sxd4x-cmake-4.4.4/share:/nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/share:/nix/store/vmk9saz7p9k5g94k6387qyfy4w1gl45c-xorgproto-2025.1/share:/nix/store/nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14/share:/nix/store/s50a95k9yig5a9y1v014yg47kj0cy638-libxrandr-1.5.5/share:/nix/store/1vf3gs73myaha9a90w4s29z0v0vprs5w-libxau-1.0.12/share:/nix/store/hhp85inw9g37xmgqny2ii4bdrfy06fwj-libxfixes-6.0.2/share:/nix/store/hnc70ljl3bkjd21979s3r5pqwn8kar3q-libxxf86vm-1.1.7/share:/nix/store/r3j78xcnqf1jl46gj7jj3bdvijyk0nvv-libxcursor-1.2.3/share:/nix/store/mhq8zg6nwlv2fjhqac0ikvl9f541irp3-pkg-config-wrapper-0.29.2/share:/nix/store/61x24n3w879ayzpcjzijqsg1pc2lvavy-patchelf-0.15.2/share'
+export XDG_DATA_DIRS
+depsHostHost=''
+export depsHostHost
+nativeBuildInputs='/nix/store/07pismcxcb118acfjxq9kkiqvbrkry43-bash-interactive-5.3p20-dev /nix/store/k2jxjvfh80wzdw0r11rybb7vcmiccwyy-clang-tools-21.1.8 /nix/store/9xdayymn5yh1c98hg12d13d3ir0sxd4x-cmake-4.4.4 /nix/store/i06k0vff51bd0w1drji9jm70ilgp5qja-ccls-0.20250815.1 /nix/store/qmgkff2y21flgnvzhmq95hsh1b2a81g5-glfw-3.4-dev /nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2 /nix/store/116jyy1j92hh36f1qpggp13f9cbhq0l9-libx11-1.8.14-dev /nix/store/9zvbir9x39wgxzpp8k6sw9rzqv54z1mz-libxrandr-1.5.5-dev /nix/store/l2pzrx43a8ccn9nhvmynd280g0saskk0-libxi-1.8.4-dev /nix/store/65nx2bp96aplylvq0bmrr38xqlcd883f-libxxf86vm-1.1.7-dev /nix/store/04w65w967q2ml4zfibkmqyw23klbv8md-libxcursor-1.2.3-dev /nix/store/ngba5y3mf7w6xfjbxalfxg3wh0j79h65-assimp-6.0.5-dev /nix/store/qmgkff2y21flgnvzhmq95hsh1b2a81g5-glfw-3.4-dev /nix/store/xjvnndnlp58385j5wvb55xzfyvh8zdmp-clang-wrapper-21.1.8 /nix/store/xjvnndnlp58385j5wvb55xzfyvh8zdmp-clang-wrapper-21.1.8 /nix/store/wmjr8nfd1hrwdfvqd5msj7lc677vcxxq-x86_64-w64-mingw32-clang-wrapper-21.1.8 /nix/store/mhq8zg6nwlv2fjhqac0ikvl9f541irp3-pkg-config-wrapper-0.29.2'
+export nativeBuildInputs
+NIX_LDFLAGS='-rpath /nix/store/hj6jnq9ba93x0myawwijjapyiisnji6j-devenv-shell-env/lib  -L/nix/store/k2jxjvfh80wzdw0r11rybb7vcmiccwyy-clang-tools-21.1.8/lib -L/nix/store/k2jxjvfh80wzdw0r11rybb7vcmiccwyy-clang-tools-21.1.8/lib -L/nix/store/k2jxjvfh80wzdw0r11rybb7vcmiccwyy-clang-tools-21.1.8/lib -L/nix/store/j6crvk2m147s1wp0gs26iyqm26srchxz-libglvnd-1.7.0/lib -L/nix/store/j6crvk2m147s1wp0gs26iyqm26srchxz-libglvnd-1.7.0/lib -L/nix/store/j6crvk2m147s1wp0gs26iyqm26srchxz-libglvnd-1.7.0/lib -L/nix/store/l1dc43vyhg99zdwwyb988vkizbm71v42-glfw-3.4/lib -L/nix/store/l1dc43vyhg99zdwwyb988vkizbm71v42-glfw-3.4/lib -L/nix/store/l1dc43vyhg99zdwwyb988vkizbm71v42-glfw-3.4/lib -L/nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/lib -L/nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/lib -L/nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/lib -L/nix/store/nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14/lib -L/nix/store/nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14/lib -L/nix/store/nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14/lib -L/nix/store/rqq907s6kn0d7b2n737c5v6qqgbp5p8x-libxrender-0.9.13/lib -L/nix/store/rqq907s6kn0d7b2n737c5v6qqgbp5p8x-libxrender-0.9.13/lib -L/nix/store/rqq907s6kn0d7b2n737c5v6qqgbp5p8x-libxrender-0.9.13/lib -L/nix/store/s50a95k9yig5a9y1v014yg47kj0cy638-libxrandr-1.5.5/lib -L/nix/store/s50a95k9yig5a9y1v014yg47kj0cy638-libxrandr-1.5.5/lib -L/nix/store/s50a95k9yig5a9y1v014yg47kj0cy638-libxrandr-1.5.5/lib -L/nix/store/1vf3gs73myaha9a90w4s29z0v0vprs5w-libxau-1.0.12/lib -L/nix/store/1vf3gs73myaha9a90w4s29z0v0vprs5w-libxau-1.0.12/lib -L/nix/store/1vf3gs73myaha9a90w4s29z0v0vprs5w-libxau-1.0.12/lib -L/nix/store/ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7/lib -L/nix/store/ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7/lib -L/nix/store/ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7/lib -L/nix/store/hhp85inw9g37xmgqny2ii4bdrfy06fwj-libxfixes-6.0.2/lib -L/nix/store/hhp85inw9g37xmgqny2ii4bdrfy06fwj-libxfixes-6.0.2/lib -L/nix/store/hhp85inw9g37xmgqny2ii4bdrfy06fwj-libxfixes-6.0.2/lib -L/nix/store/cyhr3klhvaggc0bcqqb67b25ly33bgfg-libxi-1.8.4/lib -L/nix/store/cyhr3klhvaggc0bcqqb67b25ly33bgfg-libxi-1.8.4/lib -L/nix/store/cyhr3klhvaggc0bcqqb67b25ly33bgfg-libxi-1.8.4/lib -L/nix/store/hnc70ljl3bkjd21979s3r5pqwn8kar3q-libxxf86vm-1.1.7/lib -L/nix/store/hnc70ljl3bkjd21979s3r5pqwn8kar3q-libxxf86vm-1.1.7/lib -L/nix/store/hnc70ljl3bkjd21979s3r5pqwn8kar3q-libxxf86vm-1.1.7/lib -L/nix/store/r3j78xcnqf1jl46gj7jj3bdvijyk0nvv-libxcursor-1.2.3/lib -L/nix/store/r3j78xcnqf1jl46gj7jj3bdvijyk0nvv-libxcursor-1.2.3/lib -L/nix/store/r3j78xcnqf1jl46gj7jj3bdvijyk0nvv-libxcursor-1.2.3/lib -L/nix/store/d6wpywxzwl84ziibxb918lfiqq2qad6z-assimp-6.0.5-lib/lib -L/nix/store/d6wpywxzwl84ziibxb918lfiqq2qad6z-assimp-6.0.5-lib/lib -L/nix/store/d6wpywxzwl84ziibxb918lfiqq2qad6z-assimp-6.0.5-lib/lib -L/nix/store/k2jxjvfh80wzdw0r11rybb7vcmiccwyy-clang-tools-21.1.8/lib -L/nix/store/k2jxjvfh80wzdw0r11rybb7vcmiccwyy-clang-tools-21.1.8/lib -L/nix/store/k2jxjvfh80wzdw0r11rybb7vcmiccwyy-clang-tools-21.1.8/lib -L/nix/store/j6crvk2m147s1wp0gs26iyqm26srchxz-libglvnd-1.7.0/lib -L/nix/store/j6crvk2m147s1wp0gs26iyqm26srchxz-libglvnd-1.7.0/lib -L/nix/store/j6crvk2m147s1wp0gs26iyqm26srchxz-libglvnd-1.7.0/lib -L/nix/store/l1dc43vyhg99zdwwyb988vkizbm71v42-glfw-3.4/lib -L/nix/store/l1dc43vyhg99zdwwyb988vkizbm71v42-glfw-3.4/lib -L/nix/store/l1dc43vyhg99zdwwyb988vkizbm71v42-glfw-3.4/lib -L/nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/lib -L/nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/lib -L/nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/lib -L/nix/store/nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14/lib -L/nix/store/nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14/lib -L/nix/store/nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14/lib -L/nix/store/rqq907s6kn0d7b2n737c5v6qqgbp5p8x-libxrender-0.9.13/lib -L/nix/store/rqq907s6kn0d7b2n737c5v6qqgbp5p8x-libxrender-0.9.13/lib -L/nix/store/rqq907s6kn0d7b2n737c5v6qqgbp5p8x-libxrender-0.9.13/lib -L/nix/store/s50a95k9yig5a9y1v014yg47kj0cy638-libxrandr-1.5.5/lib -L/nix/store/s50a95k9yig5a9y1v014yg47kj0cy638-libxrandr-1.5.5/lib -L/nix/store/s50a95k9yig5a9y1v014yg47kj0cy638-libxrandr-1.5.5/lib -L/nix/store/1vf3gs73myaha9a90w4s29z0v0vprs5w-libxau-1.0.12/lib -L/nix/store/1vf3gs73myaha9a90w4s29z0v0vprs5w-libxau-1.0.12/lib -L/nix/store/1vf3gs73myaha9a90w4s29z0v0vprs5w-libxau-1.0.12/lib -L/nix/store/ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7/lib -L/nix/store/ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7/lib -L/nix/store/ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7/lib -L/nix/store/hhp85inw9g37xmgqny2ii4bdrfy06fwj-libxfixes-6.0.2/lib -L/nix/store/hhp85inw9g37xmgqny2ii4bdrfy06fwj-libxfixes-6.0.2/lib -L/nix/store/hhp85inw9g37xmgqny2ii4bdrfy06fwj-libxfixes-6.0.2/lib -L/nix/store/cyhr3klhvaggc0bcqqb67b25ly33bgfg-libxi-1.8.4/lib -L/nix/store/cyhr3klhvaggc0bcqqb67b25ly33bgfg-libxi-1.8.4/lib -L/nix/store/cyhr3klhvaggc0bcqqb67b25ly33bgfg-libxi-1.8.4/lib -L/nix/store/hnc70ljl3bkjd21979s3r5pqwn8kar3q-libxxf86vm-1.1.7/lib -L/nix/store/hnc70ljl3bkjd21979s3r5pqwn8kar3q-libxxf86vm-1.1.7/lib -L/nix/store/hnc70ljl3bkjd21979s3r5pqwn8kar3q-libxxf86vm-1.1.7/lib -L/nix/store/r3j78xcnqf1jl46gj7jj3bdvijyk0nvv-libxcursor-1.2.3/lib -L/nix/store/r3j78xcnqf1jl46gj7jj3bdvijyk0nvv-libxcursor-1.2.3/lib -L/nix/store/r3j78xcnqf1jl46gj7jj3bdvijyk0nvv-libxcursor-1.2.3/lib -L/nix/store/d6wpywxzwl84ziibxb918lfiqq2qad6z-assimp-6.0.5-lib/lib -L/nix/store/d6wpywxzwl84ziibxb918lfiqq2qad6z-assimp-6.0.5-lib/lib -L/nix/store/d6wpywxzwl84ziibxb918lfiqq2qad6z-assimp-6.0.5-lib/lib'
+export NIX_LDFLAGS
+declare -a envBuildHostHooks=()
+CONFIG_SHELL='/nix/store/hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20/bin/bash'
+export CONFIG_SHELL
+RC='x86_64-w64-mingw32-windres'
+export RC
+NIX_HARDENING_ENABLE='bindnow format fortify fortify3 libcxxhardeningfast pic relro stackclashprotection stackprotector strictflexarrays1 strictoverflow zerocallusedregs'
+export NIX_HARDENING_ENABLE
+depsBuildTargetPropagated=''
+export depsBuildTargetPropagated
+flag='-L/nix/store/d6wpywxzwl84ziibxb918lfiqq2qad6z-assimp-6.0.5-lib/lib'
+iframework_seen=''
+initialPath='/nix/store/a50ml7za6h61m4mv4cdbvkl33c6sx5yn-coreutils-9.12 /nix/store/5zsc280i2i7bqgjn7kln87w1ss6li22f-findutils-4.11.0 /nix/store/4ar4316ix4npp991142wq8x5i129c7pd-diffutils-3.12 /nix/store/x275j18p7dx6kv7vfj45saapbhbljia4-gnused-4.10 /nix/store/5sgjjiqn90zmvlvlgadw7ss00nn3hpjb-gnugrep-3.12 /nix/store/6jw5614njszmn5v325j9lq1fwp4p6lyx-gawk-5.4.1 /nix/store/7g2i4irm3d2yvbwan7c3gr4pkgwc313p-gnutar-1.35 /nix/store/pd6kmgkpz1bmpck9sc2yr520hmvrzm1l-gzip-1.15 /nix/store/ic27066xy2xgdddziwnnh7kl6gx25mps-bzip2-1.0.8-bin /nix/store/xajdnxzflx2calfnqvvjh5zb6lmmjiaa-gnumake-4.4.1 /nix/store/hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20 /nix/store/jjx4z5lamb00psmiyag0fqmc8gy2i640-patch-2.8.1 /nix/store/6mm66zaj29q72pcax4xhzgh4vwp6qy0y-xz-5.8.4-bin /nix/store/4d81lw0vjpxpaf3d5shahwp2a3hs446s-file-5.48'
 declare -a postUnpackHooks=('_updateSourceDateEpochFromSourceRoot' )
-LINENO='79'
-doCheck=''
-export doCheck
-out='/nix/store/hj6jnq9ba93x0myawwijjapyiisnji6j-devenv-shell-env'
-export out
-outputDev='out'
-declare -a pkgsBuildBuild=()
-AR='ar'
-export AR
-READELF='readelf'
-export READELF
-declare -a pkgsBuildHost=('/nix/store/07pismcxcb118acfjxq9kkiqvbrkry43-bash-interactive-5.3p20-dev' '/nix/store/lfm00fnq66xfgbn099vqckabyl5jllz6-bash-interactive-5.3p20' '/nix/store/k2jxjvfh80wzdw0r11rybb7vcmiccwyy-clang-tools-21.1.8' '/nix/store/9xdayymn5yh1c98hg12d13d3ir0sxd4x-cmake-4.4.4' '/nix/store/i06k0vff51bd0w1drji9jm70ilgp5qja-ccls-0.20250815.1' '/nix/store/qmgkff2y21flgnvzhmq95hsh1b2a81g5-glfw-3.4-dev' '/nix/store/2mwa4dwl85hpqjsc8m92k3bqviqm5c1n-libglvnd-1.7.0-dev' '/nix/store/j6crvk2m147s1wp0gs26iyqm26srchxz-libglvnd-1.7.0' '/nix/store/l1dc43vyhg99zdwwyb988vkizbm71v42-glfw-3.4' '/nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2' '/nix/store/116jyy1j92hh36f1qpggp13f9cbhq0l9-libx11-1.8.14-dev' '/nix/store/vmk9saz7p9k5g94k6387qyfy4w1gl45c-xorgproto-2025.1' '/nix/store/nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14' '/nix/store/9zvbir9x39wgxzpp8k6sw9rzqv54z1mz-libxrandr-1.5.5-dev' '/nix/store/96vj05171pz0dr2l4abhsch577dsgikf-libxrender-0.9.13-dev' '/nix/store/rqq907s6kn0d7b2n737c5v6qqgbp5p8x-libxrender-0.9.13' '/nix/store/s50a95k9yig5a9y1v014yg47kj0cy638-libxrandr-1.5.5' '/nix/store/l2pzrx43a8ccn9nhvmynd280g0saskk0-libxi-1.8.4-dev' '/nix/store/lr8whlalis66zlf1gv5fgd9kb3ifin5g-libxext-1.3.7-dev' '/nix/store/rhhzcc32hljnq5kvfm9fc4lxcl6a2awh-libxau-1.0.12-dev' '/nix/store/1vf3gs73myaha9a90w4s29z0v0vprs5w-libxau-1.0.12' '/nix/store/ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7' '/nix/store/8kz3jnsg4xg83kx97drd63gnyjq5f3li-libxfixes-6.0.2-dev' '/nix/store/hhp85inw9g37xmgqny2ii4bdrfy06fwj-libxfixes-6.0.2' '/nix/store/cyhr3klhvaggc0bcqqb67b25ly33bgfg-libxi-1.8.4' '/nix/store/65nx2bp96aplylvq0bmrr38xqlcd883f-libxxf86vm-1.1.7-dev' '/nix/store/hnc70ljl3bkjd21979s3r5pqwn8kar3q-libxxf86vm-1.1.7' '/nix/store/04w65w967q2ml4zfibkmqyw23klbv8md-libxcursor-1.2.3-dev' '/nix/store/r3j78xcnqf1jl46gj7jj3bdvijyk0nvv-libxcursor-1.2.3' '/nix/store/ngba5y3mf7w6xfjbxalfxg3wh0j79h65-assimp-6.0.5-dev' '/nix/store/d6wpywxzwl84ziibxb918lfiqq2qad6z-assimp-6.0.5-lib' '/nix/store/s6lm46rqic1iy59v14lc2jafl375fwyd-assimp-6.0.5' '/nix/store/xjvnndnlp58385j5wvb55xzfyvh8zdmp-clang-wrapper-21.1.8' '/nix/store/0i8mj9sjy5q26ngk544almwf14b7h8r9-binutils-wrapper-2.46' '/nix/store/wmjr8nfd1hrwdfvqd5msj7lc677vcxxq-x86_64-w64-mingw32-clang-wrapper-21.1.8' '/nix/store/7nvddfnd9sbwpci8zvm0m8k046gpxgb3-x86_64-w64-mingw32-binutils-wrapper-2.46' '/nix/store/mhq8zg6nwlv2fjhqac0ikvl9f541irp3-pkg-config-wrapper-0.29.2' '/nix/store/61x24n3w879ayzpcjzijqsg1pc2lvavy-patchelf-0.15.2' '/nix/store/mx9g3gy5v63pm62130vbb1npz6fp2kf2-update-autotools-gnu-config-scripts-hook' '/nix/store/0y5xmdb7qfvimjwbq7ibg1xdgkgjwqng-no-broken-symlinks.sh' '/nix/store/cv1d7p48379km6a85h4zp6kr86brh32q-audit-tmpdir.sh' '/nix/store/85clx3b0xkdf58jn161iy80y5223ilbi-compress-man-pages.sh' '/nix/store/p3l1a5y7nllfyrjn2krlwgcc3z0cd3fq-make-symlinks-relative.sh' '/nix/store/5yzw0vhkyszf2d179m0qfkgxmp5wjjx4-move-docs.sh' '/nix/store/fyaryjvghbkpfnsyw97hb3lyb37s1pd6-move-lib64.sh' '/nix/store/kd4xwxjpjxi71jkm6ka0np72if9rm3y0-move-sbin.sh' '/nix/store/pag6l61paj1dc9sv15l7bm5c17xn5kyk-move-systemd-user-units.sh' '/nix/store/yzh0fbrlmkv6m2y6km6zn6mwnwdv51xf-multiple-outputs.sh' '/nix/store/x8c40nfigps493a07sdr2pm5s9j1cdc0-patch-shebangs.sh' '/nix/store/cickvswrvann041nqxb0rxilc46svw1n-prune-libtool-files.sh' '/nix/store/xyff06pkhki3qy1ls77w10s0v79c9il0-reproducible-builds.sh' '/nix/store/z7k98578dfzi6l3hsvbivzm7hfqlk0zc-set-source-date-epoch-to-latest.sh' '/nix/store/89igyzp72y4ky0qyj4x5r52z84w203ki-strip.sh' '/nix/store/ii6p6kc1brz3vycqg88q4zb4xd2dmqwp-gcc-wrapper-16.2.0' '/nix/store/vpk4jmp902lmp1jgv9k9265hvybh8b1p-binutils-wrapper-2.46' )
-propagatedBuildInputs=''
-export propagatedBuildInputs
-setOutputFlags=''
+PATH='/nix/store/lfm00fnq66xfgbn099vqckabyl5jllz6-bash-interactive-5.3p20/bin:/nix/store/k2jxjvfh80wzdw0r11rybb7vcmiccwyy-clang-tools-21.1.8/bin:/nix/store/9xdayymn5yh1c98hg12d13d3ir0sxd4x-cmake-4.4.4/bin:/nix/store/i06k0vff51bd0w1drji9jm70ilgp5qja-ccls-0.20250815.1/bin:/nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/bin:/nix/store/s6lm46rqic1iy59v14lc2jafl375fwyd-assimp-6.0.5/bin:/nix/store/xjvnndnlp58385j5wvb55xzfyvh8zdmp-clang-wrapper-21.1.8/bin:/nix/store/7b5pjzbhyj76idg3l4360961nyskhjdj-clang-21.1.8/bin:/nix/store/53wag47axb3bjnwn0imzksh4c9w3mgx7-glibc-2.44-57-bin/bin:/nix/store/a50ml7za6h61m4mv4cdbvkl33c6sx5yn-coreutils-9.12/bin:/nix/store/0i8mj9sjy5q26ngk544almwf14b7h8r9-binutils-wrapper-2.46/bin:/nix/store/45qppvrgigcmyjina7a6p82f2pf5kzmr-binutils-2.46/bin:/nix/store/wmjr8nfd1hrwdfvqd5msj7lc677vcxxq-x86_64-w64-mingw32-clang-wrapper-21.1.8/bin:/nix/store/7nvddfnd9sbwpci8zvm0m8k046gpxgb3-x86_64-w64-mingw32-binutils-wrapper-2.46/bin:/nix/store/d5w508r6i6fmxjgcy95jflsc8c03krny-x86_64-w64-mingw32-binutils-2.46/bin:/nix/store/mhq8zg6nwlv2fjhqac0ikvl9f541irp3-pkg-config-wrapper-0.29.2/bin:/nix/store/61x24n3w879ayzpcjzijqsg1pc2lvavy-patchelf-0.15.2/bin:/nix/store/ii6p6kc1brz3vycqg88q4zb4xd2dmqwp-gcc-wrapper-16.2.0/bin:/nix/store/rp1zq1p0rjfdg99rb2cfs14871y6cqaj-gcc-16.2.0/bin:/nix/store/vpk4jmp902lmp1jgv9k9265hvybh8b1p-binutils-wrapper-2.46/bin:/nix/store/0grygvjlyyrjmfr7icmnfvmm7000ni4y-compiler-rt-libc-21.1.8/bin:/nix/store/a50ml7za6h61m4mv4cdbvkl33c6sx5yn-coreutils-9.12/bin:/nix/store/5zsc280i2i7bqgjn7kln87w1ss6li22f-findutils-4.11.0/bin:/nix/store/4ar4316ix4npp991142wq8x5i129c7pd-diffutils-3.12/bin:/nix/store/x275j18p7dx6kv7vfj45saapbhbljia4-gnused-4.10/bin:/nix/store/5sgjjiqn90zmvlvlgadw7ss00nn3hpjb-gnugrep-3.12/bin:/nix/store/6jw5614njszmn5v325j9lq1fwp4p6lyx-gawk-5.4.1/bin:/nix/store/7g2i4irm3d2yvbwan7c3gr4pkgwc313p-gnutar-1.35/bin:/nix/store/pd6kmgkpz1bmpck9sc2yr520hmvrzm1l-gzip-1.15/bin:/nix/store/ic27066xy2xgdddziwnnh7kl6gx25mps-bzip2-1.0.8-bin/bin:/nix/store/xajdnxzflx2calfnqvvjh5zb6lmmjiaa-gnumake-4.4.1/bin:/nix/store/hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20/bin:/nix/store/jjx4z5lamb00psmiyag0fqmc8gy2i640-patch-2.8.1/bin:/nix/store/6mm66zaj29q72pcax4xhzgh4vwp6qy0y-xz-5.8.4-bin/bin:/nix/store/4d81lw0vjpxpaf3d5shahwp2a3hs446s-file-5.48/bin'
+export PATH
+outputInfo='out'
+DEVENV_ROOT='/home/chevre/Coding/fps'
+export DEVENV_ROOT
 LD='ld'
 export LD
-declare -a propagatedHostDepFiles=('propagated-host-host-deps' 'propagated-build-inputs' )
+outputDoc='out'
+AS='as'
+export AS
+HOST_PATH='/nix/store/0grygvjlyyrjmfr7icmnfvmm7000ni4y-compiler-rt-libc-21.1.8/bin:/nix/store/a50ml7za6h61m4mv4cdbvkl33c6sx5yn-coreutils-9.12/bin:/nix/store/5zsc280i2i7bqgjn7kln87w1ss6li22f-findutils-4.11.0/bin:/nix/store/4ar4316ix4npp991142wq8x5i129c7pd-diffutils-3.12/bin:/nix/store/x275j18p7dx6kv7vfj45saapbhbljia4-gnused-4.10/bin:/nix/store/5sgjjiqn90zmvlvlgadw7ss00nn3hpjb-gnugrep-3.12/bin:/nix/store/6jw5614njszmn5v325j9lq1fwp4p6lyx-gawk-5.4.1/bin:/nix/store/7g2i4irm3d2yvbwan7c3gr4pkgwc313p-gnutar-1.35/bin:/nix/store/pd6kmgkpz1bmpck9sc2yr520hmvrzm1l-gzip-1.15/bin:/nix/store/ic27066xy2xgdddziwnnh7kl6gx25mps-bzip2-1.0.8-bin/bin:/nix/store/xajdnxzflx2calfnqvvjh5zb6lmmjiaa-gnumake-4.4.1/bin:/nix/store/hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20/bin:/nix/store/jjx4z5lamb00psmiyag0fqmc8gy2i640-patch-2.8.1/bin:/nix/store/6mm66zaj29q72pcax4xhzgh4vwp6qy0y-xz-5.8.4-bin/bin:/nix/store/4d81lw0vjpxpaf3d5shahwp2a3hs446s-file-5.48/bin'
+export HOST_PATH
+DEVENV_TASK_FILE='/nix/store/rjpqdkw7wa9ki10r3c397cslg1wqz4jg-tasks.json'
+export DEVENV_TASK_FILE
+doInstallCheck=''
+export doInstallCheck
+declare -a pkgsHostTarget=()
+declare -a unpackCmdHooks=('_defaultUnpack' )
+declare -a pkgsBuildBuild=()
+CMAKE_INCLUDE_PATH='/nix/store/07pismcxcb118acfjxq9kkiqvbrkry43-bash-interactive-5.3p20-dev/include:/nix/store/qmgkff2y21flgnvzhmq95hsh1b2a81g5-glfw-3.4-dev/include:/nix/store/2mwa4dwl85hpqjsc8m92k3bqviqm5c1n-libglvnd-1.7.0-dev/include:/nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/include:/nix/store/116jyy1j92hh36f1qpggp13f9cbhq0l9-libx11-1.8.14-dev/include:/nix/store/vmk9saz7p9k5g94k6387qyfy4w1gl45c-xorgproto-2025.1/include:/nix/store/9zvbir9x39wgxzpp8k6sw9rzqv54z1mz-libxrandr-1.5.5-dev/include:/nix/store/96vj05171pz0dr2l4abhsch577dsgikf-libxrender-0.9.13-dev/include:/nix/store/l2pzrx43a8ccn9nhvmynd280g0saskk0-libxi-1.8.4-dev/include:/nix/store/lr8whlalis66zlf1gv5fgd9kb3ifin5g-libxext-1.3.7-dev/include:/nix/store/rhhzcc32hljnq5kvfm9fc4lxcl6a2awh-libxau-1.0.12-dev/include:/nix/store/8kz3jnsg4xg83kx97drd63gnyjq5f3li-libxfixes-6.0.2-dev/include:/nix/store/65nx2bp96aplylvq0bmrr38xqlcd883f-libxxf86vm-1.1.7-dev/include:/nix/store/04w65w967q2ml4zfibkmqyw23klbv8md-libxcursor-1.2.3-dev/include:/nix/store/ngba5y3mf7w6xfjbxalfxg3wh0j79h65-assimp-6.0.5-dev/include:/nix/store/dj7w4a185nns37bgfwig8sa6rnr8g2yf-compiler-rt-libc-21.1.8-dev/include:/nix/store/a6g1sb6khclnwg1a3i7vg7lni7wxm50q-compiler-rt-libc-x86_64-w64-mingw32-21.1.8-dev/include'
+export CMAKE_INCLUDE_PATH
+preferLocalBuild='1'
+export preferLocalBuild
+PKG_CONFIG='pkg-config'
+export PKG_CONFIG
+PS4='+ '
+NIXPKGS_CMAKE_PREFIX_PATH='/nix/store/07pismcxcb118acfjxq9kkiqvbrkry43-bash-interactive-5.3p20-dev:/nix/store/lfm00fnq66xfgbn099vqckabyl5jllz6-bash-interactive-5.3p20:/nix/store/k2jxjvfh80wzdw0r11rybb7vcmiccwyy-clang-tools-21.1.8:/nix/store/9xdayymn5yh1c98hg12d13d3ir0sxd4x-cmake-4.4.4:/nix/store/i06k0vff51bd0w1drji9jm70ilgp5qja-ccls-0.20250815.1:/nix/store/qmgkff2y21flgnvzhmq95hsh1b2a81g5-glfw-3.4-dev:/nix/store/2mwa4dwl85hpqjsc8m92k3bqviqm5c1n-libglvnd-1.7.0-dev:/nix/store/j6crvk2m147s1wp0gs26iyqm26srchxz-libglvnd-1.7.0:/nix/store/l1dc43vyhg99zdwwyb988vkizbm71v42-glfw-3.4:/nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2:/nix/store/116jyy1j92hh36f1qpggp13f9cbhq0l9-libx11-1.8.14-dev:/nix/store/vmk9saz7p9k5g94k6387qyfy4w1gl45c-xorgproto-2025.1:/nix/store/nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14:/nix/store/9zvbir9x39wgxzpp8k6sw9rzqv54z1mz-libxrandr-1.5.5-dev:/nix/store/96vj05171pz0dr2l4abhsch577dsgikf-libxrender-0.9.13-dev:/nix/store/rqq907s6kn0d7b2n737c5v6qqgbp5p8x-libxrender-0.9.13:/nix/store/s50a95k9yig5a9y1v014yg47kj0cy638-libxrandr-1.5.5:/nix/store/l2pzrx43a8ccn9nhvmynd280g0saskk0-libxi-1.8.4-dev:/nix/store/lr8whlalis66zlf1gv5fgd9kb3ifin5g-libxext-1.3.7-dev:/nix/store/rhhzcc32hljnq5kvfm9fc4lxcl6a2awh-libxau-1.0.12-dev:/nix/store/1vf3gs73myaha9a90w4s29z0v0vprs5w-libxau-1.0.12:/nix/store/ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7:/nix/store/8kz3jnsg4xg83kx97drd63gnyjq5f3li-libxfixes-6.0.2-dev:/nix/store/hhp85inw9g37xmgqny2ii4bdrfy06fwj-libxfixes-6.0.2:/nix/store/cyhr3klhvaggc0bcqqb67b25ly33bgfg-libxi-1.8.4:/nix/store/65nx2bp96aplylvq0bmrr38xqlcd883f-libxxf86vm-1.1.7-dev:/nix/store/hnc70ljl3bkjd21979s3r5pqwn8kar3q-libxxf86vm-1.1.7:/nix/store/04w65w967q2ml4zfibkmqyw23klbv8md-libxcursor-1.2.3-dev:/nix/store/r3j78xcnqf1jl46gj7jj3bdvijyk0nvv-libxcursor-1.2.3:/nix/store/ngba5y3mf7w6xfjbxalfxg3wh0j79h65-assimp-6.0.5-dev:/nix/store/d6wpywxzwl84ziibxb918lfiqq2qad6z-assimp-6.0.5-lib:/nix/store/s6lm46rqic1iy59v14lc2jafl375fwyd-assimp-6.0.5:/nix/store/xjvnndnlp58385j5wvb55xzfyvh8zdmp-clang-wrapper-21.1.8:/nix/store/0i8mj9sjy5q26ngk544almwf14b7h8r9-binutils-wrapper-2.46:/nix/store/wmjr8nfd1hrwdfvqd5msj7lc677vcxxq-x86_64-w64-mingw32-clang-wrapper-21.1.8:/nix/store/7nvddfnd9sbwpci8zvm0m8k046gpxgb3-x86_64-w64-mingw32-binutils-wrapper-2.46:/nix/store/mhq8zg6nwlv2fjhqac0ikvl9f541irp3-pkg-config-wrapper-0.29.2:/nix/store/61x24n3w879ayzpcjzijqsg1pc2lvavy-patchelf-0.15.2:/nix/store/mx9g3gy5v63pm62130vbb1npz6fp2kf2-update-autotools-gnu-config-scripts-hook:/nix/store/ii6p6kc1brz3vycqg88q4zb4xd2dmqwp-gcc-wrapper-16.2.0:/nix/store/vpk4jmp902lmp1jgv9k9265hvybh8b1p-binutils-wrapper-2.46:/nix/store/dj7w4a185nns37bgfwig8sa6rnr8g2yf-compiler-rt-libc-21.1.8-dev:/nix/store/0grygvjlyyrjmfr7icmnfvmm7000ni4y-compiler-rt-libc-21.1.8:/nix/store/a6g1sb6khclnwg1a3i7vg7lni7wxm50q-compiler-rt-libc-x86_64-w64-mingw32-21.1.8-dev:/nix/store/kmli5fdisbsj8j58aqyl5ka7k54ic104-compiler-rt-libc-x86_64-w64-mingw32-21.1.8'
+export NIXPKGS_CMAKE_PREFIX_PATH
+outputDevdoc='REMOVE'
+SOURCE_DATE_EPOCH='315532800'
+export SOURCE_DATE_EPOCH
+buildPhase='{ echo "------------------------------------------------------------";
+  echo " WARNING: the existence of this path is not guaranteed.";
+  echo " It is an internal implementation detail for pkgs.mkShell.";
+  echo "------------------------------------------------------------";
+  echo;
+  # Record all build inputs as runtime dependencies
+  export;
+} >> "$out"
+'
+export buildPhase
+OBJDUMP='objdump'
+export OBJDUMP
+shell='/nix/store/hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20/bin/bash'
+export shell
+CC='gcc'
+export CC
+outputLib='out'
+declare -a postHooks=('makeCmakeFindLibs' )
+declare -a preConfigureHooks=('_multioutConfig' )
+CMAKE_LIBRARY_PATH='/nix/store/k2jxjvfh80wzdw0r11rybb7vcmiccwyy-clang-tools-21.1.8/lib:/nix/store/j6crvk2m147s1wp0gs26iyqm26srchxz-libglvnd-1.7.0/lib:/nix/store/l1dc43vyhg99zdwwyb988vkizbm71v42-glfw-3.4/lib:/nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/lib:/nix/store/nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14/lib:/nix/store/rqq907s6kn0d7b2n737c5v6qqgbp5p8x-libxrender-0.9.13/lib:/nix/store/s50a95k9yig5a9y1v014yg47kj0cy638-libxrandr-1.5.5/lib:/nix/store/1vf3gs73myaha9a90w4s29z0v0vprs5w-libxau-1.0.12/lib:/nix/store/ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7/lib:/nix/store/hhp85inw9g37xmgqny2ii4bdrfy06fwj-libxfixes-6.0.2/lib:/nix/store/cyhr3klhvaggc0bcqqb67b25ly33bgfg-libxi-1.8.4/lib:/nix/store/hnc70ljl3bkjd21979s3r5pqwn8kar3q-libxxf86vm-1.1.7/lib:/nix/store/r3j78xcnqf1jl46gj7jj3bdvijyk0nvv-libxcursor-1.2.3/lib:/nix/store/d6wpywxzwl84ziibxb918lfiqq2qad6z-assimp-6.0.5-lib/lib'
+export CMAKE_LIBRARY_PATH
+BASH='/nix/store/hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20/bin/bash'
+cmakeFlags=''
+export cmakeFlags
 shellHook='
 
 
@@ -180,330 +175,202 @@ ln -snf /run/user/1001/devenv-749dbd3 /home/chevre/Coding/fps/.devenv/run
 
 '
 export shellHook
-depsBuildBuild=''
-export depsBuildBuild
-propagatedNativeBuildInputs=''
-export propagatedNativeBuildInputs
-prefix='/nix/store/hj6jnq9ba93x0myawwijjapyiisnji6j-devenv-shell-env'
-NIX_BINTOOLS_WRAPPER_TARGET_HOST_x86_64_unknown_linux_gnu='1'
-export NIX_BINTOOLS_WRAPPER_TARGET_HOST_x86_64_unknown_linux_gnu
+preConfigurePhases=' updateAutotoolsGnuConfigScriptsPhase'
 DEVENV_RUNTIME='/run/user/1001/devenv-749dbd3'
 export DEVENV_RUNTIME
-_substituteStream_has_warned_replace_deprecation='false'
-buildPhase='{ echo "------------------------------------------------------------";
-  echo " WARNING: the existence of this path is not guaranteed.";
-  echo " It is an internal implementation detail for pkgs.mkShell.";
-  echo "------------------------------------------------------------";
-  echo;
-  # Record all build inputs as runtime dependencies
-  export;
-} >> "$out"
-'
-export buildPhase
-outputInclude='out'
-defaultBuildInputs=''
-OBJCOPY='objcopy'
-export OBJCOPY
+propagatedBuildInputs=''
+export propagatedBuildInputs
+STRIP='strip'
+export STRIP
+PKG_CONFIG_PATH='/nix/store/07pismcxcb118acfjxq9kkiqvbrkry43-bash-interactive-5.3p20-dev/lib/pkgconfig:/nix/store/qmgkff2y21flgnvzhmq95hsh1b2a81g5-glfw-3.4-dev/lib/pkgconfig:/nix/store/2mwa4dwl85hpqjsc8m92k3bqviqm5c1n-libglvnd-1.7.0-dev/lib/pkgconfig:/nix/store/116jyy1j92hh36f1qpggp13f9cbhq0l9-libx11-1.8.14-dev/lib/pkgconfig:/nix/store/vmk9saz7p9k5g94k6387qyfy4w1gl45c-xorgproto-2025.1/share/pkgconfig:/nix/store/9zvbir9x39wgxzpp8k6sw9rzqv54z1mz-libxrandr-1.5.5-dev/lib/pkgconfig:/nix/store/96vj05171pz0dr2l4abhsch577dsgikf-libxrender-0.9.13-dev/lib/pkgconfig:/nix/store/l2pzrx43a8ccn9nhvmynd280g0saskk0-libxi-1.8.4-dev/lib/pkgconfig:/nix/store/lr8whlalis66zlf1gv5fgd9kb3ifin5g-libxext-1.3.7-dev/lib/pkgconfig:/nix/store/rhhzcc32hljnq5kvfm9fc4lxcl6a2awh-libxau-1.0.12-dev/lib/pkgconfig:/nix/store/8kz3jnsg4xg83kx97drd63gnyjq5f3li-libxfixes-6.0.2-dev/lib/pkgconfig:/nix/store/65nx2bp96aplylvq0bmrr38xqlcd883f-libxxf86vm-1.1.7-dev/lib/pkgconfig:/nix/store/04w65w967q2ml4zfibkmqyw23klbv8md-libxcursor-1.2.3-dev/lib/pkgconfig:/nix/store/ngba5y3mf7w6xfjbxalfxg3wh0j79h65-assimp-6.0.5-dev/lib/pkgconfig'
+export PKG_CONFIG_PATH
+LINENO='79'
+NIX_CC_WRAPPER_TARGET_HOST_x86_64_w64_mingw32='1'
+export NIX_CC_WRAPPER_TARGET_HOST_x86_64_w64_mingw32
+declare -a pkgsHostHost=('/nix/store/dj7w4a185nns37bgfwig8sa6rnr8g2yf-compiler-rt-libc-21.1.8-dev' '/nix/store/0grygvjlyyrjmfr7icmnfvmm7000ni4y-compiler-rt-libc-21.1.8' '/nix/store/a6g1sb6khclnwg1a3i7vg7lni7wxm50q-compiler-rt-libc-x86_64-w64-mingw32-21.1.8-dev' '/nix/store/kmli5fdisbsj8j58aqyl5ka7k54ic104-compiler-rt-libc-x86_64-w64-mingw32-21.1.8' )
+HOSTTYPE='x86_64'
+declare -a propagatedHostDepFiles=('propagated-host-host-deps' 'propagated-build-inputs' )
+outputBin='out'
+pkg='/nix/store/ii6p6kc1brz3vycqg88q4zb4xd2dmqwp-gcc-wrapper-16.2.0'
+depsBuildBuild=''
+export depsBuildBuild
+depsTargetTargetPropagated=''
+export depsTargetTargetPropagated
+declare -a preFixupHooks=('_moveToShare' '_multioutDocs' '_multioutDevs' )
 NIX_BINTOOLS='/nix/store/vpk4jmp902lmp1jgv9k9265hvybh8b1p-binutils-wrapper-2.46'
 export NIX_BINTOOLS
 stdenv='/nix/store/z2wyfgcxn7brfklv373fz0l9k8b5pwsg-stdenv-linux'
 export stdenv
-flag='-L/nix/store/d6wpywxzwl84ziibxb918lfiqq2qad6z-assimp-6.0.5-lib/lib'
-declare -a postFixupHooks=('cmakePcfileCheckPhase' 'noBrokenSymlinksInAllOutputs' '_makeSymlinksRelative' '_multioutPropagateDev' )
-strictDeps=''
-export strictDeps
-defaultNativeBuildInputs='/nix/store/61x24n3w879ayzpcjzijqsg1pc2lvavy-patchelf-0.15.2 /nix/store/mx9g3gy5v63pm62130vbb1npz6fp2kf2-update-autotools-gnu-config-scripts-hook /nix/store/0y5xmdb7qfvimjwbq7ibg1xdgkgjwqng-no-broken-symlinks.sh /nix/store/cv1d7p48379km6a85h4zp6kr86brh32q-audit-tmpdir.sh /nix/store/85clx3b0xkdf58jn161iy80y5223ilbi-compress-man-pages.sh /nix/store/p3l1a5y7nllfyrjn2krlwgcc3z0cd3fq-make-symlinks-relative.sh /nix/store/5yzw0vhkyszf2d179m0qfkgxmp5wjjx4-move-docs.sh /nix/store/fyaryjvghbkpfnsyw97hb3lyb37s1pd6-move-lib64.sh /nix/store/kd4xwxjpjxi71jkm6ka0np72if9rm3y0-move-sbin.sh /nix/store/pag6l61paj1dc9sv15l7bm5c17xn5kyk-move-systemd-user-units.sh /nix/store/yzh0fbrlmkv6m2y6km6zn6mwnwdv51xf-multiple-outputs.sh /nix/store/x8c40nfigps493a07sdr2pm5s9j1cdc0-patch-shebangs.sh /nix/store/cickvswrvann041nqxb0rxilc46svw1n-prune-libtool-files.sh /nix/store/xyff06pkhki3qy1ls77w10s0v79c9il0-reproducible-builds.sh /nix/store/z7k98578dfzi6l3hsvbivzm7hfqlk0zc-set-source-date-epoch-to-latest.sh /nix/store/89igyzp72y4ky0qyj4x5r52z84w203ki-strip.sh /nix/store/ii6p6kc1brz3vycqg88q4zb4xd2dmqwp-gcc-wrapper-16.2.0'
-CMAKE_LIBRARY_PATH='/nix/store/k2jxjvfh80wzdw0r11rybb7vcmiccwyy-clang-tools-21.1.8/lib:/nix/store/j6crvk2m147s1wp0gs26iyqm26srchxz-libglvnd-1.7.0/lib:/nix/store/l1dc43vyhg99zdwwyb988vkizbm71v42-glfw-3.4/lib:/nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/lib:/nix/store/nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14/lib:/nix/store/rqq907s6kn0d7b2n737c5v6qqgbp5p8x-libxrender-0.9.13/lib:/nix/store/s50a95k9yig5a9y1v014yg47kj0cy638-libxrandr-1.5.5/lib:/nix/store/1vf3gs73myaha9a90w4s29z0v0vprs5w-libxau-1.0.12/lib:/nix/store/ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7/lib:/nix/store/hhp85inw9g37xmgqny2ii4bdrfy06fwj-libxfixes-6.0.2/lib:/nix/store/cyhr3klhvaggc0bcqqb67b25ly33bgfg-libxi-1.8.4/lib:/nix/store/hnc70ljl3bkjd21979s3r5pqwn8kar3q-libxxf86vm-1.1.7/lib:/nix/store/r3j78xcnqf1jl46gj7jj3bdvijyk0nvv-libxcursor-1.2.3/lib:/nix/store/d6wpywxzwl84ziibxb918lfiqq2qad6z-assimp-6.0.5-lib/lib'
-export CMAKE_LIBRARY_PATH
-NIX_CFLAGS_COMPILE=' -frandom-seed=hj6jnq9ba9 -isystem /nix/store/07pismcxcb118acfjxq9kkiqvbrkry43-bash-interactive-5.3p20-dev/include -isystem /nix/store/07pismcxcb118acfjxq9kkiqvbrkry43-bash-interactive-5.3p20-dev/include -isystem /nix/store/07pismcxcb118acfjxq9kkiqvbrkry43-bash-interactive-5.3p20-dev/include -isystem /nix/store/qmgkff2y21flgnvzhmq95hsh1b2a81g5-glfw-3.4-dev/include -isystem /nix/store/qmgkff2y21flgnvzhmq95hsh1b2a81g5-glfw-3.4-dev/include -isystem /nix/store/qmgkff2y21flgnvzhmq95hsh1b2a81g5-glfw-3.4-dev/include -isystem /nix/store/2mwa4dwl85hpqjsc8m92k3bqviqm5c1n-libglvnd-1.7.0-dev/include -isystem /nix/store/2mwa4dwl85hpqjsc8m92k3bqviqm5c1n-libglvnd-1.7.0-dev/include -isystem /nix/store/2mwa4dwl85hpqjsc8m92k3bqviqm5c1n-libglvnd-1.7.0-dev/include -isystem /nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/include -isystem /nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/include -isystem /nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/include -isystem /nix/store/116jyy1j92hh36f1qpggp13f9cbhq0l9-libx11-1.8.14-dev/include -isystem /nix/store/116jyy1j92hh36f1qpggp13f9cbhq0l9-libx11-1.8.14-dev/include -isystem /nix/store/116jyy1j92hh36f1qpggp13f9cbhq0l9-libx11-1.8.14-dev/include -isystem /nix/store/vmk9saz7p9k5g94k6387qyfy4w1gl45c-xorgproto-2025.1/include -isystem /nix/store/vmk9saz7p9k5g94k6387qyfy4w1gl45c-xorgproto-2025.1/include -isystem /nix/store/vmk9saz7p9k5g94k6387qyfy4w1gl45c-xorgproto-2025.1/include -isystem /nix/store/9zvbir9x39wgxzpp8k6sw9rzqv54z1mz-libxrandr-1.5.5-dev/include -isystem /nix/store/9zvbir9x39wgxzpp8k6sw9rzqv54z1mz-libxrandr-1.5.5-dev/include -isystem /nix/store/9zvbir9x39wgxzpp8k6sw9rzqv54z1mz-libxrandr-1.5.5-dev/include -isystem /nix/store/96vj05171pz0dr2l4abhsch577dsgikf-libxrender-0.9.13-dev/include -isystem /nix/store/96vj05171pz0dr2l4abhsch577dsgikf-libxrender-0.9.13-dev/include -isystem /nix/store/96vj05171pz0dr2l4abhsch577dsgikf-libxrender-0.9.13-dev/include -isystem /nix/store/l2pzrx43a8ccn9nhvmynd280g0saskk0-libxi-1.8.4-dev/include -isystem /nix/store/l2pzrx43a8ccn9nhvmynd280g0saskk0-libxi-1.8.4-dev/include -isystem /nix/store/l2pzrx43a8ccn9nhvmynd280g0saskk0-libxi-1.8.4-dev/include -isystem /nix/store/lr8whlalis66zlf1gv5fgd9kb3ifin5g-libxext-1.3.7-dev/include -isystem /nix/store/lr8whlalis66zlf1gv5fgd9kb3ifin5g-libxext-1.3.7-dev/include -isystem /nix/store/lr8whlalis66zlf1gv5fgd9kb3ifin5g-libxext-1.3.7-dev/include -isystem /nix/store/rhhzcc32hljnq5kvfm9fc4lxcl6a2awh-libxau-1.0.12-dev/include -isystem /nix/store/rhhzcc32hljnq5kvfm9fc4lxcl6a2awh-libxau-1.0.12-dev/include -isystem /nix/store/rhhzcc32hljnq5kvfm9fc4lxcl6a2awh-libxau-1.0.12-dev/include -isystem /nix/store/8kz3jnsg4xg83kx97drd63gnyjq5f3li-libxfixes-6.0.2-dev/include -isystem /nix/store/8kz3jnsg4xg83kx97drd63gnyjq5f3li-libxfixes-6.0.2-dev/include -isystem /nix/store/8kz3jnsg4xg83kx97drd63gnyjq5f3li-libxfixes-6.0.2-dev/include -isystem /nix/store/65nx2bp96aplylvq0bmrr38xqlcd883f-libxxf86vm-1.1.7-dev/include -isystem /nix/store/65nx2bp96aplylvq0bmrr38xqlcd883f-libxxf86vm-1.1.7-dev/include -isystem /nix/store/65nx2bp96aplylvq0bmrr38xqlcd883f-libxxf86vm-1.1.7-dev/include -isystem /nix/store/04w65w967q2ml4zfibkmqyw23klbv8md-libxcursor-1.2.3-dev/include -isystem /nix/store/04w65w967q2ml4zfibkmqyw23klbv8md-libxcursor-1.2.3-dev/include -isystem /nix/store/04w65w967q2ml4zfibkmqyw23klbv8md-libxcursor-1.2.3-dev/include -isystem /nix/store/ngba5y3mf7w6xfjbxalfxg3wh0j79h65-assimp-6.0.5-dev/include -isystem /nix/store/ngba5y3mf7w6xfjbxalfxg3wh0j79h65-assimp-6.0.5-dev/include -isystem /nix/store/ngba5y3mf7w6xfjbxalfxg3wh0j79h65-assimp-6.0.5-dev/include -isystem /nix/store/dj7w4a185nns37bgfwig8sa6rnr8g2yf-compiler-rt-libc-21.1.8-dev/include -isystem /nix/store/dj7w4a185nns37bgfwig8sa6rnr8g2yf-compiler-rt-libc-21.1.8-dev/include -isystem /nix/store/dj7w4a185nns37bgfwig8sa6rnr8g2yf-compiler-rt-libc-21.1.8-dev/include -isystem /nix/store/a6g1sb6khclnwg1a3i7vg7lni7wxm50q-compiler-rt-libc-x86_64-w64-mingw32-21.1.8-dev/include -isystem /nix/store/a6g1sb6khclnwg1a3i7vg7lni7wxm50q-compiler-rt-libc-x86_64-w64-mingw32-21.1.8-dev/include -isystem /nix/store/a6g1sb6khclnwg1a3i7vg7lni7wxm50q-compiler-rt-libc-x86_64-w64-mingw32-21.1.8-dev/include -isystem /nix/store/07pismcxcb118acfjxq9kkiqvbrkry43-bash-interactive-5.3p20-dev/include -isystem /nix/store/07pismcxcb118acfjxq9kkiqvbrkry43-bash-interactive-5.3p20-dev/include -isystem /nix/store/07pismcxcb118acfjxq9kkiqvbrkry43-bash-interactive-5.3p20-dev/include -isystem /nix/store/qmgkff2y21flgnvzhmq95hsh1b2a81g5-glfw-3.4-dev/include -isystem /nix/store/qmgkff2y21flgnvzhmq95hsh1b2a81g5-glfw-3.4-dev/include -isystem /nix/store/qmgkff2y21flgnvzhmq95hsh1b2a81g5-glfw-3.4-dev/include -isystem /nix/store/2mwa4dwl85hpqjsc8m92k3bqviqm5c1n-libglvnd-1.7.0-dev/include -isystem /nix/store/2mwa4dwl85hpqjsc8m92k3bqviqm5c1n-libglvnd-1.7.0-dev/include -isystem /nix/store/2mwa4dwl85hpqjsc8m92k3bqviqm5c1n-libglvnd-1.7.0-dev/include -isystem /nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/include -isystem /nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/include -isystem /nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/include -isystem /nix/store/116jyy1j92hh36f1qpggp13f9cbhq0l9-libx11-1.8.14-dev/include -isystem /nix/store/116jyy1j92hh36f1qpggp13f9cbhq0l9-libx11-1.8.14-dev/include -isystem /nix/store/116jyy1j92hh36f1qpggp13f9cbhq0l9-libx11-1.8.14-dev/include -isystem /nix/store/vmk9saz7p9k5g94k6387qyfy4w1gl45c-xorgproto-2025.1/include -isystem /nix/store/vmk9saz7p9k5g94k6387qyfy4w1gl45c-xorgproto-2025.1/include -isystem /nix/store/vmk9saz7p9k5g94k6387qyfy4w1gl45c-xorgproto-2025.1/include -isystem /nix/store/9zvbir9x39wgxzpp8k6sw9rzqv54z1mz-libxrandr-1.5.5-dev/include -isystem /nix/store/9zvbir9x39wgxzpp8k6sw9rzqv54z1mz-libxrandr-1.5.5-dev/include -isystem /nix/store/9zvbir9x39wgxzpp8k6sw9rzqv54z1mz-libxrandr-1.5.5-dev/include -isystem /nix/store/96vj05171pz0dr2l4abhsch577dsgikf-libxrender-0.9.13-dev/include -isystem /nix/store/96vj05171pz0dr2l4abhsch577dsgikf-libxrender-0.9.13-dev/include -isystem /nix/store/96vj05171pz0dr2l4abhsch577dsgikf-libxrender-0.9.13-dev/include -isystem /nix/store/l2pzrx43a8ccn9nhvmynd280g0saskk0-libxi-1.8.4-dev/include -isystem /nix/store/l2pzrx43a8ccn9nhvmynd280g0saskk0-libxi-1.8.4-dev/include -isystem /nix/store/l2pzrx43a8ccn9nhvmynd280g0saskk0-libxi-1.8.4-dev/include -isystem /nix/store/lr8whlalis66zlf1gv5fgd9kb3ifin5g-libxext-1.3.7-dev/include -isystem /nix/store/lr8whlalis66zlf1gv5fgd9kb3ifin5g-libxext-1.3.7-dev/include -isystem /nix/store/lr8whlalis66zlf1gv5fgd9kb3ifin5g-libxext-1.3.7-dev/include -isystem /nix/store/rhhzcc32hljnq5kvfm9fc4lxcl6a2awh-libxau-1.0.12-dev/include -isystem /nix/store/rhhzcc32hljnq5kvfm9fc4lxcl6a2awh-libxau-1.0.12-dev/include -isystem /nix/store/rhhzcc32hljnq5kvfm9fc4lxcl6a2awh-libxau-1.0.12-dev/include -isystem /nix/store/8kz3jnsg4xg83kx97drd63gnyjq5f3li-libxfixes-6.0.2-dev/include -isystem /nix/store/8kz3jnsg4xg83kx97drd63gnyjq5f3li-libxfixes-6.0.2-dev/include -isystem /nix/store/8kz3jnsg4xg83kx97drd63gnyjq5f3li-libxfixes-6.0.2-dev/include -isystem /nix/store/65nx2bp96aplylvq0bmrr38xqlcd883f-libxxf86vm-1.1.7-dev/include -isystem /nix/store/65nx2bp96aplylvq0bmrr38xqlcd883f-libxxf86vm-1.1.7-dev/include -isystem /nix/store/65nx2bp96aplylvq0bmrr38xqlcd883f-libxxf86vm-1.1.7-dev/include -isystem /nix/store/04w65w967q2ml4zfibkmqyw23klbv8md-libxcursor-1.2.3-dev/include -isystem /nix/store/04w65w967q2ml4zfibkmqyw23klbv8md-libxcursor-1.2.3-dev/include -isystem /nix/store/04w65w967q2ml4zfibkmqyw23klbv8md-libxcursor-1.2.3-dev/include -isystem /nix/store/ngba5y3mf7w6xfjbxalfxg3wh0j79h65-assimp-6.0.5-dev/include -isystem /nix/store/ngba5y3mf7w6xfjbxalfxg3wh0j79h65-assimp-6.0.5-dev/include -isystem /nix/store/ngba5y3mf7w6xfjbxalfxg3wh0j79h65-assimp-6.0.5-dev/include -isystem /nix/store/dj7w4a185nns37bgfwig8sa6rnr8g2yf-compiler-rt-libc-21.1.8-dev/include -isystem /nix/store/dj7w4a185nns37bgfwig8sa6rnr8g2yf-compiler-rt-libc-21.1.8-dev/include -isystem /nix/store/dj7w4a185nns37bgfwig8sa6rnr8g2yf-compiler-rt-libc-21.1.8-dev/include -isystem /nix/store/a6g1sb6khclnwg1a3i7vg7lni7wxm50q-compiler-rt-libc-x86_64-w64-mingw32-21.1.8-dev/include -isystem /nix/store/a6g1sb6khclnwg1a3i7vg7lni7wxm50q-compiler-rt-libc-x86_64-w64-mingw32-21.1.8-dev/include -isystem /nix/store/a6g1sb6khclnwg1a3i7vg7lni7wxm50q-compiler-rt-libc-x86_64-w64-mingw32-21.1.8-dev/include'
-export NIX_CFLAGS_COMPILE
-declare -a preConfigureHooks=('_multioutConfig' )
-OLDPWD=''
-export OLDPWD
-HOSTTYPE='x86_64'
-AS='as'
-export AS
-declare -a preFixupHooks=('_moveToShare' '_multioutDocs' '_multioutDevs' )
-IFS=' 	
-'
-OPTERR='1'
-depsTargetTarget=''
-export depsTargetTarget
-NIX_NO_SELF_RPATH='1'
-declare -a envTargetTargetHooks=()
-outputs='out'
-export outputs
-declare -a pkgsHostHost=('/nix/store/dj7w4a185nns37bgfwig8sa6rnr8g2yf-compiler-rt-libc-21.1.8-dev' '/nix/store/0grygvjlyyrjmfr7icmnfvmm7000ni4y-compiler-rt-libc-21.1.8' '/nix/store/a6g1sb6khclnwg1a3i7vg7lni7wxm50q-compiler-rt-libc-x86_64-w64-mingw32-21.1.8-dev' '/nix/store/kmli5fdisbsj8j58aqyl5ka7k54ic104-compiler-rt-libc-x86_64-w64-mingw32-21.1.8' )
-preferLocalBuild='1'
-export preferLocalBuild
-declare -a fixupOutputHooks=('if [ -z "${dontPatchELF-}" ]; then patchELF "$prefix"; fi' 'if [[ -z "${noAuditTmpdir-}" && -e "$prefix" ]]; then auditTmpdir "$prefix"; fi' 'if [ -z "${dontGzipMan-}" ]; then compressManPages "$prefix"; fi' '_moveLib64' '_moveSbin' '_moveSystemdUserUnits' 'patchShebangsAuto' '_pruneLibtoolFiles' '_doStrip' )
-declare -a propagatedBuildDepFiles=('propagated-build-build-deps' 'propagated-native-build-inputs' 'propagated-build-target-deps' )
-declare -a envBuildBuildHooks=()
-shell='/nix/store/hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20/bin/bash'
-export shell
-declare -a unpackCmdHooks=('_defaultUnpack' )
-CMAKE_INCLUDE_PATH='/nix/store/07pismcxcb118acfjxq9kkiqvbrkry43-bash-interactive-5.3p20-dev/include:/nix/store/qmgkff2y21flgnvzhmq95hsh1b2a81g5-glfw-3.4-dev/include:/nix/store/2mwa4dwl85hpqjsc8m92k3bqviqm5c1n-libglvnd-1.7.0-dev/include:/nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/include:/nix/store/116jyy1j92hh36f1qpggp13f9cbhq0l9-libx11-1.8.14-dev/include:/nix/store/vmk9saz7p9k5g94k6387qyfy4w1gl45c-xorgproto-2025.1/include:/nix/store/9zvbir9x39wgxzpp8k6sw9rzqv54z1mz-libxrandr-1.5.5-dev/include:/nix/store/96vj05171pz0dr2l4abhsch577dsgikf-libxrender-0.9.13-dev/include:/nix/store/l2pzrx43a8ccn9nhvmynd280g0saskk0-libxi-1.8.4-dev/include:/nix/store/lr8whlalis66zlf1gv5fgd9kb3ifin5g-libxext-1.3.7-dev/include:/nix/store/rhhzcc32hljnq5kvfm9fc4lxcl6a2awh-libxau-1.0.12-dev/include:/nix/store/8kz3jnsg4xg83kx97drd63gnyjq5f3li-libxfixes-6.0.2-dev/include:/nix/store/65nx2bp96aplylvq0bmrr38xqlcd883f-libxxf86vm-1.1.7-dev/include:/nix/store/04w65w967q2ml4zfibkmqyw23klbv8md-libxcursor-1.2.3-dev/include:/nix/store/ngba5y3mf7w6xfjbxalfxg3wh0j79h65-assimp-6.0.5-dev/include:/nix/store/dj7w4a185nns37bgfwig8sa6rnr8g2yf-compiler-rt-libc-21.1.8-dev/include:/nix/store/a6g1sb6khclnwg1a3i7vg7lni7wxm50q-compiler-rt-libc-x86_64-w64-mingw32-21.1.8-dev/include'
-export CMAKE_INCLUDE_PATH
-builder='/nix/store/hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20/bin/bash'
-export builder
-declare -a pkgsBuildTarget=()
-DEVENV_PROFILE='/nix/store/wwv3lrfix5y7j0h4a3ya1l6d7vwgs4q1-devenv-profile'
-export DEVENV_PROFILE
-BASH='/nix/store/hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20/bin/bash'
-allowSubstitutes=''
-export allowSubstitutes
-HOST_PATH='/nix/store/0grygvjlyyrjmfr7icmnfvmm7000ni4y-compiler-rt-libc-21.1.8/bin:/nix/store/a50ml7za6h61m4mv4cdbvkl33c6sx5yn-coreutils-9.12/bin:/nix/store/5zsc280i2i7bqgjn7kln87w1ss6li22f-findutils-4.11.0/bin:/nix/store/4ar4316ix4npp991142wq8x5i129c7pd-diffutils-3.12/bin:/nix/store/x275j18p7dx6kv7vfj45saapbhbljia4-gnused-4.10/bin:/nix/store/5sgjjiqn90zmvlvlgadw7ss00nn3hpjb-gnugrep-3.12/bin:/nix/store/6jw5614njszmn5v325j9lq1fwp4p6lyx-gawk-5.4.1/bin:/nix/store/7g2i4irm3d2yvbwan7c3gr4pkgwc313p-gnutar-1.35/bin:/nix/store/pd6kmgkpz1bmpck9sc2yr520hmvrzm1l-gzip-1.15/bin:/nix/store/ic27066xy2xgdddziwnnh7kl6gx25mps-bzip2-1.0.8-bin/bin:/nix/store/xajdnxzflx2calfnqvvjh5zb6lmmjiaa-gnumake-4.4.1/bin:/nix/store/hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20/bin:/nix/store/jjx4z5lamb00psmiyag0fqmc8gy2i640-patch-2.8.1/bin:/nix/store/6mm66zaj29q72pcax4xhzgh4vwp6qy0y-xz-5.8.4-bin/bin:/nix/store/4d81lw0vjpxpaf3d5shahwp2a3hs446s-file-5.48/bin'
-export HOST_PATH
-PKG_CONFIG_PATH='/nix/store/07pismcxcb118acfjxq9kkiqvbrkry43-bash-interactive-5.3p20-dev/lib/pkgconfig:/nix/store/qmgkff2y21flgnvzhmq95hsh1b2a81g5-glfw-3.4-dev/lib/pkgconfig:/nix/store/2mwa4dwl85hpqjsc8m92k3bqviqm5c1n-libglvnd-1.7.0-dev/lib/pkgconfig:/nix/store/116jyy1j92hh36f1qpggp13f9cbhq0l9-libx11-1.8.14-dev/lib/pkgconfig:/nix/store/vmk9saz7p9k5g94k6387qyfy4w1gl45c-xorgproto-2025.1/share/pkgconfig:/nix/store/9zvbir9x39wgxzpp8k6sw9rzqv54z1mz-libxrandr-1.5.5-dev/lib/pkgconfig:/nix/store/96vj05171pz0dr2l4abhsch577dsgikf-libxrender-0.9.13-dev/lib/pkgconfig:/nix/store/l2pzrx43a8ccn9nhvmynd280g0saskk0-libxi-1.8.4-dev/lib/pkgconfig:/nix/store/lr8whlalis66zlf1gv5fgd9kb3ifin5g-libxext-1.3.7-dev/lib/pkgconfig:/nix/store/rhhzcc32hljnq5kvfm9fc4lxcl6a2awh-libxau-1.0.12-dev/lib/pkgconfig:/nix/store/8kz3jnsg4xg83kx97drd63gnyjq5f3li-libxfixes-6.0.2-dev/lib/pkgconfig:/nix/store/65nx2bp96aplylvq0bmrr38xqlcd883f-libxxf86vm-1.1.7-dev/lib/pkgconfig:/nix/store/04w65w967q2ml4zfibkmqyw23klbv8md-libxcursor-1.2.3-dev/lib/pkgconfig:/nix/store/ngba5y3mf7w6xfjbxalfxg3wh0j79h65-assimp-6.0.5-dev/lib/pkgconfig'
-export PKG_CONFIG_PATH
-SIZE='size'
-export SIZE
-declare -a pkgsTargetTarget=()
-hardeningDisable=''
-export hardeningDisable
-NIX_LDFLAGS='-rpath /nix/store/hj6jnq9ba93x0myawwijjapyiisnji6j-devenv-shell-env/lib  -L/nix/store/k2jxjvfh80wzdw0r11rybb7vcmiccwyy-clang-tools-21.1.8/lib -L/nix/store/k2jxjvfh80wzdw0r11rybb7vcmiccwyy-clang-tools-21.1.8/lib -L/nix/store/k2jxjvfh80wzdw0r11rybb7vcmiccwyy-clang-tools-21.1.8/lib -L/nix/store/j6crvk2m147s1wp0gs26iyqm26srchxz-libglvnd-1.7.0/lib -L/nix/store/j6crvk2m147s1wp0gs26iyqm26srchxz-libglvnd-1.7.0/lib -L/nix/store/j6crvk2m147s1wp0gs26iyqm26srchxz-libglvnd-1.7.0/lib -L/nix/store/l1dc43vyhg99zdwwyb988vkizbm71v42-glfw-3.4/lib -L/nix/store/l1dc43vyhg99zdwwyb988vkizbm71v42-glfw-3.4/lib -L/nix/store/l1dc43vyhg99zdwwyb988vkizbm71v42-glfw-3.4/lib -L/nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/lib -L/nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/lib -L/nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/lib -L/nix/store/nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14/lib -L/nix/store/nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14/lib -L/nix/store/nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14/lib -L/nix/store/rqq907s6kn0d7b2n737c5v6qqgbp5p8x-libxrender-0.9.13/lib -L/nix/store/rqq907s6kn0d7b2n737c5v6qqgbp5p8x-libxrender-0.9.13/lib -L/nix/store/rqq907s6kn0d7b2n737c5v6qqgbp5p8x-libxrender-0.9.13/lib -L/nix/store/s50a95k9yig5a9y1v014yg47kj0cy638-libxrandr-1.5.5/lib -L/nix/store/s50a95k9yig5a9y1v014yg47kj0cy638-libxrandr-1.5.5/lib -L/nix/store/s50a95k9yig5a9y1v014yg47kj0cy638-libxrandr-1.5.5/lib -L/nix/store/1vf3gs73myaha9a90w4s29z0v0vprs5w-libxau-1.0.12/lib -L/nix/store/1vf3gs73myaha9a90w4s29z0v0vprs5w-libxau-1.0.12/lib -L/nix/store/1vf3gs73myaha9a90w4s29z0v0vprs5w-libxau-1.0.12/lib -L/nix/store/ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7/lib -L/nix/store/ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7/lib -L/nix/store/ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7/lib -L/nix/store/hhp85inw9g37xmgqny2ii4bdrfy06fwj-libxfixes-6.0.2/lib -L/nix/store/hhp85inw9g37xmgqny2ii4bdrfy06fwj-libxfixes-6.0.2/lib -L/nix/store/hhp85inw9g37xmgqny2ii4bdrfy06fwj-libxfixes-6.0.2/lib -L/nix/store/cyhr3klhvaggc0bcqqb67b25ly33bgfg-libxi-1.8.4/lib -L/nix/store/cyhr3klhvaggc0bcqqb67b25ly33bgfg-libxi-1.8.4/lib -L/nix/store/cyhr3klhvaggc0bcqqb67b25ly33bgfg-libxi-1.8.4/lib -L/nix/store/hnc70ljl3bkjd21979s3r5pqwn8kar3q-libxxf86vm-1.1.7/lib -L/nix/store/hnc70ljl3bkjd21979s3r5pqwn8kar3q-libxxf86vm-1.1.7/lib -L/nix/store/hnc70ljl3bkjd21979s3r5pqwn8kar3q-libxxf86vm-1.1.7/lib -L/nix/store/r3j78xcnqf1jl46gj7jj3bdvijyk0nvv-libxcursor-1.2.3/lib -L/nix/store/r3j78xcnqf1jl46gj7jj3bdvijyk0nvv-libxcursor-1.2.3/lib -L/nix/store/r3j78xcnqf1jl46gj7jj3bdvijyk0nvv-libxcursor-1.2.3/lib -L/nix/store/d6wpywxzwl84ziibxb918lfiqq2qad6z-assimp-6.0.5-lib/lib -L/nix/store/d6wpywxzwl84ziibxb918lfiqq2qad6z-assimp-6.0.5-lib/lib -L/nix/store/d6wpywxzwl84ziibxb918lfiqq2qad6z-assimp-6.0.5-lib/lib -L/nix/store/k2jxjvfh80wzdw0r11rybb7vcmiccwyy-clang-tools-21.1.8/lib -L/nix/store/k2jxjvfh80wzdw0r11rybb7vcmiccwyy-clang-tools-21.1.8/lib -L/nix/store/k2jxjvfh80wzdw0r11rybb7vcmiccwyy-clang-tools-21.1.8/lib -L/nix/store/j6crvk2m147s1wp0gs26iyqm26srchxz-libglvnd-1.7.0/lib -L/nix/store/j6crvk2m147s1wp0gs26iyqm26srchxz-libglvnd-1.7.0/lib -L/nix/store/j6crvk2m147s1wp0gs26iyqm26srchxz-libglvnd-1.7.0/lib -L/nix/store/l1dc43vyhg99zdwwyb988vkizbm71v42-glfw-3.4/lib -L/nix/store/l1dc43vyhg99zdwwyb988vkizbm71v42-glfw-3.4/lib -L/nix/store/l1dc43vyhg99zdwwyb988vkizbm71v42-glfw-3.4/lib -L/nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/lib -L/nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/lib -L/nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/lib -L/nix/store/nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14/lib -L/nix/store/nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14/lib -L/nix/store/nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14/lib -L/nix/store/rqq907s6kn0d7b2n737c5v6qqgbp5p8x-libxrender-0.9.13/lib -L/nix/store/rqq907s6kn0d7b2n737c5v6qqgbp5p8x-libxrender-0.9.13/lib -L/nix/store/rqq907s6kn0d7b2n737c5v6qqgbp5p8x-libxrender-0.9.13/lib -L/nix/store/s50a95k9yig5a9y1v014yg47kj0cy638-libxrandr-1.5.5/lib -L/nix/store/s50a95k9yig5a9y1v014yg47kj0cy638-libxrandr-1.5.5/lib -L/nix/store/s50a95k9yig5a9y1v014yg47kj0cy638-libxrandr-1.5.5/lib -L/nix/store/1vf3gs73myaha9a90w4s29z0v0vprs5w-libxau-1.0.12/lib -L/nix/store/1vf3gs73myaha9a90w4s29z0v0vprs5w-libxau-1.0.12/lib -L/nix/store/1vf3gs73myaha9a90w4s29z0v0vprs5w-libxau-1.0.12/lib -L/nix/store/ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7/lib -L/nix/store/ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7/lib -L/nix/store/ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7/lib -L/nix/store/hhp85inw9g37xmgqny2ii4bdrfy06fwj-libxfixes-6.0.2/lib -L/nix/store/hhp85inw9g37xmgqny2ii4bdrfy06fwj-libxfixes-6.0.2/lib -L/nix/store/hhp85inw9g37xmgqny2ii4bdrfy06fwj-libxfixes-6.0.2/lib -L/nix/store/cyhr3klhvaggc0bcqqb67b25ly33bgfg-libxi-1.8.4/lib -L/nix/store/cyhr3klhvaggc0bcqqb67b25ly33bgfg-libxi-1.8.4/lib -L/nix/store/cyhr3klhvaggc0bcqqb67b25ly33bgfg-libxi-1.8.4/lib -L/nix/store/hnc70ljl3bkjd21979s3r5pqwn8kar3q-libxxf86vm-1.1.7/lib -L/nix/store/hnc70ljl3bkjd21979s3r5pqwn8kar3q-libxxf86vm-1.1.7/lib -L/nix/store/hnc70ljl3bkjd21979s3r5pqwn8kar3q-libxxf86vm-1.1.7/lib -L/nix/store/r3j78xcnqf1jl46gj7jj3bdvijyk0nvv-libxcursor-1.2.3/lib -L/nix/store/r3j78xcnqf1jl46gj7jj3bdvijyk0nvv-libxcursor-1.2.3/lib -L/nix/store/r3j78xcnqf1jl46gj7jj3bdvijyk0nvv-libxcursor-1.2.3/lib -L/nix/store/d6wpywxzwl84ziibxb918lfiqq2qad6z-assimp-6.0.5-lib/lib -L/nix/store/d6wpywxzwl84ziibxb918lfiqq2qad6z-assimp-6.0.5-lib/lib -L/nix/store/d6wpywxzwl84ziibxb918lfiqq2qad6z-assimp-6.0.5-lib/lib'
-export NIX_LDFLAGS
-NM='nm'
-export NM
-outputDoc='out'
-WINDRES='x86_64-w64-mingw32-windres'
-export WINDRES
-NIX_CC='/nix/store/ii6p6kc1brz3vycqg88q4zb4xd2dmqwp-gcc-wrapper-16.2.0'
-export NIX_CC
-OBJDUMP='objdump'
-export OBJDUMP
-RANLIB='ranlib'
-export RANLIB
-declare -a envHostTargetHooks=('addCMakeParams' 'ccWrapper_addCVars' 'bintoolsWrapper_addLDVars' 'ccWrapper_addCVars' 'bintoolsWrapper_addLDVars' 'pkgConfigWrapper_addPkgConfigPath' 'ccWrapper_addCVars' 'bintoolsWrapper_addLDVars' )
-declare -a envBuildHostHooks=()
-declare -a pkgsHostTarget=()
-phases='buildPhase'
-export phases
-NIX_CC_WRAPPER_TARGET_HOST_x86_64_w64_mingw32='1'
-export NIX_CC_WRAPPER_TARGET_HOST_x86_64_w64_mingw32
-outputInfo='out'
-depsHostHostPropagated=''
-export depsHostHostPropagated
-declare -a envBuildTargetHooks=()
-buildInputs=''
-export buildInputs
-NIX_BINTOOLS_WRAPPER_TARGET_HOST_x86_64_w64_mingw32='1'
-export NIX_BINTOOLS_WRAPPER_TARGET_HOST_x86_64_w64_mingw32
-isystem_seen=''
-outputLib='out'
-preConfigurePhases=' updateAutotoolsGnuConfigScriptsPhase'
-OSTYPE='linux-gnu'
-DEVENV_ROOT='/home/chevre/Coding/fps'
-export DEVENV_ROOT
-outputDevman='out'
-CONFIG_SHELL='/nix/store/hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20/bin/bash'
-export CONFIG_SHELL
-DEVENV_DOTFILE='/home/chevre/Coding/fps/.devenv'
-export DEVENV_DOTFILE
-depsBuildTargetPropagated=''
-export depsBuildTargetPropagated
-initialPath='/nix/store/a50ml7za6h61m4mv4cdbvkl33c6sx5yn-coreutils-9.12 /nix/store/5zsc280i2i7bqgjn7kln87w1ss6li22f-findutils-4.11.0 /nix/store/4ar4316ix4npp991142wq8x5i129c7pd-diffutils-3.12 /nix/store/x275j18p7dx6kv7vfj45saapbhbljia4-gnused-4.10 /nix/store/5sgjjiqn90zmvlvlgadw7ss00nn3hpjb-gnugrep-3.12 /nix/store/6jw5614njszmn5v325j9lq1fwp4p6lyx-gawk-5.4.1 /nix/store/7g2i4irm3d2yvbwan7c3gr4pkgwc313p-gnutar-1.35 /nix/store/pd6kmgkpz1bmpck9sc2yr520hmvrzm1l-gzip-1.15 /nix/store/ic27066xy2xgdddziwnnh7kl6gx25mps-bzip2-1.0.8-bin /nix/store/xajdnxzflx2calfnqvvjh5zb6lmmjiaa-gnumake-4.4.1 /nix/store/hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20 /nix/store/jjx4z5lamb00psmiyag0fqmc8gy2i640-patch-2.8.1 /nix/store/6mm66zaj29q72pcax4xhzgh4vwp6qy0y-xz-5.8.4-bin /nix/store/4d81lw0vjpxpaf3d5shahwp2a3hs446s-file-5.48'
-PATH='/nix/store/lfm00fnq66xfgbn099vqckabyl5jllz6-bash-interactive-5.3p20/bin:/nix/store/k2jxjvfh80wzdw0r11rybb7vcmiccwyy-clang-tools-21.1.8/bin:/nix/store/9xdayymn5yh1c98hg12d13d3ir0sxd4x-cmake-4.4.4/bin:/nix/store/i06k0vff51bd0w1drji9jm70ilgp5qja-ccls-0.20250815.1/bin:/nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/bin:/nix/store/s6lm46rqic1iy59v14lc2jafl375fwyd-assimp-6.0.5/bin:/nix/store/xjvnndnlp58385j5wvb55xzfyvh8zdmp-clang-wrapper-21.1.8/bin:/nix/store/7b5pjzbhyj76idg3l4360961nyskhjdj-clang-21.1.8/bin:/nix/store/53wag47axb3bjnwn0imzksh4c9w3mgx7-glibc-2.44-57-bin/bin:/nix/store/a50ml7za6h61m4mv4cdbvkl33c6sx5yn-coreutils-9.12/bin:/nix/store/0i8mj9sjy5q26ngk544almwf14b7h8r9-binutils-wrapper-2.46/bin:/nix/store/45qppvrgigcmyjina7a6p82f2pf5kzmr-binutils-2.46/bin:/nix/store/wmjr8nfd1hrwdfvqd5msj7lc677vcxxq-x86_64-w64-mingw32-clang-wrapper-21.1.8/bin:/nix/store/7nvddfnd9sbwpci8zvm0m8k046gpxgb3-x86_64-w64-mingw32-binutils-wrapper-2.46/bin:/nix/store/d5w508r6i6fmxjgcy95jflsc8c03krny-x86_64-w64-mingw32-binutils-2.46/bin:/nix/store/mhq8zg6nwlv2fjhqac0ikvl9f541irp3-pkg-config-wrapper-0.29.2/bin:/nix/store/61x24n3w879ayzpcjzijqsg1pc2lvavy-patchelf-0.15.2/bin:/nix/store/ii6p6kc1brz3vycqg88q4zb4xd2dmqwp-gcc-wrapper-16.2.0/bin:/nix/store/rp1zq1p0rjfdg99rb2cfs14871y6cqaj-gcc-16.2.0/bin:/nix/store/vpk4jmp902lmp1jgv9k9265hvybh8b1p-binutils-wrapper-2.46/bin:/nix/store/0grygvjlyyrjmfr7icmnfvmm7000ni4y-compiler-rt-libc-21.1.8/bin:/nix/store/a50ml7za6h61m4mv4cdbvkl33c6sx5yn-coreutils-9.12/bin:/nix/store/5zsc280i2i7bqgjn7kln87w1ss6li22f-findutils-4.11.0/bin:/nix/store/4ar4316ix4npp991142wq8x5i129c7pd-diffutils-3.12/bin:/nix/store/x275j18p7dx6kv7vfj45saapbhbljia4-gnused-4.10/bin:/nix/store/5sgjjiqn90zmvlvlgadw7ss00nn3hpjb-gnugrep-3.12/bin:/nix/store/6jw5614njszmn5v325j9lq1fwp4p6lyx-gawk-5.4.1/bin:/nix/store/7g2i4irm3d2yvbwan7c3gr4pkgwc313p-gnutar-1.35/bin:/nix/store/pd6kmgkpz1bmpck9sc2yr520hmvrzm1l-gzip-1.15/bin:/nix/store/ic27066xy2xgdddziwnnh7kl6gx25mps-bzip2-1.0.8-bin/bin:/nix/store/xajdnxzflx2calfnqvvjh5zb6lmmjiaa-gnumake-4.4.1/bin:/nix/store/hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20/bin:/nix/store/jjx4z5lamb00psmiyag0fqmc8gy2i640-patch-2.8.1/bin:/nix/store/6mm66zaj29q72pcax4xhzgh4vwp6qy0y-xz-5.8.4-bin/bin:/nix/store/4d81lw0vjpxpaf3d5shahwp2a3hs446s-file-5.48/bin'
-export PATH
+name='devenv-shell-env'
+export name
 depsBuildTarget=''
 export depsBuildTarget
+dontAddDisableDepTrack='1'
+export dontAddDisableDepTrack
+__structuredAttrs=''
+export __structuredAttrs
+defaultBuildInputs=''
+RANLIB='ranlib'
+export RANLIB
+doCheck=''
+export doCheck
+declare -a envHostTargetHooks=('addCMakeParams' 'ccWrapper_addCVars' 'bintoolsWrapper_addLDVars' 'ccWrapper_addCVars' 'bintoolsWrapper_addLDVars' 'pkgConfigWrapper_addPkgConfigPath' 'ccWrapper_addCVars' 'bintoolsWrapper_addLDVars' )
+strictDeps=''
+export strictDeps
+AR='ar'
+export AR
+OPTERR='1'
+isystem_seen=''
+NIX_BINTOOLS_WRAPPER_TARGET_HOST_x86_64_w64_mingw32='1'
+export NIX_BINTOOLS_WRAPPER_TARGET_HOST_x86_64_w64_mingw32
+configureFlags=''
+export configureFlags
+phases='buildPhase'
+export phases
+OSTYPE='linux-gnu'
+defaultNativeBuildInputs='/nix/store/61x24n3w879ayzpcjzijqsg1pc2lvavy-patchelf-0.15.2 /nix/store/mx9g3gy5v63pm62130vbb1npz6fp2kf2-update-autotools-gnu-config-scripts-hook /nix/store/0y5xmdb7qfvimjwbq7ibg1xdgkgjwqng-no-broken-symlinks.sh /nix/store/cv1d7p48379km6a85h4zp6kr86brh32q-audit-tmpdir.sh /nix/store/85clx3b0xkdf58jn161iy80y5223ilbi-compress-man-pages.sh /nix/store/p3l1a5y7nllfyrjn2krlwgcc3z0cd3fq-make-symlinks-relative.sh /nix/store/5yzw0vhkyszf2d179m0qfkgxmp5wjjx4-move-docs.sh /nix/store/fyaryjvghbkpfnsyw97hb3lyb37s1pd6-move-lib64.sh /nix/store/kd4xwxjpjxi71jkm6ka0np72if9rm3y0-move-sbin.sh /nix/store/pag6l61paj1dc9sv15l7bm5c17xn5kyk-move-systemd-user-units.sh /nix/store/yzh0fbrlmkv6m2y6km6zn6mwnwdv51xf-multiple-outputs.sh /nix/store/x8c40nfigps493a07sdr2pm5s9j1cdc0-patch-shebangs.sh /nix/store/cickvswrvann041nqxb0rxilc46svw1n-prune-libtool-files.sh /nix/store/xyff06pkhki3qy1ls77w10s0v79c9il0-reproducible-builds.sh /nix/store/z7k98578dfzi6l3hsvbivzm7hfqlk0zc-set-source-date-epoch-to-latest.sh /nix/store/89igyzp72y4ky0qyj4x5r52z84w203ki-strip.sh /nix/store/ii6p6kc1brz3vycqg88q4zb4xd2dmqwp-gcc-wrapper-16.2.0'
+declare -a envBuildBuildHooks=()
+declare -a envBuildTargetHooks=()
+out='/nix/store/hj6jnq9ba93x0myawwijjapyiisnji6j-devenv-shell-env'
+export out
+outputDevman='out'
+IN_NIX_SHELL='impure'
+export IN_NIX_SHELL
+allowSubstitutes=''
+export allowSubstitutes
+NIX_CFLAGS_COMPILE=' -frandom-seed=hj6jnq9ba9 -isystem /nix/store/07pismcxcb118acfjxq9kkiqvbrkry43-bash-interactive-5.3p20-dev/include -isystem /nix/store/07pismcxcb118acfjxq9kkiqvbrkry43-bash-interactive-5.3p20-dev/include -isystem /nix/store/07pismcxcb118acfjxq9kkiqvbrkry43-bash-interactive-5.3p20-dev/include -isystem /nix/store/qmgkff2y21flgnvzhmq95hsh1b2a81g5-glfw-3.4-dev/include -isystem /nix/store/qmgkff2y21flgnvzhmq95hsh1b2a81g5-glfw-3.4-dev/include -isystem /nix/store/qmgkff2y21flgnvzhmq95hsh1b2a81g5-glfw-3.4-dev/include -isystem /nix/store/2mwa4dwl85hpqjsc8m92k3bqviqm5c1n-libglvnd-1.7.0-dev/include -isystem /nix/store/2mwa4dwl85hpqjsc8m92k3bqviqm5c1n-libglvnd-1.7.0-dev/include -isystem /nix/store/2mwa4dwl85hpqjsc8m92k3bqviqm5c1n-libglvnd-1.7.0-dev/include -isystem /nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/include -isystem /nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/include -isystem /nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/include -isystem /nix/store/116jyy1j92hh36f1qpggp13f9cbhq0l9-libx11-1.8.14-dev/include -isystem /nix/store/116jyy1j92hh36f1qpggp13f9cbhq0l9-libx11-1.8.14-dev/include -isystem /nix/store/116jyy1j92hh36f1qpggp13f9cbhq0l9-libx11-1.8.14-dev/include -isystem /nix/store/vmk9saz7p9k5g94k6387qyfy4w1gl45c-xorgproto-2025.1/include -isystem /nix/store/vmk9saz7p9k5g94k6387qyfy4w1gl45c-xorgproto-2025.1/include -isystem /nix/store/vmk9saz7p9k5g94k6387qyfy4w1gl45c-xorgproto-2025.1/include -isystem /nix/store/9zvbir9x39wgxzpp8k6sw9rzqv54z1mz-libxrandr-1.5.5-dev/include -isystem /nix/store/9zvbir9x39wgxzpp8k6sw9rzqv54z1mz-libxrandr-1.5.5-dev/include -isystem /nix/store/9zvbir9x39wgxzpp8k6sw9rzqv54z1mz-libxrandr-1.5.5-dev/include -isystem /nix/store/96vj05171pz0dr2l4abhsch577dsgikf-libxrender-0.9.13-dev/include -isystem /nix/store/96vj05171pz0dr2l4abhsch577dsgikf-libxrender-0.9.13-dev/include -isystem /nix/store/96vj05171pz0dr2l4abhsch577dsgikf-libxrender-0.9.13-dev/include -isystem /nix/store/l2pzrx43a8ccn9nhvmynd280g0saskk0-libxi-1.8.4-dev/include -isystem /nix/store/l2pzrx43a8ccn9nhvmynd280g0saskk0-libxi-1.8.4-dev/include -isystem /nix/store/l2pzrx43a8ccn9nhvmynd280g0saskk0-libxi-1.8.4-dev/include -isystem /nix/store/lr8whlalis66zlf1gv5fgd9kb3ifin5g-libxext-1.3.7-dev/include -isystem /nix/store/lr8whlalis66zlf1gv5fgd9kb3ifin5g-libxext-1.3.7-dev/include -isystem /nix/store/lr8whlalis66zlf1gv5fgd9kb3ifin5g-libxext-1.3.7-dev/include -isystem /nix/store/rhhzcc32hljnq5kvfm9fc4lxcl6a2awh-libxau-1.0.12-dev/include -isystem /nix/store/rhhzcc32hljnq5kvfm9fc4lxcl6a2awh-libxau-1.0.12-dev/include -isystem /nix/store/rhhzcc32hljnq5kvfm9fc4lxcl6a2awh-libxau-1.0.12-dev/include -isystem /nix/store/8kz3jnsg4xg83kx97drd63gnyjq5f3li-libxfixes-6.0.2-dev/include -isystem /nix/store/8kz3jnsg4xg83kx97drd63gnyjq5f3li-libxfixes-6.0.2-dev/include -isystem /nix/store/8kz3jnsg4xg83kx97drd63gnyjq5f3li-libxfixes-6.0.2-dev/include -isystem /nix/store/65nx2bp96aplylvq0bmrr38xqlcd883f-libxxf86vm-1.1.7-dev/include -isystem /nix/store/65nx2bp96aplylvq0bmrr38xqlcd883f-libxxf86vm-1.1.7-dev/include -isystem /nix/store/65nx2bp96aplylvq0bmrr38xqlcd883f-libxxf86vm-1.1.7-dev/include -isystem /nix/store/04w65w967q2ml4zfibkmqyw23klbv8md-libxcursor-1.2.3-dev/include -isystem /nix/store/04w65w967q2ml4zfibkmqyw23klbv8md-libxcursor-1.2.3-dev/include -isystem /nix/store/04w65w967q2ml4zfibkmqyw23klbv8md-libxcursor-1.2.3-dev/include -isystem /nix/store/ngba5y3mf7w6xfjbxalfxg3wh0j79h65-assimp-6.0.5-dev/include -isystem /nix/store/ngba5y3mf7w6xfjbxalfxg3wh0j79h65-assimp-6.0.5-dev/include -isystem /nix/store/ngba5y3mf7w6xfjbxalfxg3wh0j79h65-assimp-6.0.5-dev/include -isystem /nix/store/dj7w4a185nns37bgfwig8sa6rnr8g2yf-compiler-rt-libc-21.1.8-dev/include -isystem /nix/store/dj7w4a185nns37bgfwig8sa6rnr8g2yf-compiler-rt-libc-21.1.8-dev/include -isystem /nix/store/dj7w4a185nns37bgfwig8sa6rnr8g2yf-compiler-rt-libc-21.1.8-dev/include -isystem /nix/store/a6g1sb6khclnwg1a3i7vg7lni7wxm50q-compiler-rt-libc-x86_64-w64-mingw32-21.1.8-dev/include -isystem /nix/store/a6g1sb6khclnwg1a3i7vg7lni7wxm50q-compiler-rt-libc-x86_64-w64-mingw32-21.1.8-dev/include -isystem /nix/store/a6g1sb6khclnwg1a3i7vg7lni7wxm50q-compiler-rt-libc-x86_64-w64-mingw32-21.1.8-dev/include -isystem /nix/store/07pismcxcb118acfjxq9kkiqvbrkry43-bash-interactive-5.3p20-dev/include -isystem /nix/store/07pismcxcb118acfjxq9kkiqvbrkry43-bash-interactive-5.3p20-dev/include -isystem /nix/store/07pismcxcb118acfjxq9kkiqvbrkry43-bash-interactive-5.3p20-dev/include -isystem /nix/store/qmgkff2y21flgnvzhmq95hsh1b2a81g5-glfw-3.4-dev/include -isystem /nix/store/qmgkff2y21flgnvzhmq95hsh1b2a81g5-glfw-3.4-dev/include -isystem /nix/store/qmgkff2y21flgnvzhmq95hsh1b2a81g5-glfw-3.4-dev/include -isystem /nix/store/2mwa4dwl85hpqjsc8m92k3bqviqm5c1n-libglvnd-1.7.0-dev/include -isystem /nix/store/2mwa4dwl85hpqjsc8m92k3bqviqm5c1n-libglvnd-1.7.0-dev/include -isystem /nix/store/2mwa4dwl85hpqjsc8m92k3bqviqm5c1n-libglvnd-1.7.0-dev/include -isystem /nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/include -isystem /nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/include -isystem /nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2/include -isystem /nix/store/116jyy1j92hh36f1qpggp13f9cbhq0l9-libx11-1.8.14-dev/include -isystem /nix/store/116jyy1j92hh36f1qpggp13f9cbhq0l9-libx11-1.8.14-dev/include -isystem /nix/store/116jyy1j92hh36f1qpggp13f9cbhq0l9-libx11-1.8.14-dev/include -isystem /nix/store/vmk9saz7p9k5g94k6387qyfy4w1gl45c-xorgproto-2025.1/include -isystem /nix/store/vmk9saz7p9k5g94k6387qyfy4w1gl45c-xorgproto-2025.1/include -isystem /nix/store/vmk9saz7p9k5g94k6387qyfy4w1gl45c-xorgproto-2025.1/include -isystem /nix/store/9zvbir9x39wgxzpp8k6sw9rzqv54z1mz-libxrandr-1.5.5-dev/include -isystem /nix/store/9zvbir9x39wgxzpp8k6sw9rzqv54z1mz-libxrandr-1.5.5-dev/include -isystem /nix/store/9zvbir9x39wgxzpp8k6sw9rzqv54z1mz-libxrandr-1.5.5-dev/include -isystem /nix/store/96vj05171pz0dr2l4abhsch577dsgikf-libxrender-0.9.13-dev/include -isystem /nix/store/96vj05171pz0dr2l4abhsch577dsgikf-libxrender-0.9.13-dev/include -isystem /nix/store/96vj05171pz0dr2l4abhsch577dsgikf-libxrender-0.9.13-dev/include -isystem /nix/store/l2pzrx43a8ccn9nhvmynd280g0saskk0-libxi-1.8.4-dev/include -isystem /nix/store/l2pzrx43a8ccn9nhvmynd280g0saskk0-libxi-1.8.4-dev/include -isystem /nix/store/l2pzrx43a8ccn9nhvmynd280g0saskk0-libxi-1.8.4-dev/include -isystem /nix/store/lr8whlalis66zlf1gv5fgd9kb3ifin5g-libxext-1.3.7-dev/include -isystem /nix/store/lr8whlalis66zlf1gv5fgd9kb3ifin5g-libxext-1.3.7-dev/include -isystem /nix/store/lr8whlalis66zlf1gv5fgd9kb3ifin5g-libxext-1.3.7-dev/include -isystem /nix/store/rhhzcc32hljnq5kvfm9fc4lxcl6a2awh-libxau-1.0.12-dev/include -isystem /nix/store/rhhzcc32hljnq5kvfm9fc4lxcl6a2awh-libxau-1.0.12-dev/include -isystem /nix/store/rhhzcc32hljnq5kvfm9fc4lxcl6a2awh-libxau-1.0.12-dev/include -isystem /nix/store/8kz3jnsg4xg83kx97drd63gnyjq5f3li-libxfixes-6.0.2-dev/include -isystem /nix/store/8kz3jnsg4xg83kx97drd63gnyjq5f3li-libxfixes-6.0.2-dev/include -isystem /nix/store/8kz3jnsg4xg83kx97drd63gnyjq5f3li-libxfixes-6.0.2-dev/include -isystem /nix/store/65nx2bp96aplylvq0bmrr38xqlcd883f-libxxf86vm-1.1.7-dev/include -isystem /nix/store/65nx2bp96aplylvq0bmrr38xqlcd883f-libxxf86vm-1.1.7-dev/include -isystem /nix/store/65nx2bp96aplylvq0bmrr38xqlcd883f-libxxf86vm-1.1.7-dev/include -isystem /nix/store/04w65w967q2ml4zfibkmqyw23klbv8md-libxcursor-1.2.3-dev/include -isystem /nix/store/04w65w967q2ml4zfibkmqyw23klbv8md-libxcursor-1.2.3-dev/include -isystem /nix/store/04w65w967q2ml4zfibkmqyw23klbv8md-libxcursor-1.2.3-dev/include -isystem /nix/store/ngba5y3mf7w6xfjbxalfxg3wh0j79h65-assimp-6.0.5-dev/include -isystem /nix/store/ngba5y3mf7w6xfjbxalfxg3wh0j79h65-assimp-6.0.5-dev/include -isystem /nix/store/ngba5y3mf7w6xfjbxalfxg3wh0j79h65-assimp-6.0.5-dev/include -isystem /nix/store/dj7w4a185nns37bgfwig8sa6rnr8g2yf-compiler-rt-libc-21.1.8-dev/include -isystem /nix/store/dj7w4a185nns37bgfwig8sa6rnr8g2yf-compiler-rt-libc-21.1.8-dev/include -isystem /nix/store/dj7w4a185nns37bgfwig8sa6rnr8g2yf-compiler-rt-libc-21.1.8-dev/include -isystem /nix/store/a6g1sb6khclnwg1a3i7vg7lni7wxm50q-compiler-rt-libc-x86_64-w64-mingw32-21.1.8-dev/include -isystem /nix/store/a6g1sb6khclnwg1a3i7vg7lni7wxm50q-compiler-rt-libc-x86_64-w64-mingw32-21.1.8-dev/include -isystem /nix/store/a6g1sb6khclnwg1a3i7vg7lni7wxm50q-compiler-rt-libc-x86_64-w64-mingw32-21.1.8-dev/include'
+export NIX_CFLAGS_COMPILE
+DEVENV_TASKS=''
+export DEVENV_TASKS
+outputDev='out'
+configurePhase='cmakeConfigurePhase'
+DEVENV_STATE='/home/chevre/Coding/fps/.devenv/state'
+export DEVENV_STATE
+declare -a postFixupHooks=('cmakePcfileCheckPhase' 'noBrokenSymlinksInAllOutputs' '_makeSymlinksRelative' '_multioutPropagateDev' )
+NIX_CC='/nix/store/ii6p6kc1brz3vycqg88q4zb4xd2dmqwp-gcc-wrapper-16.2.0'
+export NIX_CC
+declare -a propagatedTargetDepFiles=('propagated-target-target-deps' )
+declare -a pkgsBuildHost=('/nix/store/07pismcxcb118acfjxq9kkiqvbrkry43-bash-interactive-5.3p20-dev' '/nix/store/lfm00fnq66xfgbn099vqckabyl5jllz6-bash-interactive-5.3p20' '/nix/store/k2jxjvfh80wzdw0r11rybb7vcmiccwyy-clang-tools-21.1.8' '/nix/store/9xdayymn5yh1c98hg12d13d3ir0sxd4x-cmake-4.4.4' '/nix/store/i06k0vff51bd0w1drji9jm70ilgp5qja-ccls-0.20250815.1' '/nix/store/qmgkff2y21flgnvzhmq95hsh1b2a81g5-glfw-3.4-dev' '/nix/store/2mwa4dwl85hpqjsc8m92k3bqviqm5c1n-libglvnd-1.7.0-dev' '/nix/store/j6crvk2m147s1wp0gs26iyqm26srchxz-libglvnd-1.7.0' '/nix/store/l1dc43vyhg99zdwwyb988vkizbm71v42-glfw-3.4' '/nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2' '/nix/store/116jyy1j92hh36f1qpggp13f9cbhq0l9-libx11-1.8.14-dev' '/nix/store/vmk9saz7p9k5g94k6387qyfy4w1gl45c-xorgproto-2025.1' '/nix/store/nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14' '/nix/store/9zvbir9x39wgxzpp8k6sw9rzqv54z1mz-libxrandr-1.5.5-dev' '/nix/store/96vj05171pz0dr2l4abhsch577dsgikf-libxrender-0.9.13-dev' '/nix/store/rqq907s6kn0d7b2n737c5v6qqgbp5p8x-libxrender-0.9.13' '/nix/store/s50a95k9yig5a9y1v014yg47kj0cy638-libxrandr-1.5.5' '/nix/store/l2pzrx43a8ccn9nhvmynd280g0saskk0-libxi-1.8.4-dev' '/nix/store/lr8whlalis66zlf1gv5fgd9kb3ifin5g-libxext-1.3.7-dev' '/nix/store/rhhzcc32hljnq5kvfm9fc4lxcl6a2awh-libxau-1.0.12-dev' '/nix/store/1vf3gs73myaha9a90w4s29z0v0vprs5w-libxau-1.0.12' '/nix/store/ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7' '/nix/store/8kz3jnsg4xg83kx97drd63gnyjq5f3li-libxfixes-6.0.2-dev' '/nix/store/hhp85inw9g37xmgqny2ii4bdrfy06fwj-libxfixes-6.0.2' '/nix/store/cyhr3klhvaggc0bcqqb67b25ly33bgfg-libxi-1.8.4' '/nix/store/65nx2bp96aplylvq0bmrr38xqlcd883f-libxxf86vm-1.1.7-dev' '/nix/store/hnc70ljl3bkjd21979s3r5pqwn8kar3q-libxxf86vm-1.1.7' '/nix/store/04w65w967q2ml4zfibkmqyw23klbv8md-libxcursor-1.2.3-dev' '/nix/store/r3j78xcnqf1jl46gj7jj3bdvijyk0nvv-libxcursor-1.2.3' '/nix/store/ngba5y3mf7w6xfjbxalfxg3wh0j79h65-assimp-6.0.5-dev' '/nix/store/d6wpywxzwl84ziibxb918lfiqq2qad6z-assimp-6.0.5-lib' '/nix/store/s6lm46rqic1iy59v14lc2jafl375fwyd-assimp-6.0.5' '/nix/store/xjvnndnlp58385j5wvb55xzfyvh8zdmp-clang-wrapper-21.1.8' '/nix/store/0i8mj9sjy5q26ngk544almwf14b7h8r9-binutils-wrapper-2.46' '/nix/store/wmjr8nfd1hrwdfvqd5msj7lc677vcxxq-x86_64-w64-mingw32-clang-wrapper-21.1.8' '/nix/store/7nvddfnd9sbwpci8zvm0m8k046gpxgb3-x86_64-w64-mingw32-binutils-wrapper-2.46' '/nix/store/mhq8zg6nwlv2fjhqac0ikvl9f541irp3-pkg-config-wrapper-0.29.2' '/nix/store/61x24n3w879ayzpcjzijqsg1pc2lvavy-patchelf-0.15.2' '/nix/store/mx9g3gy5v63pm62130vbb1npz6fp2kf2-update-autotools-gnu-config-scripts-hook' '/nix/store/0y5xmdb7qfvimjwbq7ibg1xdgkgjwqng-no-broken-symlinks.sh' '/nix/store/cv1d7p48379km6a85h4zp6kr86brh32q-audit-tmpdir.sh' '/nix/store/85clx3b0xkdf58jn161iy80y5223ilbi-compress-man-pages.sh' '/nix/store/p3l1a5y7nllfyrjn2krlwgcc3z0cd3fq-make-symlinks-relative.sh' '/nix/store/5yzw0vhkyszf2d179m0qfkgxmp5wjjx4-move-docs.sh' '/nix/store/fyaryjvghbkpfnsyw97hb3lyb37s1pd6-move-lib64.sh' '/nix/store/kd4xwxjpjxi71jkm6ka0np72if9rm3y0-move-sbin.sh' '/nix/store/pag6l61paj1dc9sv15l7bm5c17xn5kyk-move-systemd-user-units.sh' '/nix/store/yzh0fbrlmkv6m2y6km6zn6mwnwdv51xf-multiple-outputs.sh' '/nix/store/x8c40nfigps493a07sdr2pm5s9j1cdc0-patch-shebangs.sh' '/nix/store/cickvswrvann041nqxb0rxilc46svw1n-prune-libtool-files.sh' '/nix/store/xyff06pkhki3qy1ls77w10s0v79c9il0-reproducible-builds.sh' '/nix/store/z7k98578dfzi6l3hsvbivzm7hfqlk0zc-set-source-date-epoch-to-latest.sh' '/nix/store/89igyzp72y4ky0qyj4x5r52z84w203ki-strip.sh' '/nix/store/ii6p6kc1brz3vycqg88q4zb4xd2dmqwp-gcc-wrapper-16.2.0' '/nix/store/vpk4jmp902lmp1jgv9k9265hvybh8b1p-binutils-wrapper-2.46' )
+READELF='readelf'
+export READELF
+DEVENV_PROFILE='/nix/store/wwv3lrfix5y7j0h4a3ya1l6d7vwgs4q1-devenv-profile'
+export DEVENV_PROFILE
+MACHTYPE='x86_64-pc-linux-gnu'
+NIX_STORE='/nix/store'
+export NIX_STORE
+buildInputs=''
+export buildInputs
+depsHostHostPropagated=''
+export depsHostHostPropagated
+OLDPWD=''
+export OLDPWD
+depsTargetTarget=''
+export depsTargetTarget
+NIX_BUILD_CORES='4'
+export NIX_BUILD_CORES
+NIX_BINTOOLS_WRAPPER_TARGET_HOST_x86_64_unknown_linux_gnu='1'
+export NIX_BINTOOLS_WRAPPER_TARGET_HOST_x86_64_unknown_linux_gnu
+outputs='out'
+export outputs
+hardeningDisable=''
+export hardeningDisable
+setOutputFlags=''
+CXX='g++'
+export CXX
+outputInclude='out'
+NM='nm'
+export NM
+outputMan='out'
+SIZE='size'
+export SIZE
 NIX_PKG_CONFIG_WRAPPER_TARGET_HOST_x86_64_unknown_linux_gnu='1'
 export NIX_PKG_CONFIG_WRAPPER_TARGET_HOST_x86_64_unknown_linux_gnu
-NIXPKGS_CMAKE_PREFIX_PATH='/nix/store/07pismcxcb118acfjxq9kkiqvbrkry43-bash-interactive-5.3p20-dev:/nix/store/lfm00fnq66xfgbn099vqckabyl5jllz6-bash-interactive-5.3p20:/nix/store/k2jxjvfh80wzdw0r11rybb7vcmiccwyy-clang-tools-21.1.8:/nix/store/9xdayymn5yh1c98hg12d13d3ir0sxd4x-cmake-4.4.4:/nix/store/i06k0vff51bd0w1drji9jm70ilgp5qja-ccls-0.20250815.1:/nix/store/qmgkff2y21flgnvzhmq95hsh1b2a81g5-glfw-3.4-dev:/nix/store/2mwa4dwl85hpqjsc8m92k3bqviqm5c1n-libglvnd-1.7.0-dev:/nix/store/j6crvk2m147s1wp0gs26iyqm26srchxz-libglvnd-1.7.0:/nix/store/l1dc43vyhg99zdwwyb988vkizbm71v42-glfw-3.4:/nix/store/000b7g0nqi237818s99w3x0by5m3iakf-gdb-17.2:/nix/store/116jyy1j92hh36f1qpggp13f9cbhq0l9-libx11-1.8.14-dev:/nix/store/vmk9saz7p9k5g94k6387qyfy4w1gl45c-xorgproto-2025.1:/nix/store/nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14:/nix/store/9zvbir9x39wgxzpp8k6sw9rzqv54z1mz-libxrandr-1.5.5-dev:/nix/store/96vj05171pz0dr2l4abhsch577dsgikf-libxrender-0.9.13-dev:/nix/store/rqq907s6kn0d7b2n737c5v6qqgbp5p8x-libxrender-0.9.13:/nix/store/s50a95k9yig5a9y1v014yg47kj0cy638-libxrandr-1.5.5:/nix/store/l2pzrx43a8ccn9nhvmynd280g0saskk0-libxi-1.8.4-dev:/nix/store/lr8whlalis66zlf1gv5fgd9kb3ifin5g-libxext-1.3.7-dev:/nix/store/rhhzcc32hljnq5kvfm9fc4lxcl6a2awh-libxau-1.0.12-dev:/nix/store/1vf3gs73myaha9a90w4s29z0v0vprs5w-libxau-1.0.12:/nix/store/ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7:/nix/store/8kz3jnsg4xg83kx97drd63gnyjq5f3li-libxfixes-6.0.2-dev:/nix/store/hhp85inw9g37xmgqny2ii4bdrfy06fwj-libxfixes-6.0.2:/nix/store/cyhr3klhvaggc0bcqqb67b25ly33bgfg-libxi-1.8.4:/nix/store/65nx2bp96aplylvq0bmrr38xqlcd883f-libxxf86vm-1.1.7-dev:/nix/store/hnc70ljl3bkjd21979s3r5pqwn8kar3q-libxxf86vm-1.1.7:/nix/store/04w65w967q2ml4zfibkmqyw23klbv8md-libxcursor-1.2.3-dev:/nix/store/r3j78xcnqf1jl46gj7jj3bdvijyk0nvv-libxcursor-1.2.3:/nix/store/ngba5y3mf7w6xfjbxalfxg3wh0j79h65-assimp-6.0.5-dev:/nix/store/d6wpywxzwl84ziibxb918lfiqq2qad6z-assimp-6.0.5-lib:/nix/store/s6lm46rqic1iy59v14lc2jafl375fwyd-assimp-6.0.5:/nix/store/xjvnndnlp58385j5wvb55xzfyvh8zdmp-clang-wrapper-21.1.8:/nix/store/0i8mj9sjy5q26ngk544almwf14b7h8r9-binutils-wrapper-2.46:/nix/store/wmjr8nfd1hrwdfvqd5msj7lc677vcxxq-x86_64-w64-mingw32-clang-wrapper-21.1.8:/nix/store/7nvddfnd9sbwpci8zvm0m8k046gpxgb3-x86_64-w64-mingw32-binutils-wrapper-2.46:/nix/store/mhq8zg6nwlv2fjhqac0ikvl9f541irp3-pkg-config-wrapper-0.29.2:/nix/store/61x24n3w879ayzpcjzijqsg1pc2lvavy-patchelf-0.15.2:/nix/store/mx9g3gy5v63pm62130vbb1npz6fp2kf2-update-autotools-gnu-config-scripts-hook:/nix/store/ii6p6kc1brz3vycqg88q4zb4xd2dmqwp-gcc-wrapper-16.2.0:/nix/store/vpk4jmp902lmp1jgv9k9265hvybh8b1p-binutils-wrapper-2.46:/nix/store/dj7w4a185nns37bgfwig8sa6rnr8g2yf-compiler-rt-libc-21.1.8-dev:/nix/store/0grygvjlyyrjmfr7icmnfvmm7000ni4y-compiler-rt-libc-21.1.8:/nix/store/a6g1sb6khclnwg1a3i7vg7lni7wxm50q-compiler-rt-libc-x86_64-w64-mingw32-21.1.8-dev:/nix/store/kmli5fdisbsj8j58aqyl5ka7k54ic104-compiler-rt-libc-x86_64-w64-mingw32-21.1.8'
-export NIXPKGS_CMAKE_PREFIX_PATH
-cmakeConfigurePhase ()
+NIX_NO_SELF_RPATH='1'
+depsBuildBuildPropagated=''
+export depsBuildBuildPropagated
+declare -a envHostHostHooks=('addCMakeParams' 'ccWrapper_addCVars' 'bintoolsWrapper_addLDVars' 'ccWrapper_addCVars' 'bintoolsWrapper_addLDVars' 'pkgConfigWrapper_addPkgConfigPath' 'ccWrapper_addCVars' 'bintoolsWrapper_addLDVars' )
+prefix='/nix/store/hj6jnq9ba93x0myawwijjapyiisnji6j-devenv-shell-env'
+declare -a pkgsTargetTarget=()
+propagatedNativeBuildInputs=''
+export propagatedNativeBuildInputs
+builder='/nix/store/hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20/bin/bash'
+export builder
+system='x86_64-linux'
+export system
+declare -a fixupOutputHooks=('if [ -z "${dontPatchELF-}" ]; then patchELF "$prefix"; fi' 'if [[ -z "${noAuditTmpdir-}" && -e "$prefix" ]]; then auditTmpdir "$prefix"; fi' 'if [ -z "${dontGzipMan-}" ]; then compressManPages "$prefix"; fi' '_moveLib64' '_moveSbin' '_moveSystemdUserUnits' 'patchShebangsAuto' '_pruneLibtoolFiles' '_doStrip' )
+STRINGS='strings'
+export STRINGS
+NIX_CC_WRAPPER_TARGET_HOST_x86_64_unknown_linux_gnu='1'
+export NIX_CC_WRAPPER_TARGET_HOST_x86_64_unknown_linux_gnu
+mesonFlags=''
+export mesonFlags
+declare -a pkgsBuildTarget=()
+declare -a propagatedBuildDepFiles=('propagated-build-build-deps' 'propagated-native-build-inputs' 'propagated-build-target-deps' )
+OBJCOPY='objcopy'
+export OBJCOPY
+NIX_ENFORCE_NO_NATIVE='1'
+export NIX_ENFORCE_NO_NATIVE
+_substituteStream_has_warned_replace_deprecation='false'
+getRole ()
 {
  
-    runHook preConfigure;
-    : ${cmakeBuildDir:=build};
-    export CTEST_OUTPUT_ON_FAILURE=1;
-    if [ -n "${enableParallelChecking-1}" ]; then
-        export CTEST_PARALLEL_LEVEL=$NIX_BUILD_CORES;
-    fi;
-    if [ -z "${dontUseCmakeBuildDir-}" ]; then
-        mkdir -p "$cmakeBuildDir";
-        cd "$cmakeBuildDir";
-        : ${cmakeDir:=..};
-    else
-        : ${cmakeDir:=.};
-    fi;
-    if [ -z "${dontAddPrefix-}" ]; then
-        prependToVar cmakeFlags "-DCMAKE_INSTALL_PREFIX=$prefix";
-    fi;
-    prependToVar cmakeFlags "-DCMAKE_CXX_COMPILER=$CXX";
-    prependToVar cmakeFlags "-DCMAKE_C_COMPILER=$CC";
-    prependToVar cmakeFlags "-DCMAKE_AR=$(command -v $AR)";
-    prependToVar cmakeFlags "-DCMAKE_RANLIB=$(command -v $RANLIB)";
-    prependToVar cmakeFlags "-DCMAKE_STRIP=$(command -v $STRIP)";
-    prependToVar cmakeFlags "-DCMAKE_INSTALL_NAME_DIR=${!outputLib}/lib";
-    if [[ -z "$shareDocName" ]]; then
-        local cmakeLists="${cmakeDir}/CMakeLists.txt";
-        if [[ -f "$cmakeLists" ]]; then
-            local shareDocName="$(grep --only-matching --perl-regexp --ignore-case '\bproject\s*\(\s*"?\K([^[:space:]")]+)' < "$cmakeLists" | head -n1)";
-        fi;
-        if [[ -z "$shareDocName" ]] || echo "$shareDocName" | grep -q '[^a-zA-Z0-9_+-]'; then
-            if [[ -n "${pname-}" ]]; then
-                shareDocName="$pname";
-            else
-                shareDocName="$(echo "$name" | sed 's/-[^a-zA-Z].*//')";
-            fi;
-        fi;
-    fi;
-    prependToVar cmakeFlags "-DCMAKE_INSTALL_BINDIR=${!outputBin}/bin";
-    prependToVar cmakeFlags "-DCMAKE_INSTALL_SBINDIR=${!outputBin}/sbin";
-    prependToVar cmakeFlags "-DCMAKE_INSTALL_INCLUDEDIR=${!outputInclude}/include";
-    prependToVar cmakeFlags "-DCMAKE_INSTALL_MANDIR=${!outputMan}/share/man";
-    prependToVar cmakeFlags "-DCMAKE_INSTALL_INFODIR=${!outputInfo}/share/info";
-    prependToVar cmakeFlags "-DCMAKE_INSTALL_DOCDIR=${!outputDoc}/share/doc/${shareDocName}";
-    prependToVar cmakeFlags "-DCMAKE_INSTALL_LIBDIR=${!outputLib}/lib";
-    prependToVar cmakeFlags "-DCMAKE_INSTALL_LIBEXECDIR=${!outputLib}/libexec";
-    prependToVar cmakeFlags "-DCMAKE_INSTALL_LOCALEDIR=${!outputLib}/share/locale";
-    if [ -z "${doCheck-}" ]; then
-        prependToVar cmakeFlags "-DBUILD_TESTING=OFF";
-    fi;
-    prependToVar cmakeFlags "-DCMAKE_BUILD_TYPE=${cmakeBuildType:-Release}";
-    prependToVar cmakeFlags "-DCMAKE_EXPORT_NO_PACKAGE_REGISTRY=ON";
-    prependToVar cmakeFlags "-DCMAKE_FIND_USE_PACKAGE_REGISTRY=OFF";
-    prependToVar cmakeFlags "-DCMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY=OFF";
-    if [ "${buildPhase-}" = ninjaBuildPhase ]; then
-        prependToVar cmakeFlags "-GNinja";
-    fi;
-    local flagsArray=();
-    concatTo flagsArray cmakeFlags cmakeFlagsArray;
-    echoCmd 'cmake flags' "${flagsArray[@]}";
-    cmake "$cmakeDir" "${flagsArray[@]}";
-    if ! [[ -v enableParallelBuilding ]]; then
-        enableParallelBuilding=1;
-        echo "cmake: enabled parallel building";
-    fi;
-    if [[ "$enableParallelBuilding" -ne 0 ]]; then
-        export CMAKE_BUILD_PARALLEL_LEVEL=$NIX_BUILD_CORES;
-    fi;
-    if ! [[ -v enableParallelInstalling ]]; then
-        enableParallelInstalling=1;
-        echo "cmake: enabled parallel installing";
-    fi;
-    runHook postConfigure
-}
-printWords ()
-{
- 
-    (( "$#" > 0 )) || return 0;
-    printf '%s ' "$@"
-}
-_nixLogWithLevel ()
-{
- 
-    [[ -z ${NIX_LOG_FD-} || ${NIX_DEBUG:-0} -lt ${1:?} ]] && return 0;
-    local logLevel;
-    case "${1:?}" in 
+    case $1 in 
+        -1)
+            role_post='_FOR_BUILD'
+        ;;
         0)
-            logLevel=ERROR
+            role_post=''
         ;;
         1)
-            logLevel=WARN
-        ;;
-        2)
-            logLevel=NOTICE
-        ;;
-        3)
-            logLevel=INFO
-        ;;
-        4)
-            logLevel=TALKATIVE
-        ;;
-        5)
-            logLevel=CHATTY
-        ;;
-        6)
-            logLevel=DEBUG
-        ;;
-        7)
-            logLevel=VOMIT
+            role_post='_FOR_TARGET'
         ;;
         *)
-            echo "_nixLogWithLevel: called with invalid log level: ${1:?}" >&"$NIX_LOG_FD";
+            echo "binutils-wrapper-2.46: used as improper sort of dependency" 1>&2;
             return 1
         ;;
-    esac;
-    local callerName="${FUNCNAME[2]}";
-    if [[ $callerName == "_callImplicitHook" ]]; then
-        callerName="${hookName:?}";
-    fi;
-    printf "%s: %s: %s\n" "$logLevel" "$callerName" "${2:?}" >&"$NIX_LOG_FD"
+    esac
 }
-installCheckPhase ()
+cmakePcfileCheckPhase ()
 {
  
-    runHook preInstallCheck;
-    if [[ -z "${foundMakefile:-}" ]]; then
-        echo "no Makefile or custom installCheckPhase, doing nothing";
-    else
-        if [[ -z "${installCheckTarget:-}" ]] && ! make -n ${makefile:+-f $makefile} "${installCheckTarget:-installcheck}" > /dev/null 2>&1; then
-            echo "no installcheck target in ${makefile:-Makefile}, doing nothing";
-        else
-            local flagsArray=(${enableParallelChecking:+-j${NIX_BUILD_CORES}} SHELL="$SHELL");
-            concatTo flagsArray makeFlags makeFlagsArray installCheckFlags installCheckFlagsArray installCheckTarget=installcheck;
-            echoCmd 'installcheck flags' "${flagsArray[@]}";
-            make ${makefile:+-f $makefile} "${flagsArray[@]}";
-            unset flagsArray;
+    while IFS= read -rd '' file; do
+        grepout=$(grep --line-number '}//nix/store' "$file" || true);
+        if [ -n "$grepout" ]; then
+            { 
+                echo "Broken paths found in a .pc file! $file";
+                echo "The following lines have issues (specifically '//' in paths).";
+                echo "$grepout";
+                echo "It is very likely that paths are being joined improperly.";
+                echo 'ex: "${prefix}/@CMAKE_INSTALL_LIBDIR@" should be "@CMAKE_INSTALL_FULL_LIBDIR@"';
+                echo "Please see https://github.com/NixOS/nixpkgs/issues/144170 for more details.";
+                exit 1
+            } 1>&2;
         fi;
-    fi;
-    runHook postInstallCheck
+    done < <(find "${!outputDev}" -iname "*.pc" -print0)
 }
-exitHandler ()
+concatStringsSep ()
 {
  
-    exitCode="$?";
-    set +e;
-    if [ -n "${showBuildStats:-}" ]; then
-        read -r -d '' -a buildTimes < <(times);
-        echo "build times:";
-        echo "user time for the shell             ${buildTimes[0]}";
-        echo "system time for the shell           ${buildTimes[1]}";
-        echo "user time for all child processes   ${buildTimes[2]}";
-        echo "system time for all child processes ${buildTimes[3]}";
-    fi;
-    if (( "$exitCode" != 0 )); then
-        runHook failureHook;
-        if [ -n "${succeedOnFailure:-}" ]; then
-            echo "build failed with exit code $exitCode (ignored)";
-            mkdir -p "$out/nix-support";
-            printf "%s" "$exitCode" > "$out/nix-support/failed";
-            exit 0;
-        fi;
-    else
-        runHook exitHook;
-    fi;
-    return "$exitCode"
-}
-isMachO ()
-{
- 
-    local fn="$1";
-    local fd;
-    local magic;
-    exec {fd}< "$fn";
-    LANG=C read -r -n 4 -u "$fd" magic;
-    exec {fd}>&-;
-    if [[ "$magic" = $(echo -ne "\xfe\xed\xfa\xcf") || "$magic" = $(echo -ne "\xcf\xfa\xed\xfe") ]]; then
-        return 0;
-    else
-        if [[ "$magic" = $(echo -ne "\xfe\xed\xfa\xce") || "$magic" = $(echo -ne "\xce\xfa\xed\xfe") ]]; then
-            return 0;
-        else
-            if [[ "$magic" = $(echo -ne "\xca\xfe\xba\xbe") || "$magic" = $(echo -ne "\xbe\xba\xfe\xca") ]]; then
-                return 0;
-            else
-                return 1;
-            fi;
-        fi;
+    local sep="$1";
+    local name="$2";
+    local type oldifs;
+    if type=$(declare -p "$name" 2> /dev/null); then
+        local -n nameref="$name";
+        case "${type#* }" in 
+            -A*)
+                echo "concatStringsSep(): ERROR: trying to use concatStringsSep on an associative array." 1>&2;
+                return 1
+            ;;
+            -a*)
+                local IFS="$(printf '\036')"
+            ;;
+            *)
+                local IFS=" "
+            ;;
+        esac;
+        local ifs_separated="${nameref[*]}";
+        echo -n "${ifs_separated//"$IFS"/"$sep"}";
     fi
-}
-getHostRole ()
-{
- 
-    getRole "$hostOffset"
 }
 isELF ()
 {
@@ -519,143 +386,6 @@ isELF ()
     else
         return 1;
     fi
-}
-consumeEntire ()
-{
- 
-    if IFS='' read -r -d '' "$1"; then
-        echo "consumeEntire(): ERROR: Input null bytes, won't process" 1>&2;
-        return 1;
-    fi
-}
-concatTo ()
-{
- 
-    local -;
-    set -o noglob;
-    local -n targetref="$1";
-    shift;
-    local arg default name type;
-    for arg in "$@";
-    do
-        IFS="=" read -r name default <<< "$arg";
-        local -n nameref="$name";
-        if [[ -z "${nameref[*]}" && -n "$default" ]]; then
-            targetref+=("$default");
-        else
-            if type=$(declare -p "$name" 2> /dev/null); then
-                case "${type#* }" in 
-                    -A*)
-                        echo "concatTo(): ERROR: trying to use concatTo on an associative array." 1>&2;
-                        return 1
-                    ;;
-                    -a*)
-                        targetref+=("${nameref[@]}")
-                    ;;
-                    *)
-                        if [[ "$name" = *"Array" ]]; then
-                            nixErrorLog "concatTo(): $name is not declared as array, treating as a singleton. This will become an error in future";
-                            targetref+=(${nameref+"${nameref[@]}"});
-                        else
-                            targetref+=(${nameref-});
-                        fi
-                    ;;
-                esac;
-            fi;
-        fi;
-    done
-}
-addEnvHooks ()
-{
- 
-    local depHostOffset="$1";
-    shift;
-    local pkgHookVarsSlice="${pkgHookVarVars[$depHostOffset + 1]}[@]";
-    local pkgHookVar;
-    for pkgHookVar in "${!pkgHookVarsSlice}";
-    do
-        eval "${pkgHookVar}s"'+=("$@")';
-    done
-}
-_moveSystemdUserUnits ()
-{
- 
-    if [ "${dontMoveSystemdUserUnits:-0}" = 1 ]; then
-        return;
-    fi;
-    if [ ! -e "${prefix:?}/lib/systemd/user" ]; then
-        return;
-    fi;
-    local source="$prefix/lib/systemd/user";
-    local target="$prefix/share/systemd/user";
-    echo "moving $source/* to $target";
-    mkdir -p "$target";
-    ( shopt -s dotglob;
-    for i in "$source"/*;
-    do
-        mv "$i" "$target";
-    done );
-    rmdir "$source";
-    ln -s "$target" "$source"
-}
-_multioutConfig ()
-{
- 
-    if [ "$(getAllOutputNames)" = "out" ] || [ -z "${setOutputFlags-1}" ]; then
-        return;
-    fi;
-    if [ -z "${shareDocName:-}" ]; then
-        local confScript="${configureScript:-}";
-        if [ -z "$confScript" ] && [ -x ./configure ]; then
-            confScript=./configure;
-        fi;
-        if [ -f "$confScript" ]; then
-            local shareDocName="$(sed -n "s/^PACKAGE_TARNAME='\(.*\)'$/\1/p" < "$confScript")";
-        fi;
-        if [ -z "$shareDocName" ] || echo "$shareDocName" | grep -q '[^a-zA-Z0-9_-]'; then
-            shareDocName="$(echo "$name" | sed 's/-[^a-zA-Z].*//')";
-        fi;
-    fi;
-    prependToVar configureFlags --bindir="${!outputBin}"/bin --sbindir="${!outputBin}"/sbin --includedir="${!outputInclude}"/include --mandir="${!outputMan}"/share/man --infodir="${!outputInfo}"/share/info --docdir="${!outputDoc}"/share/doc/"${shareDocName}" --libdir="${!outputLib}"/lib --libexecdir="${!outputLib}"/libexec --localedir="${!outputLib}"/share/locale;
-    prependToVar installFlags pkgconfigdir="${!outputDev}"/lib/pkgconfig m4datadir="${!outputDev}"/share/aclocal aclocaldir="${!outputDev}"/share/aclocal
-}
-noBrokenSymlinksInAllOutputs ()
-{
- 
-    if [[ -z ${dontCheckForBrokenSymlinks-} ]]; then
-        for output in $(getAllOutputNames);
-        do
-            noBrokenSymlinks "${!output}";
-        done;
-    fi
-}
-substituteAllStream ()
-{
- 
-    local -a args=();
-    _allFlags;
-    substituteStream "$1" "$2" "${args[@]}"
-}
-nixDebugLog ()
-{
- 
-    _nixLogWithLevel 6 "$*"
-}
-showPhaseFooter ()
-{
- 
-    local phase="$1";
-    local startTime="$2";
-    local endTime="$3";
-    local delta=$(( endTime - startTime ));
-    (( delta < 30 )) && return;
-    local H=$((delta/3600));
-    local M=$((delta%3600/60));
-    local S=$((delta%60));
-    echo -n "$phase completed in ";
-    (( H > 0 )) && echo -n "$H hours ";
-    (( M > 0 )) && echo -n "$M minutes ";
-    echo "$S seconds"
 }
 auditTmpdir ()
 {
@@ -704,154 +434,76 @@ auditTmpdir ()
     };
     rm -r "$tmpdir"
 }
-substituteInPlace ()
+makeCmakeFindLibs ()
 {
  
-    local -a fileNames=();
-    for arg in "$@";
+    isystem_seen=;
+    iframework_seen=;
+    for flag in ${NIX_CFLAGS_COMPILE-} ${NIX_LDFLAGS-};
     do
-        if [[ "$arg" = "--"* ]]; then
-            break;
-        fi;
-        fileNames+=("$arg");
-        shift;
-    done;
-    if ! [[ "${#fileNames[@]}" -gt 0 ]]; then
-        echo "substituteInPlace called without any files to operate on (files must come before options!)" 1>&2;
-        return 1;
-    fi;
-    for file in "${fileNames[@]}";
-    do
-        substitute "$file" "$file" "$@";
-    done
-}
-_overrideFirst ()
-{
- 
-    if [ -z "${!1-}" ]; then
-        _assignFirst "$@";
-    fi
-}
-_pruneLibtoolFiles ()
-{
- 
-    if [ "${dontPruneLibtoolFiles-}" ] || [ ! -e "$prefix" ]; then
-        return;
-    fi;
-    find "$prefix" -type f -name '*.la' -exec grep -q '^# Generated by .*libtool' {} \; -exec grep -q "^old_library=''" {} \; -exec sed -i {} -e "/^dependency_libs='[^']/ c dependency_libs='' #pruned" \;
-}
-_addToEnv ()
-{
- 
-    local depHostOffset depTargetOffset;
-    local pkg;
-    for depHostOffset in "${allPlatOffsets[@]}";
-    do
-        local hookVar="${pkgHookVarVars[depHostOffset + 1]}";
-        local pkgsVar="${pkgAccumVarVars[depHostOffset + 1]}";
-        for depTargetOffset in "${allPlatOffsets[@]}";
-        do
-            (( depHostOffset <= depTargetOffset )) || continue;
-            local hookRef="${hookVar}[$depTargetOffset - $depHostOffset]";
-            if [[ -z "${strictDeps-}" ]]; then
-                local visitedPkgs="";
-                for pkg in "${pkgsBuildBuild[@]}" "${pkgsBuildHost[@]}" "${pkgsBuildTarget[@]}" "${pkgsHostHost[@]}" "${pkgsHostTarget[@]}" "${pkgsTargetTarget[@]}";
-                do
-                    if [[ "$visitedPkgs" = *"$pkg"* ]]; then
-                        continue;
-                    fi;
-                    runHook "${!hookRef}" "$pkg";
-                    visitedPkgs+=" $pkg";
-                done;
+        if test -n "$isystem_seen" && test -d "$flag"; then
+            isystem_seen=;
+            addToSearchPath CMAKE_INCLUDE_PATH "${flag}";
+        else
+            if test -n "$iframework_seen" && test -d "$flag"; then
+                iframework_seen=;
+                addToSearchPath CMAKE_FRAMEWORK_PATH "${flag}";
             else
-                local pkgsRef="${pkgsVar}[$depTargetOffset - $depHostOffset]";
-                local pkgsSlice="${!pkgsRef}[@]";
-                for pkg in ${!pkgsSlice+"${!pkgsSlice}"};
-                do
-                    runHook "${!hookRef}" "$pkg";
-                done;
+                isystem_seen=;
+                iframework_seen=;
+                case $flag in 
+                    -I*)
+                        addToSearchPath CMAKE_INCLUDE_PATH "${flag:2}"
+                    ;;
+                    -L*)
+                        addToSearchPath CMAKE_LIBRARY_PATH "${flag:2}"
+                    ;;
+                    -F*)
+                        addToSearchPath CMAKE_FRAMEWORK_PATH "${flag:2}"
+                    ;;
+                    -isystem)
+                        isystem_seen=1
+                    ;;
+                    -iframework)
+                        iframework_seen=1
+                    ;;
+                esac;
             fi;
-        done;
-    done
-}
-compressManPages ()
-{
- 
-    local dir="$1";
-    if [ -L "$dir"/share ] || [ -L "$dir"/share/man ] || [ ! -d "$dir/share/man" ]; then
-        return;
-    fi;
-    echo "gzipping man pages under $dir/share/man/";
-    find "$dir"/share/man/ -type f -a '!' -regex '.*\.\(bz2\|gz\|xz\)$' -print0 | xargs -0 -n1 -P "$NIX_BUILD_CORES" gzip -n -f;
-    find "$dir"/share/man/ -type l -a '!' -regex '.*\.\(bz2\|gz\|xz\)$' -print0 | sort -z | while IFS= read -r -d '' f; do
-        local target;
-        target="$(readlink -f "$f")";
-        if [ -f "$target".gz ]; then
-            ln -sf "$target".gz "$f".gz && rm "$f";
         fi;
     done
 }
-nixVomitLog ()
+_logHook ()
 {
  
-    _nixLogWithLevel 7 "$*"
-}
-nixInfoLog ()
-{
- 
-    _nixLogWithLevel 3 "$*"
-}
-printPhases ()
-{
- 
-    definePhases;
-    local phase;
-    for phase in ${phases[*]};
-    do
-        printf '%s\n' "$phase";
-    done
-}
-runPhase ()
-{
- 
-    local curPhase="$*";
-    if [[ "$curPhase" = unpackPhase && -n "${dontUnpack:-}" ]]; then
+    if [[ -z ${NIX_LOG_FD-} ]]; then
         return;
     fi;
-    if [[ "$curPhase" = patchPhase && -n "${dontPatch:-}" ]]; then
-        return;
-    fi;
-    if [[ "$curPhase" = configurePhase && -n "${dontConfigure:-}" ]]; then
-        return;
-    fi;
-    if [[ "$curPhase" = buildPhase && -n "${dontBuild:-}" ]]; then
-        return;
-    fi;
-    if [[ "$curPhase" = checkPhase && -z "${doCheck:-}" ]]; then
-        return;
-    fi;
-    if [[ "$curPhase" = installPhase && -n "${dontInstall:-}" ]]; then
-        return;
-    fi;
-    if [[ "$curPhase" = fixupPhase && -n "${dontFixup:-}" ]]; then
-        return;
-    fi;
-    if [[ "$curPhase" = installCheckPhase && -z "${doInstallCheck:-}" ]]; then
-        return;
-    fi;
-    if [[ "$curPhase" = distPhase && -z "${doDist:-}" ]]; then
-        return;
-    fi;
-    showPhaseHeader "$curPhase";
-    dumpVars;
-    local startTime endTime;
-    startTime=$(date +"%s");
-    eval "${!curPhase:-$curPhase}";
-    endTime=$(date +"%s");
-    showPhaseFooter "$curPhase" "$startTime" "$endTime";
-    if [ "$curPhase" = unpackPhase ]; then
-        [ -n "${sourceRoot:-}" ] && chmod +x -- "${sourceRoot}";
-        cd -- "${sourceRoot:-.}";
+    local hookKind="$1";
+    local hookExpr="$2";
+    shift 2;
+    if declare -F "$hookExpr" > /dev/null 2>&1; then
+        nixTalkativeLog "calling '$hookKind' function hook '$hookExpr'" "$@";
+    else
+        if type -p "$hookExpr" > /dev/null; then
+            nixTalkativeLog "sourcing '$hookKind' script hook '$hookExpr'";
+        else
+            if [[ "$hookExpr" != "_callImplicitHook"* ]]; then
+                local exprToOutput;
+                if [[ ${NIX_DEBUG:-0} -ge 5 ]]; then
+                    exprToOutput="$hookExpr";
+                else
+                    local hookExprLine;
+                    while IFS= read -r hookExprLine; do
+                        hookExprLine="${hookExprLine#"${hookExprLine%%[![:space:]]*}"}";
+                        if [[ -n "$hookExprLine" ]]; then
+                            exprToOutput+="$hookExprLine\\n ";
+                        fi;
+                    done <<< "$hookExpr";
+                    exprToOutput="${exprToOutput%%\\n }";
+                fi;
+                nixTalkativeLog "evaling '$hookKind' string hook '$exprToOutput'";
+            fi;
+        fi;
     fi
 }
 mapOffset ()
@@ -865,133 +517,138 @@ mapOffset ()
         outputOffset=$((inputOffset - 1 + targetOffset));
     fi
 }
-moveToOutput ()
+nixVomitLog ()
 {
  
-    local patt="$1";
-    local dstOut="$2";
+    _nixLogWithLevel 7 "$*"
+}
+_callImplicitHook ()
+{
+ 
+    local def="$1";
+    local hookName="$2";
+    if declare -F "$hookName" > /dev/null; then
+        nixTalkativeLog "calling implicit '$hookName' function hook";
+        "$hookName";
+    else
+        if type -p "$hookName" > /dev/null; then
+            nixTalkativeLog "sourcing implicit '$hookName' script hook";
+            source "$hookName";
+        else
+            if [ -n "${!hookName:-}" ]; then
+                nixTalkativeLog "evaling implicit '$hookName' string hook";
+                eval "${!hookName}";
+            else
+                return "$def";
+            fi;
+        fi;
+    fi
+}
+_moveToShare ()
+{
+ 
+    if [ -n "$__structuredAttrs" ]; then
+        if [ -z "${forceShare-}" ]; then
+            forceShare=(man doc info);
+        fi;
+    else
+        forceShare=(${forceShare:-man doc info});
+    fi;
+    if [[ -z "$out" ]]; then
+        return;
+    fi;
+    for d in "${forceShare[@]}";
+    do
+        if [ -d "$out/$d" ]; then
+            if [ -d "$out/share/$d" ]; then
+                echo "both $d/ and share/$d/ exist!";
+            else
+                echo "moving $out/$d to $out/share/$d";
+                mkdir -p $out/share;
+                mv $out/$d $out/share/;
+            fi;
+        fi;
+    done
+}
+getAllOutputNames ()
+{
+ 
+    if [ -n "$__structuredAttrs" ]; then
+        echo "${!outputs[*]}";
+    else
+        echo "$outputs";
+    fi
+}
+addEnvHooks ()
+{
+ 
+    local depHostOffset="$1";
+    shift;
+    local pkgHookVarsSlice="${pkgHookVarVars[$depHostOffset + 1]}[@]";
+    local pkgHookVar;
+    for pkgHookVar in "${!pkgHookVarsSlice}";
+    do
+        eval "${pkgHookVar}s"'+=("$@")';
+    done
+}
+_moveLib64 ()
+{
+ 
+    if [ "${dontMoveLib64-}" = 1 ]; then
+        return;
+    fi;
+    if [ ! -e "$prefix/lib64" -o -L "$prefix/lib64" ]; then
+        return;
+    fi;
+    echo "moving $prefix/lib64/* to $prefix/lib";
+    mkdir -p $prefix/lib;
+    shopt -s dotglob;
+    for i in $prefix/lib64/*;
+    do
+        mv --no-clobber "$i" $prefix/lib;
+    done;
+    shopt -u dotglob;
+    rmdir $prefix/lib64;
+    ln -s lib $prefix/lib64
+}
+fixupPhase ()
+{
+ 
     local output;
     for output in $(getAllOutputNames);
     do
-        if [ "${!output}" = "$dstOut" ]; then
-            continue;
+        if [ -e "${!output}" ]; then
+            chmod -R u+w,u-s,g-s "${!output}";
         fi;
-        local srcPath;
-        for srcPath in "${!output}"/$patt;
-        do
-            if [ ! -e "$srcPath" ] && [ ! -L "$srcPath" ]; then
-                continue;
-            fi;
-            if [ "$dstOut" = REMOVE ]; then
-                echo "Removing $srcPath";
-                rm -r "$srcPath";
-            else
-                local dstPath="$dstOut${srcPath#${!output}}";
-                echo "Moving $srcPath to $dstPath";
-                if [ -d "$dstPath" ] && [ -d "$srcPath" ]; then
-                    rmdir "$srcPath" --ignore-fail-on-non-empty;
-                    if [ -d "$srcPath" ]; then
-                        mv -t "$dstPath" "$srcPath"/*;
-                        rmdir "$srcPath";
-                    fi;
-                else
-                    mkdir -p "$(readlink -m "$dstPath/..")";
-                    mv "$srcPath" "$dstPath";
-                fi;
-            fi;
-            local srcParent="$(readlink -m "$srcPath/..")";
-            if [ -n "$(find "$srcParent" -maxdepth 0 -type d -empty 2> /dev/null)" ]; then
-                echo "Removing empty $srcParent/ and (possibly) its parents";
-                rmdir -p --ignore-fail-on-non-empty "$srcParent" 2> /dev/null || true;
-            fi;
-        done;
-    done
-}
-patchELF ()
-{
- 
-    local dir="$1";
-    [ -e "$dir" ] || return 0;
-    echo "shrinking RPATHs of ELF executables and libraries in $dir";
-    local i;
-    while IFS= read -r -d '' i; do
-        if [[ "$i" =~ .build-id ]]; then
-            continue;
-        fi;
-        if ! isELF "$i"; then
-            continue;
-        fi;
-        echo "shrinking $i";
-        patchelf --shrink-rpath "$i" || true;
-    done < <(find "$dir" -type f -print0)
-}
-runHook ()
-{
- 
-    local hookName="$1";
-    shift;
-    local hooksSlice="${hookName%Hook}Hooks[@]";
-    local hook;
-    for hook in "_callImplicitHook 0 $hookName" ${!hooksSlice+"${!hooksSlice}"};
-    do
-        _logHook "$hookName" "$hook" "$@";
-        _eval "$hook" "$@";
     done;
-    return 0
-}
-printLines ()
-{
- 
-    (( "$#" > 0 )) || return 0;
-    printf '%s\n' "$@"
-}
-_doStrip ()
-{
- 
-    local -ra flags=(dontStripHost dontStripTarget);
-    local -ra debugDirs=(stripDebugList stripDebugListTarget);
-    local -ra allDirs=(stripAllList stripAllListTarget);
-    local -ra stripCmds=(STRIP STRIP_FOR_TARGET);
-    local -ra ranlibCmds=(RANLIB RANLIB_FOR_TARGET);
-    stripDebugList=${stripDebugList[*]:-lib lib32 lib64 libexec bin sbin Applications Library/Frameworks};
-    stripDebugListTarget=${stripDebugListTarget[*]:-};
-    stripAllList=${stripAllList[*]:-};
-    stripAllListTarget=${stripAllListTarget[*]:-};
-    local i;
-    for i in ${!stripCmds[@]};
+    runHook preFixup;
+    local output;
+    for output in $(getAllOutputNames);
     do
-        local -n flag="${flags[$i]}";
-        local -n debugDirList="${debugDirs[$i]}";
-        local -n allDirList="${allDirs[$i]}";
-        local -n stripCmd="${stripCmds[$i]}";
-        local -n ranlibCmd="${ranlibCmds[$i]}";
-        if [[ -n "${dontStrip-}" || -n "${flag-}" ]] || ! type -f "${stripCmd-}" 2> /dev/null 1>&2; then
-            continue;
-        fi;
-        stripDirs "$stripCmd" "$ranlibCmd" "$debugDirList" "${stripDebugFlags[*]:--S -p}";
-        stripDirs "$stripCmd" "$ranlibCmd" "$allDirList" "${stripAllFlags[*]:--s -p}";
-    done
-}
-installPhase ()
-{
- 
-    runHook preInstall;
-    if [[ -z "${makeFlags-}" && -z "${makefile:-}" && ! ( -e Makefile || -e makefile || -e GNUmakefile ) ]]; then
-        echo "no Makefile or custom installPhase, doing nothing";
-        runHook postInstall;
-        return;
-    else
-        foundMakefile=1;
+        prefix="${!output}" runHook fixupOutput;
+    done;
+    recordPropagatedDependencies;
+    if [ -n "${setupHook:-}" ]; then
+        mkdir -p "${!outputDev}/nix-support";
+        substituteAll "$setupHook" "${!outputDev}/nix-support/setup-hook";
     fi;
-    if [ -n "$prefix" ]; then
-        mkdir -p "$prefix";
+    if [ -n "${setupHooks:-}" ]; then
+        mkdir -p "${!outputDev}/nix-support";
+        local hook;
+        for hook in ${setupHooks[@]};
+        do
+            local content;
+            consumeEntire content < "$hook";
+            substituteAllStream content "file '$hook'" >> "${!outputDev}/nix-support/setup-hook";
+            unset -v content;
+        done;
+        unset -v hook;
     fi;
-    local flagsArray=(${enableParallelInstalling:+-j${NIX_BUILD_CORES}} SHELL="$SHELL");
-    concatTo flagsArray makeFlags makeFlagsArray installFlags installFlagsArray installTargets=install;
-    echoCmd 'install flags' "${flagsArray[@]}";
-    make ${makefile:+-f $makefile} "${flagsArray[@]}";
-    unset flagsArray;
-    runHook postInstall
+    if [ -n "${propagatedUserEnvPkgs[*]:-}" ]; then
+        mkdir -p "${!outputBin}/nix-support";
+        printWords "${propagatedUserEnvPkgs[@]}" > "${!outputBin}/nix-support/propagated-user-env-packages";
+    fi;
+    runHook postFixup
 }
 findInputs ()
 {
@@ -1053,382 +710,34 @@ findInputs ()
         done;
     done
 }
-_allFlags ()
+getTargetRoleEnvHook ()
 {
  
-    export system pname name version;
-    while IFS='' read -r varName; do
-        nixTalkativeLog "@${varName}@ -> ${!varName}";
-        args+=("--subst-var" "$varName");
-    done < <(awk 'BEGIN { for (v in ENVIRON) if (v ~ /^[a-z][a-zA-Z0-9_]*$/) print v }')
+    getRole "$depTargetOffset"
 }
-_eval ()
+installCheckPhase ()
 {
  
-    if declare -F "$1" > /dev/null 2>&1; then
-        "$@";
+    runHook preInstallCheck;
+    if [[ -z "${foundMakefile:-}" ]]; then
+        echo "no Makefile or custom installCheckPhase, doing nothing";
     else
-        eval "$1";
-    fi
-}
-fixLibtool ()
-{
- 
-    local search_path;
-    for flag in $NIX_LDFLAGS;
-    do
-        case $flag in 
-            -L*)
-                search_path+=" ${flag#-L}"
-            ;;
-        esac;
-    done;
-    sed -i "$1" -e "s^eval \(sys_lib_search_path=\).*^\1'${search_path:-}'^" -e 's^eval sys_lib_.+search_path=.*^^'
-}
-_moveSbin ()
-{
- 
-    if [ "${dontMoveSbin-}" = 1 ]; then
-        return;
-    fi;
-    if [ ! -e "$prefix/sbin" -o -L "$prefix/sbin" ]; then
-        return;
-    fi;
-    echo "moving $prefix/sbin/* to $prefix/bin";
-    mkdir -p $prefix/bin;
-    shopt -s dotglob;
-    for i in $prefix/sbin/*;
-    do
-        mv "$i" $prefix/bin;
-    done;
-    shopt -u dotglob;
-    rmdir $prefix/sbin;
-    ln -s bin $prefix/sbin
-}
-genericBuild ()
-{
- 
-    export GZIP_NO_TIMESTAMPS=1;
-    if [ -f "${buildCommandPath:-}" ]; then
-        source "$buildCommandPath";
-        return;
-    fi;
-    if [ -n "${buildCommand:-}" ]; then
-        eval "$buildCommand";
-        return;
-    fi;
-    definePhases;
-    for curPhase in ${phases[*]};
-    do
-        runPhase "$curPhase";
-    done
-}
-distPhase ()
-{
- 
-    runHook preDist;
-    local flagsArray=();
-    concatTo flagsArray distFlags distFlagsArray distTarget=dist;
-    echo 'dist flags: %q' "${flagsArray[@]}";
-    make ${makefile:+-f $makefile} "${flagsArray[@]}";
-    if [ "${dontCopyDist:-0}" != 1 ]; then
-        mkdir -p "$out/tarballs";
-        cp -pvd ${tarballs[*]:-*.tar.gz} "$out/tarballs";
-    fi;
-    runHook postDist
-}
-_callImplicitHook ()
-{
- 
-    local def="$1";
-    local hookName="$2";
-    if declare -F "$hookName" > /dev/null; then
-        nixTalkativeLog "calling implicit '$hookName' function hook";
-        "$hookName";
-    else
-        if type -p "$hookName" > /dev/null; then
-            nixTalkativeLog "sourcing implicit '$hookName' script hook";
-            source "$hookName";
+        if [[ -z "${installCheckTarget:-}" ]] && ! make -n ${makefile:+-f $makefile} "${installCheckTarget:-installcheck}" > /dev/null 2>&1; then
+            echo "no installcheck target in ${makefile:-Makefile}, doing nothing";
         else
-            if [ -n "${!hookName:-}" ]; then
-                nixTalkativeLog "evaling implicit '$hookName' string hook";
-                eval "${!hookName}";
-            else
-                return "$def";
-            fi;
+            local flagsArray=(${enableParallelChecking:+-j${NIX_BUILD_CORES}} SHELL="$SHELL");
+            concatTo flagsArray makeFlags makeFlagsArray installCheckFlags installCheckFlagsArray installCheckTarget=installcheck;
+            echoCmd 'installcheck flags' "${flagsArray[@]}";
+            make ${makefile:+-f $makefile} "${flagsArray[@]}";
+            unset flagsArray;
         fi;
-    fi
+    fi;
+    runHook postInstallCheck
 }
-_logHook ()
+nixInfoLog ()
 {
  
-    if [[ -z ${NIX_LOG_FD-} ]]; then
-        return;
-    fi;
-    local hookKind="$1";
-    local hookExpr="$2";
-    shift 2;
-    if declare -F "$hookExpr" > /dev/null 2>&1; then
-        nixTalkativeLog "calling '$hookKind' function hook '$hookExpr'" "$@";
-    else
-        if type -p "$hookExpr" > /dev/null; then
-            nixTalkativeLog "sourcing '$hookKind' script hook '$hookExpr'";
-        else
-            if [[ "$hookExpr" != "_callImplicitHook"* ]]; then
-                local exprToOutput;
-                if [[ ${NIX_DEBUG:-0} -ge 5 ]]; then
-                    exprToOutput="$hookExpr";
-                else
-                    local hookExprLine;
-                    while IFS= read -r hookExprLine; do
-                        hookExprLine="${hookExprLine#"${hookExprLine%%[![:space:]]*}"}";
-                        if [[ -n "$hookExprLine" ]]; then
-                            exprToOutput+="$hookExprLine\\n ";
-                        fi;
-                    done <<< "$hookExpr";
-                    exprToOutput="${exprToOutput%%\\n }";
-                fi;
-                nixTalkativeLog "evaling '$hookKind' string hook '$exprToOutput'";
-            fi;
-        fi;
-    fi
-}
-_defaultUnpack ()
-{
- 
-    local fn="$1";
-    local destination;
-    if [ -d "$fn" ]; then
-        destination="$(stripHash "$fn")";
-        if [ -e "$destination" ]; then
-            echo "Cannot copy $fn to $destination: destination already exists!";
-            echo "Did you specify two \"srcs\" with the same \"name\"?";
-            return 1;
-        fi;
-        cp -r --preserve=timestamps --reflink=auto -- "$fn" "$destination";
-    else
-        case "$fn" in 
-            *.tar.xz | *.tar.lzma | *.txz)
-                ( XZ_OPT="--threads=$NIX_BUILD_CORES" xz -d < "$fn";
-                true ) | tar xf - --mode=+w --warning=no-timestamp
-            ;;
-            *.tar | *.tar.* | *.tgz | *.tbz2 | *.tbz)
-                tar xf "$fn" --mode=+w --warning=no-timestamp
-            ;;
-            *)
-                return 1
-            ;;
-        esac;
-    fi
-}
-cmakePcfileCheckPhase ()
-{
- 
-    while IFS= read -rd '' file; do
-        grepout=$(grep --line-number '}//nix/store' "$file" || true);
-        if [ -n "$grepout" ]; then
-            { 
-                echo "Broken paths found in a .pc file! $file";
-                echo "The following lines have issues (specifically '//' in paths).";
-                echo "$grepout";
-                echo "It is very likely that paths are being joined improperly.";
-                echo 'ex: "${prefix}/@CMAKE_INSTALL_LIBDIR@" should be "@CMAKE_INSTALL_FULL_LIBDIR@"';
-                echo "Please see https://github.com/NixOS/nixpkgs/issues/144170 for more details.";
-                exit 1
-            } 1>&2;
-        fi;
-    done < <(find "${!outputDev}" -iname "*.pc" -print0)
-}
-makeCmakeFindLibs ()
-{
- 
-    isystem_seen=;
-    iframework_seen=;
-    for flag in ${NIX_CFLAGS_COMPILE-} ${NIX_LDFLAGS-};
-    do
-        if test -n "$isystem_seen" && test -d "$flag"; then
-            isystem_seen=;
-            addToSearchPath CMAKE_INCLUDE_PATH "${flag}";
-        else
-            if test -n "$iframework_seen" && test -d "$flag"; then
-                iframework_seen=;
-                addToSearchPath CMAKE_FRAMEWORK_PATH "${flag}";
-            else
-                isystem_seen=;
-                iframework_seen=;
-                case $flag in 
-                    -I*)
-                        addToSearchPath CMAKE_INCLUDE_PATH "${flag:2}"
-                    ;;
-                    -L*)
-                        addToSearchPath CMAKE_LIBRARY_PATH "${flag:2}"
-                    ;;
-                    -F*)
-                        addToSearchPath CMAKE_FRAMEWORK_PATH "${flag:2}"
-                    ;;
-                    -isystem)
-                        isystem_seen=1
-                    ;;
-                    -iframework)
-                        iframework_seen=1
-                    ;;
-                esac;
-            fi;
-        fi;
-    done
-}
-getHostRoleEnvHook ()
-{
- 
-    getRole "$depHostOffset"
-}
-getAllOutputNames ()
-{
- 
-    if [ -n "$__structuredAttrs" ]; then
-        echo "${!outputs[*]}";
-    else
-        echo "$outputs";
-    fi
-}
-_moveToShare ()
-{
- 
-    if [ -n "$__structuredAttrs" ]; then
-        if [ -z "${forceShare-}" ]; then
-            forceShare=(man doc info);
-        fi;
-    else
-        forceShare=(${forceShare:-man doc info});
-    fi;
-    if [[ -z "$out" ]]; then
-        return;
-    fi;
-    for d in "${forceShare[@]}";
-    do
-        if [ -d "$out/$d" ]; then
-            if [ -d "$out/share/$d" ]; then
-                echo "both $d/ and share/$d/ exist!";
-            else
-                echo "moving $out/$d to $out/share/$d";
-                mkdir -p $out/share;
-                mv $out/$d $out/share/;
-            fi;
-        fi;
-    done
-}
-noBrokenSymlinks ()
-{
- 
-    local -r output="${1:?}";
-    local path;
-    local pathParent;
-    local symlinkTarget;
-    local -i numDanglingSymlinks=0;
-    local -i numReflexiveSymlinks=0;
-    local -i numUnreadableSymlinks=0;
-    if [[ ! -e $output ]]; then
-        nixWarnLog "skipping non-existent output $output";
-        return 0;
-    fi;
-    nixInfoLog "running on $output";
-    while IFS= read -r -d '' path; do
-        pathParent="$(dirname "$path")";
-        if ! symlinkTarget="$(readlink "$path")"; then
-            nixErrorLog "the symlink $path is unreadable";
-            numUnreadableSymlinks+=1;
-            continue;
-        fi;
-        if [[ $symlinkTarget == /* ]]; then
-            nixInfoLog "symlink $path points to absolute target $symlinkTarget";
-        else
-            nixInfoLog "symlink $path points to relative target $symlinkTarget";
-            symlinkTarget="$(realpath --no-symlinks --canonicalize-missing "$pathParent/$symlinkTarget")";
-        fi;
-        if [[ $symlinkTarget = "$TMPDIR"/* ]]; then
-            nixErrorLog "the symlink $path points to $TMPDIR directory: $symlinkTarget";
-            numDanglingSymlinks+=1;
-            continue;
-        fi;
-        if [[ $symlinkTarget != "$NIX_STORE"/* ]]; then
-            nixInfoLog "symlink $path points outside the Nix store; ignoring";
-            continue;
-        fi;
-        if [[ $path == "$symlinkTarget" ]]; then
-            nixErrorLog "the symlink $path is reflexive";
-            numReflexiveSymlinks+=1;
-        else
-            if [[ ! -e $symlinkTarget ]]; then
-                nixErrorLog "the symlink $path points to a missing target: $symlinkTarget";
-                numDanglingSymlinks+=1;
-            else
-                nixDebugLog "the symlink $path is irreflexive and points to a target which exists";
-            fi;
-        fi;
-    done < <(find "$output" -type l -print0);
-    if ((numDanglingSymlinks > 0 || numReflexiveSymlinks > 0 || numUnreadableSymlinks > 0)); then
-        nixErrorLog "found $numDanglingSymlinks dangling symlinks, $numReflexiveSymlinks reflexive symlinks and $numUnreadableSymlinks unreadable symlinks";
-        exit 1;
-    fi;
-    return 0
-}
-activatePackage ()
-{
- 
-    local pkg="$1";
-    local -r hostOffset="$2";
-    local -r targetOffset="$3";
-    (( hostOffset <= targetOffset )) || exit 1;
-    if [ -f "$pkg" ]; then
-        nixTalkativeLog "sourcing setup hook '$pkg'";
-        source "$pkg";
-    fi;
-    if [[ -z "${strictDeps-}" || "$hostOffset" -le -1 ]]; then
-        addToSearchPath _PATH "$pkg/bin";
-    fi;
-    if (( hostOffset <= -1 )); then
-        addToSearchPath _XDG_DATA_DIRS "$pkg/share";
-    fi;
-    if [[ "$hostOffset" -eq 0 && -d "$pkg/bin" ]]; then
-        addToSearchPath _HOST_PATH "$pkg/bin";
-    fi;
-    if [[ -f "$pkg/nix-support/setup-hook" ]]; then
-        nixTalkativeLog "sourcing setup hook '$pkg/nix-support/setup-hook'";
-        source "$pkg/nix-support/setup-hook";
-    fi
-}
-_multioutPropagateDev ()
-{
- 
-    if [ "$(getAllOutputNames)" = "out" ]; then
-        return;
-    fi;
-    local outputFirst;
-    for outputFirst in $(getAllOutputNames);
-    do
-        break;
-    done;
-    local propagaterOutput="$outputDev";
-    if [ -z "$propagaterOutput" ]; then
-        propagaterOutput="$outputFirst";
-    fi;
-    local outputsToPropagate=();
-    if declare -p propagatedBuildOutputs &> /dev/null; then
-        concatTo outputsToPropagate propagatedBuildOutputs;
-    else
-        local po_dirty="$outputBin $outputInclude $outputLib";
-        set +o pipefail;
-        readarray -t outputsToPropagate < <(echo "$po_dirty" | tr -s ' ' '\n' | grep -v -F "$propagaterOutput" | sort -u);
-        set -o pipefail;
-    fi;
-    if [[ "${#outputsToPropagate[@]}" -eq 0 ]]; then
-        return;
-    fi;
-    mkdir -p "${!propagaterOutput}"/nix-support;
-    for output in "${outputsToPropagate[@]}";
-    do
-        echo -n " ${!output}" >> "${!propagaterOutput}"/nix-support/propagated-build-inputs;
-    done
+    _nixLogWithLevel 3 "$*"
 }
 buildPhase ()
 {
@@ -1446,10 +755,241 @@ buildPhase ()
     fi;
     runHook postBuild
 }
-nixChattyLog ()
+printWords ()
 {
  
-    _nixLogWithLevel 5 "$*"
+    (( "$#" > 0 )) || return 0;
+    printf '%s ' "$@"
+}
+recordPropagatedDependencies ()
+{
+ 
+    declare -ra flatVars=(depsBuildBuildPropagated propagatedNativeBuildInputs depsBuildTargetPropagated depsHostHostPropagated propagatedBuildInputs depsTargetTargetPropagated);
+    declare -ra flatFiles=("${propagatedBuildDepFiles[@]}" "${propagatedHostDepFiles[@]}" "${propagatedTargetDepFiles[@]}");
+    local propagatedInputsIndex;
+    for propagatedInputsIndex in "${!flatVars[@]}";
+    do
+        local propagatedInputsSlice="${flatVars[$propagatedInputsIndex]}[@]";
+        local propagatedInputsFile="${flatFiles[$propagatedInputsIndex]}";
+        [[ -n "${!propagatedInputsSlice}" ]] || continue;
+        mkdir -p "${!outputDev}/nix-support";
+        printWords ${!propagatedInputsSlice} > "${!outputDev}/nix-support/$propagatedInputsFile";
+    done
+}
+stripDirs ()
+{
+ 
+    local cmd="$1";
+    local ranlibCmd="$2";
+    local paths="$3";
+    local stripFlags="$4";
+    local excludeFlags=();
+    local pathsNew=;
+    [ -z "$cmd" ] && echo "stripDirs: Strip command is empty" 1>&2 && exit 1;
+    [ -z "$ranlibCmd" ] && echo "stripDirs: Ranlib command is empty" 1>&2 && exit 1;
+    local pattern;
+    if [ -n "${stripExclude:-}" ]; then
+        for pattern in "${stripExclude[@]}";
+        do
+            excludeFlags+=(-a '!' '(' -name "$pattern" -o -wholename "$prefix/$pattern" ')');
+        done;
+    fi;
+    local p;
+    for p in ${paths};
+    do
+        if [ -e "$prefix/$p" ]; then
+            pathsNew="${pathsNew} $prefix/$p";
+        fi;
+    done;
+    paths=${pathsNew};
+    if [ -n "${paths}" ]; then
+        echo "stripping (with command $cmd and flags $stripFlags) in$paths";
+        local striperr;
+        striperr="$(mktemp --tmpdir="$TMPDIR" 'striperr.XXXXXX')";
+        find $paths -type f "${excludeFlags[@]}" -a '!' -path "$prefix/lib/debug/*" -printf '%D-%i,%p\0' | sort -t, -k1,1 -u -z | cut -d, -f2- -z | xargs -r -0 -n1 -P "$NIX_BUILD_CORES" -- $cmd $stripFlags 2> "$striperr" || exit_code=$?;
+        [[ "$exit_code" = 123 || -z "$exit_code" ]] || ( cat "$striperr" 1>&2 && exit 1 );
+        rm "$striperr";
+        find $paths -name '*.a' -type f -exec $ranlibCmd '{}' \; 2> /dev/null;
+    fi
+}
+substitute ()
+{
+ 
+    local input="$1";
+    local output="$2";
+    shift 2;
+    if [ ! -f "$input" ]; then
+        echo "substitute(): ERROR: file '$input' does not exist" 1>&2;
+        return 1;
+    fi;
+    local content;
+    consumeEntire content < "$input";
+    if [ -e "$output" ]; then
+        chmod +w "$output";
+    fi;
+    substituteStream content "file '$input'" "$@" > "$output"
+}
+substituteAll ()
+{
+ 
+    local input="$1";
+    local output="$2";
+    local -a args=();
+    _allFlags;
+    substitute "$input" "$output" "${args[@]}"
+}
+fixLibtool ()
+{
+ 
+    local search_path;
+    for flag in $NIX_LDFLAGS;
+    do
+        case $flag in 
+            -L*)
+                search_path+=" ${flag#-L}"
+            ;;
+        esac;
+    done;
+    sed -i "$1" -e "s^eval \(sys_lib_search_path=\).*^\1'${search_path:-}'^" -e 's^eval sys_lib_.+search_path=.*^^'
+}
+substituteStream ()
+{
+ 
+    local var=$1;
+    local description=$2;
+    shift 2;
+    while (( "$#" )); do
+        local replace_mode="$1";
+        case "$1" in 
+            --replace)
+                if ! "$_substituteStream_has_warned_replace_deprecation"; then
+                    echo "substituteStream() in derivation $name: WARNING: '--replace' is deprecated, use --replace-{fail,warn,quiet}. ($description)" 1>&2;
+                    _substituteStream_has_warned_replace_deprecation=true;
+                fi;
+                replace_mode='--replace-warn'
+            ;&
+            --replace-quiet | --replace-warn | --replace-fail)
+                pattern="$2";
+                replacement="$3";
+                shift 3;
+                if ! [[ "${!var}" == *"$pattern"* ]]; then
+                    if [ "$replace_mode" == --replace-warn ]; then
+                        printf "substituteStream() in derivation $name: WARNING: pattern %q doesn't match anything in %s\n" "$pattern" "$description" 1>&2;
+                    else
+                        if [ "$replace_mode" == --replace-fail ]; then
+                            printf "substituteStream() in derivation $name: ERROR: pattern %q doesn't match anything in %s\n" "$pattern" "$description" 1>&2;
+                            return 1;
+                        fi;
+                    fi;
+                fi;
+                eval "$var"'=${'"$var"'//"$pattern"/"$replacement"}'
+            ;;
+            --subst-var)
+                local varName="$2";
+                shift 2;
+                if ! [[ "$varName" =~ ^[a-zA-Z_][a-zA-Z0-9_]*$ ]]; then
+                    echo "substituteStream() in derivation $name: ERROR: substitution variables must be valid Bash names, \"$varName\" isn't." 1>&2;
+                    return 1;
+                fi;
+                if [ -z ${!varName+x} ]; then
+                    echo "substituteStream() in derivation $name: ERROR: variable \$$varName is unset" 1>&2;
+                    return 1;
+                fi;
+                pattern="@$varName@";
+                replacement="${!varName}";
+                eval "$var"'=${'"$var"'//"$pattern"/"$replacement"}'
+            ;;
+            --subst-var-by)
+                pattern="@$2@";
+                replacement="$3";
+                eval "$var"'=${'"$var"'//"$pattern"/"$replacement"}';
+                shift 3
+            ;;
+            *)
+                echo "substituteStream() in derivation $name: ERROR: Invalid command line argument: $1" 1>&2;
+                return 1
+            ;;
+        esac;
+    done;
+    printf "%s" "${!var}"
+}
+updateAutotoolsGnuConfigScriptsPhase ()
+{
+ 
+    if [ -n "${dontUpdateAutotoolsGnuConfigScripts-}" ]; then
+        return;
+    fi;
+    for script in config.sub config.guess;
+    do
+        for f in $(find . -type f -name "$script");
+        do
+            echo "Updating Autotools / GNU config script to a newer upstream version: $f";
+            cp -f "/nix/store/zf3wrhmm315grcqw2q5gxxabfbbxys29-gnu-config-2024-01-01/$script" "$f";
+        done;
+    done
+}
+stripHash ()
+{
+ 
+    local strippedName casematchOpt=0;
+    strippedName="$(basename -- "$1")";
+    shopt -q nocasematch && casematchOpt=1;
+    shopt -u nocasematch;
+    if [[ "$strippedName" =~ ^[a-z0-9]{32}- ]]; then
+        echo "${strippedName:33}";
+    else
+        echo "$strippedName";
+    fi;
+    if (( casematchOpt )); then
+        shopt -s nocasematch;
+    fi
+}
+showPhaseFooter ()
+{
+ 
+    local phase="$1";
+    local startTime="$2";
+    local endTime="$3";
+    local delta=$(( endTime - startTime ));
+    (( delta < 30 )) && return;
+    local H=$((delta/3600));
+    local M=$((delta%3600/60));
+    local S=$((delta%60));
+    echo -n "$phase completed in ";
+    (( H > 0 )) && echo -n "$H hours ";
+    (( M > 0 )) && echo -n "$M minutes ";
+    echo "$S seconds"
+}
+exitHandler ()
+{
+ 
+    exitCode="$?";
+    set +e;
+    if [ -n "${showBuildStats:-}" ]; then
+        read -r -d '' -a buildTimes < <(times);
+        echo "build times:";
+        echo "user time for the shell             ${buildTimes[0]}";
+        echo "system time for the shell           ${buildTimes[1]}";
+        echo "user time for all child processes   ${buildTimes[2]}";
+        echo "system time for all child processes ${buildTimes[3]}";
+    fi;
+    if (( "$exitCode" != 0 )); then
+        runHook failureHook;
+        if [ -n "${succeedOnFailure:-}" ]; then
+            echo "build failed with exit code $exitCode (ignored)";
+            mkdir -p "$out/nix-support";
+            printf "%s" "$exitCode" > "$out/nix-support/failed";
+            exit 0;
+        fi;
+    else
+        runHook exitHook;
+    fi;
+    return "$exitCode"
+}
+nixDebugLog ()
+{
+ 
+    _nixLogWithLevel 6 "$*"
 }
 patchPhase ()
 {
@@ -1480,6 +1020,17 @@ patchPhase ()
         $uncompress < "$i" 2>&1 | patch "${flagsArray[@]}";
     done;
     runHook postPatch
+}
+getHostRoleEnvHook ()
+{
+ 
+    getRole "$depHostOffset"
+}
+printLines ()
+{
+ 
+    (( "$#" > 0 )) || return 0;
+    printf '%s\n' "$@"
 }
 patchShebangs ()
 {
@@ -1582,40 +1133,6 @@ patchShebangs ()
         fi;
     done < <(find "$@" -type f -perm -0100 -print0)
 }
-patchShebangsAuto ()
-{
- 
-    if [[ -z "${dontPatchShebangs-}" && -e "$prefix" ]]; then
-        if [[ "$output" != out && "$output" = "$outputDev" ]]; then
-            patchShebangs --build "$prefix";
-        else
-            patchShebangs --host "$prefix";
-        fi;
-    fi
-}
-pkgConfigWrapper_addPkgConfigPath ()
-{
- 
-    local role_post;
-    getHostRoleEnvHook;
-    addToSearchPath "PKG_CONFIG_PATH${role_post}" "$1/lib/pkgconfig";
-    addToSearchPath "PKG_CONFIG_PATH${role_post}" "$1/share/pkgconfig"
-}
-recordPropagatedDependencies ()
-{
- 
-    declare -ra flatVars=(depsBuildBuildPropagated propagatedNativeBuildInputs depsBuildTargetPropagated depsHostHostPropagated propagatedBuildInputs depsTargetTargetPropagated);
-    declare -ra flatFiles=("${propagatedBuildDepFiles[@]}" "${propagatedHostDepFiles[@]}" "${propagatedTargetDepFiles[@]}");
-    local propagatedInputsIndex;
-    for propagatedInputsIndex in "${!flatVars[@]}";
-    do
-        local propagatedInputsSlice="${flatVars[$propagatedInputsIndex]}[@]";
-        local propagatedInputsFile="${flatFiles[$propagatedInputsIndex]}";
-        [[ -n "${!propagatedInputsSlice}" ]] || continue;
-        mkdir -p "${!outputDev}/nix-support";
-        printWords ${!propagatedInputsSlice} > "${!outputDev}/nix-support/$propagatedInputsFile";
-    done
-}
 runOneHook ()
 {
  
@@ -1633,60 +1150,10 @@ runOneHook ()
     done;
     return "$ret"
 }
-stripHash ()
+getTargetRole ()
 {
  
-    local strippedName casematchOpt=0;
-    strippedName="$(basename -- "$1")";
-    shopt -q nocasematch && casematchOpt=1;
-    shopt -u nocasematch;
-    if [[ "$strippedName" =~ ^[a-z0-9]{32}- ]]; then
-        echo "${strippedName:33}";
-    else
-        echo "$strippedName";
-    fi;
-    if (( casematchOpt )); then
-        shopt -s nocasematch;
-    fi
-}
-bintoolsWrapper_addLDVars ()
-{
- 
-    local role_post;
-    getHostRoleEnvHook;
-    if [[ -d "$1/lib64" && ! -L "$1/lib64" ]]; then
-        export NIX_LDFLAGS${role_post}+=" -L$1/lib64";
-    fi;
-    if [[ -d "$1/lib" ]]; then
-        local -a glob=($1/lib/lib*);
-        if [ "${#glob[*]}" -gt 0 ]; then
-            export NIX_LDFLAGS${role_post}+=" -L$1/lib";
-        fi;
-    fi
-}
-isScript ()
-{
- 
-    local fn="$1";
-    local fd;
-    local magic;
-    exec {fd}< "$fn";
-    LANG=C read -r -n 2 -u "$fd" magic;
-    exec {fd}>&-;
-    if [[ "$magic" =~ \#! ]]; then
-        return 0;
-    else
-        return 1;
-    fi
-}
-substituteAll ()
-{
- 
-    local input="$1";
-    local output="$2";
-    local -a args=();
-    _allFlags;
-    substitute "$input" "$output" "${args[@]}"
+    getRole "$targetOffset"
 }
 substituteAllInPlace ()
 {
@@ -1695,160 +1162,112 @@ substituteAllInPlace ()
     shift;
     substituteAll "$fileName" "$fileName" "$@"
 }
-checkPhase ()
+_addToEnv ()
 {
  
-    runHook preCheck;
-    if [[ -z "${foundMakefile:-}" ]]; then
-        echo "no Makefile or custom checkPhase, doing nothing";
-        runHook postCheck;
-        return;
-    fi;
-    if [[ -z "${checkTarget:-}" ]]; then
-        if make -n ${makefile:+-f $makefile} check > /dev/null 2>&1; then
-            checkTarget="check";
-        else
-            if make -n ${makefile:+-f $makefile} test > /dev/null 2>&1; then
-                checkTarget="test";
-            fi;
-        fi;
-    fi;
-    if [[ -z "${checkTarget:-}" ]]; then
-        echo "no check/test target in ${makefile:-Makefile}, doing nothing";
-    else
-        local flagsArray=(${enableParallelChecking:+-j${NIX_BUILD_CORES}} SHELL="$SHELL");
-        concatTo flagsArray makeFlags makeFlagsArray checkFlags=VERBOSE=y checkFlagsArray checkTarget;
-        echoCmd 'check flags' "${flagsArray[@]}";
-        make ${makefile:+-f $makefile} "${flagsArray[@]}";
-        unset flagsArray;
-    fi;
-    runHook postCheck
-}
-unpackFile ()
-{
- 
-    curSrc="$1";
-    echo "unpacking source archive $curSrc";
-    if ! runOneHook unpackCmd "$curSrc"; then
-        echo "do not know how to unpack source archive $curSrc";
-        exit 1;
-    fi
-}
-updateAutotoolsGnuConfigScriptsPhase ()
-{
- 
-    if [ -n "${dontUpdateAutotoolsGnuConfigScripts-}" ]; then
-        return;
-    fi;
-    for script in config.sub config.guess;
-    do
-        for f in $(find . -type f -name "$script");
-        do
-            echo "Updating Autotools / GNU config script to a newer upstream version: $f";
-            cp -f "/nix/store/zf3wrhmm315grcqw2q5gxxabfbbxys29-gnu-config-2024-01-01/$script" "$f";
-        done;
-    done
-}
-_moveLib64 ()
-{
- 
-    if [ "${dontMoveLib64-}" = 1 ]; then
-        return;
-    fi;
-    if [ ! -e "$prefix/lib64" -o -L "$prefix/lib64" ]; then
-        return;
-    fi;
-    echo "moving $prefix/lib64/* to $prefix/lib";
-    mkdir -p $prefix/lib;
-    shopt -s dotglob;
-    for i in $prefix/lib64/*;
-    do
-        mv --no-clobber "$i" $prefix/lib;
-    done;
-    shopt -u dotglob;
-    rmdir $prefix/lib64;
-    ln -s lib $prefix/lib64
-}
-_multioutDevs ()
-{
- 
-    if [ "$(getAllOutputNames)" = "out" ] || [ -z "${moveToDev-1}" ]; then
-        return;
-    fi;
-    moveToOutput include "${!outputInclude}";
-    moveToOutput lib/pkgconfig "${!outputDev}";
-    moveToOutput share/pkgconfig "${!outputDev}";
-    moveToOutput lib/cmake "${!outputDev}";
-    moveToOutput share/aclocal "${!outputDev}";
-    for f in "${!outputDev}"/{lib,share}/pkgconfig/*.pc;
-    do
-        echo "Patching '$f' includedir to output ${!outputInclude}";
-        sed -i "/^includedir=/s,=\${prefix},=${!outputInclude}," "$f";
-    done
-}
-dumpVars ()
-{
- 
-    if [[ "${noDumpEnvVars:-0}" != 1 && -d "$NIX_BUILD_TOP" ]]; then
-        local old_umask;
-        old_umask=$(umask);
-        umask 0077;
-        export 2> /dev/null > "$NIX_BUILD_TOP/env-vars";
-        umask "$old_umask";
-    fi
-}
-getTargetRole ()
-{
- 
-    getRole "$targetOffset"
-}
-_activatePkgs ()
-{
- 
-    local hostOffset targetOffset;
+    local depHostOffset depTargetOffset;
     local pkg;
-    for hostOffset in "${allPlatOffsets[@]}";
+    for depHostOffset in "${allPlatOffsets[@]}";
     do
-        local pkgsVar="${pkgAccumVarVars[hostOffset + 1]}";
-        for targetOffset in "${allPlatOffsets[@]}";
+        local hookVar="${pkgHookVarVars[depHostOffset + 1]}";
+        local pkgsVar="${pkgAccumVarVars[depHostOffset + 1]}";
+        for depTargetOffset in "${allPlatOffsets[@]}";
         do
-            (( hostOffset <= targetOffset )) || continue;
-            local pkgsRef="${pkgsVar}[$targetOffset - $hostOffset]";
-            local pkgsSlice="${!pkgsRef}[@]";
-            for pkg in ${!pkgsSlice+"${!pkgsSlice}"};
-            do
-                activatePackage "$pkg" "$hostOffset" "$targetOffset";
-            done;
+            (( depHostOffset <= depTargetOffset )) || continue;
+            local hookRef="${hookVar}[$depTargetOffset - $depHostOffset]";
+            if [[ -z "${strictDeps-}" ]]; then
+                local visitedPkgs="";
+                for pkg in "${pkgsBuildBuild[@]}" "${pkgsBuildHost[@]}" "${pkgsBuildTarget[@]}" "${pkgsHostHost[@]}" "${pkgsHostTarget[@]}" "${pkgsTargetTarget[@]}";
+                do
+                    if [[ "$visitedPkgs" = *"$pkg"* ]]; then
+                        continue;
+                    fi;
+                    runHook "${!hookRef}" "$pkg";
+                    visitedPkgs+=" $pkg";
+                done;
+            else
+                local pkgsRef="${pkgsVar}[$depTargetOffset - $depHostOffset]";
+                local pkgsSlice="${!pkgsRef}[@]";
+                for pkg in ${!pkgsSlice+"${!pkgsSlice}"};
+                do
+                    runHook "${!hookRef}" "$pkg";
+                done;
+            fi;
         done;
     done
 }
-updateSourceDateEpoch ()
+showPhaseHeader ()
 {
  
-    local path="$1";
-    [[ $path == -* ]] && path="./$path";
-    local -a res=($(find "$path" -type f -not -newer "$NIX_BUILD_TOP/.." -printf '%T@ "%p"\0' | sort -n --zero-terminated | tail -n1 --zero-terminated | head -c -1));
-    local time="${res[0]//\.[0-9]*/}";
-    local newestFile="${res[1]}";
-    if [ "${time:-0}" -gt "$SOURCE_DATE_EPOCH" ]; then
-        echo "setting SOURCE_DATE_EPOCH to timestamp $time of file $newestFile";
-        export SOURCE_DATE_EPOCH="$time";
-        local now="$(date +%s)";
-        if [ "$time" -gt $((now - 60)) ]; then
-            echo "warning: file $newestFile may be generated; SOURCE_DATE_EPOCH may be non-deterministic";
-        fi;
-    fi
+    local phase="$1";
+    echo "Running phase: $phase";
+    if [[ -z ${NIX_LOG_FD-} ]]; then
+        return;
+    fi;
+    printf "@nix { \"action\": \"setPhase\", \"phase\": \"%s\" }\n" "$phase" >&"$NIX_LOG_FD"
 }
-_multioutDocs ()
+moveToOutput ()
 {
  
-    local REMOVE=REMOVE;
-    moveToOutput share/info "${!outputInfo}";
-    moveToOutput share/doc "${!outputDoc}";
-    moveToOutput share/gtk-doc "${!outputDevdoc}";
-    moveToOutput share/devhelp/books "${!outputDevdoc}";
-    moveToOutput share/man "${!outputMan}";
-    moveToOutput share/man/man3 "${!outputDevman}"
+    local patt="$1";
+    local dstOut="$2";
+    local output;
+    for output in $(getAllOutputNames);
+    do
+        if [ "${!output}" = "$dstOut" ]; then
+            continue;
+        fi;
+        local srcPath;
+        for srcPath in "${!output}"/$patt;
+        do
+            if [ ! -e "$srcPath" ] && [ ! -L "$srcPath" ]; then
+                continue;
+            fi;
+            if [ "$dstOut" = REMOVE ]; then
+                echo "Removing $srcPath";
+                rm -r "$srcPath";
+            else
+                local dstPath="$dstOut${srcPath#${!output}}";
+                echo "Moving $srcPath to $dstPath";
+                if [ -d "$dstPath" ] && [ -d "$srcPath" ]; then
+                    rmdir "$srcPath" --ignore-fail-on-non-empty;
+                    if [ -d "$srcPath" ]; then
+                        mv -t "$dstPath" "$srcPath"/*;
+                        rmdir "$srcPath";
+                    fi;
+                else
+                    mkdir -p "$(readlink -m "$dstPath/..")";
+                    mv "$srcPath" "$dstPath";
+                fi;
+            fi;
+            local srcParent="$(readlink -m "$srcPath/..")";
+            if [ -n "$(find "$srcParent" -maxdepth 0 -type d -empty 2> /dev/null)" ]; then
+                echo "Removing empty $srcParent/ and (possibly) its parents";
+                rmdir -p --ignore-fail-on-non-empty "$srcParent" 2> /dev/null || true;
+            fi;
+        done;
+    done
+}
+_moveSystemdUserUnits ()
+{
+ 
+    if [ "${dontMoveSystemdUserUnits:-0}" = 1 ]; then
+        return;
+    fi;
+    if [ ! -e "${prefix:?}/lib/systemd/user" ]; then
+        return;
+    fi;
+    local source="$prefix/lib/systemd/user";
+    local target="$prefix/share/systemd/user";
+    echo "moving $source/* to $target";
+    mkdir -p "$target";
+    ( shopt -s dotglob;
+    for i in "$source"/*;
+    do
+        mv "$i" "$target";
+    done );
+    rmdir "$source";
+    ln -s "$target" "$source"
 }
 prependToVar ()
 {
@@ -1881,24 +1300,346 @@ prependToVar ()
         nameref="$* ${nameref-}";
     fi
 }
-getRole ()
+_multioutDocs ()
 {
  
-    case $1 in 
-        -1)
-            role_post='_FOR_BUILD'
-        ;;
+    local REMOVE=REMOVE;
+    moveToOutput share/info "${!outputInfo}";
+    moveToOutput share/doc "${!outputDoc}";
+    moveToOutput share/gtk-doc "${!outputDevdoc}";
+    moveToOutput share/devhelp/books "${!outputDevdoc}";
+    moveToOutput share/man "${!outputMan}";
+    moveToOutput share/man/man3 "${!outputDevman}"
+}
+_doStrip ()
+{
+ 
+    local -ra flags=(dontStripHost dontStripTarget);
+    local -ra debugDirs=(stripDebugList stripDebugListTarget);
+    local -ra allDirs=(stripAllList stripAllListTarget);
+    local -ra stripCmds=(STRIP STRIP_FOR_TARGET);
+    local -ra ranlibCmds=(RANLIB RANLIB_FOR_TARGET);
+    stripDebugList=${stripDebugList[*]:-lib lib32 lib64 libexec bin sbin Applications Library/Frameworks};
+    stripDebugListTarget=${stripDebugListTarget[*]:-};
+    stripAllList=${stripAllList[*]:-};
+    stripAllListTarget=${stripAllListTarget[*]:-};
+    local i;
+    for i in ${!stripCmds[@]};
+    do
+        local -n flag="${flags[$i]}";
+        local -n debugDirList="${debugDirs[$i]}";
+        local -n allDirList="${allDirs[$i]}";
+        local -n stripCmd="${stripCmds[$i]}";
+        local -n ranlibCmd="${ranlibCmds[$i]}";
+        if [[ -n "${dontStrip-}" || -n "${flag-}" ]] || ! type -f "${stripCmd-}" 2> /dev/null 1>&2; then
+            continue;
+        fi;
+        stripDirs "$stripCmd" "$ranlibCmd" "$debugDirList" "${stripDebugFlags[*]:--S -p}";
+        stripDirs "$stripCmd" "$ranlibCmd" "$allDirList" "${stripAllFlags[*]:--s -p}";
+    done
+}
+_makeSymlinksRelative ()
+{
+ 
+    local prefixes;
+    prefixes=();
+    for output in $(getAllOutputNames);
+    do
+        [ ! -e "${!output}" ] && continue;
+        prefixes+=("${!output}");
+    done;
+    find "${prefixes[@]}" -type l -printf '%H\0%p\0' | xargs -0 -n2 -r -P "$NIX_BUILD_CORES" sh -c '
+      output="$1"
+      link="$2"
+
+      linkTarget=$(readlink "$link")
+
+      # only touch links that point inside the same output tree
+      [[ $linkTarget == "$output"/* ]] || exit 0
+
+      if [ ! -e "$linkTarget" ]; then
+        echo "the symlink $link is broken, it points to $linkTarget (which is missing)"
+      fi
+
+      echo "making symlink relative: $link"
+      ln -snrf "$linkTarget" "$link"
+    ' _
+}
+distPhase ()
+{
+ 
+    runHook preDist;
+    local flagsArray=();
+    concatTo flagsArray distFlags distFlagsArray distTarget=dist;
+    echo 'dist flags: %q' "${flagsArray[@]}";
+    make ${makefile:+-f $makefile} "${flagsArray[@]}";
+    if [ "${dontCopyDist:-0}" != 1 ]; then
+        mkdir -p "$out/tarballs";
+        cp -pvd ${tarballs[*]:-*.tar.gz} "$out/tarballs";
+    fi;
+    runHook postDist
+}
+concatTo ()
+{
+ 
+    local -;
+    set -o noglob;
+    local -n targetref="$1";
+    shift;
+    local arg default name type;
+    for arg in "$@";
+    do
+        IFS="=" read -r name default <<< "$arg";
+        local -n nameref="$name";
+        if [[ -z "${nameref[*]}" && -n "$default" ]]; then
+            targetref+=("$default");
+        else
+            if type=$(declare -p "$name" 2> /dev/null); then
+                case "${type#* }" in 
+                    -A*)
+                        echo "concatTo(): ERROR: trying to use concatTo on an associative array." 1>&2;
+                        return 1
+                    ;;
+                    -a*)
+                        targetref+=("${nameref[@]}")
+                    ;;
+                    *)
+                        if [[ "$name" = *"Array" ]]; then
+                            nixErrorLog "concatTo(): $name is not declared as array, treating as a singleton. This will become an error in future";
+                            targetref+=(${nameref+"${nameref[@]}"});
+                        else
+                            targetref+=(${nameref-});
+                        fi
+                    ;;
+                esac;
+            fi;
+        fi;
+    done
+}
+_activatePkgs ()
+{
+ 
+    local hostOffset targetOffset;
+    local pkg;
+    for hostOffset in "${allPlatOffsets[@]}";
+    do
+        local pkgsVar="${pkgAccumVarVars[hostOffset + 1]}";
+        for targetOffset in "${allPlatOffsets[@]}";
+        do
+            (( hostOffset <= targetOffset )) || continue;
+            local pkgsRef="${pkgsVar}[$targetOffset - $hostOffset]";
+            local pkgsSlice="${!pkgsRef}[@]";
+            for pkg in ${!pkgsSlice+"${!pkgsSlice}"};
+            do
+                activatePackage "$pkg" "$hostOffset" "$targetOffset";
+            done;
+        done;
+    done
+}
+installPhase ()
+{
+ 
+    runHook preInstall;
+    if [[ -z "${makeFlags-}" && -z "${makefile:-}" && ! ( -e Makefile || -e makefile || -e GNUmakefile ) ]]; then
+        echo "no Makefile or custom installPhase, doing nothing";
+        runHook postInstall;
+        return;
+    else
+        foundMakefile=1;
+    fi;
+    if [ -n "$prefix" ]; then
+        mkdir -p "$prefix";
+    fi;
+    local flagsArray=(${enableParallelInstalling:+-j${NIX_BUILD_CORES}} SHELL="$SHELL");
+    concatTo flagsArray makeFlags makeFlagsArray installFlags installFlagsArray installTargets=install;
+    echoCmd 'install flags' "${flagsArray[@]}";
+    make ${makefile:+-f $makefile} "${flagsArray[@]}";
+    unset flagsArray;
+    runHook postInstall
+}
+patchShebangsAuto ()
+{
+ 
+    if [[ -z "${dontPatchShebangs-}" && -e "$prefix" ]]; then
+        if [[ "$output" != out && "$output" = "$outputDev" ]]; then
+            patchShebangs --build "$prefix";
+        else
+            patchShebangs --host "$prefix";
+        fi;
+    fi
+}
+_nixLogWithLevel ()
+{
+ 
+    [[ -z ${NIX_LOG_FD-} || ${NIX_DEBUG:-0} -lt ${1:?} ]] && return 0;
+    local logLevel;
+    case "${1:?}" in 
         0)
-            role_post=''
+            logLevel=ERROR
         ;;
         1)
-            role_post='_FOR_TARGET'
+            logLevel=WARN
+        ;;
+        2)
+            logLevel=NOTICE
+        ;;
+        3)
+            logLevel=INFO
+        ;;
+        4)
+            logLevel=TALKATIVE
+        ;;
+        5)
+            logLevel=CHATTY
+        ;;
+        6)
+            logLevel=DEBUG
+        ;;
+        7)
+            logLevel=VOMIT
         ;;
         *)
-            echo "binutils-wrapper-2.46: used as improper sort of dependency" 1>&2;
+            echo "_nixLogWithLevel: called with invalid log level: ${1:?}" >&"$NIX_LOG_FD";
             return 1
         ;;
-    esac
+    esac;
+    local callerName="${FUNCNAME[2]}";
+    if [[ $callerName == "_callImplicitHook" ]]; then
+        callerName="${hookName:?}";
+    fi;
+    printf "%s: %s: %s\n" "$logLevel" "$callerName" "${2:?}" >&"$NIX_LOG_FD"
+}
+unpackFile ()
+{
+ 
+    curSrc="$1";
+    echo "unpacking source archive $curSrc";
+    if ! runOneHook unpackCmd "$curSrc"; then
+        echo "do not know how to unpack source archive $curSrc";
+        exit 1;
+    fi
+}
+getHostRole ()
+{
+ 
+    getRole "$hostOffset"
+}
+substituteAllStream ()
+{
+ 
+    local -a args=();
+    _allFlags;
+    substituteStream "$1" "$2" "${args[@]}"
+}
+compressManPages ()
+{
+ 
+    local dir="$1";
+    if [ -L "$dir"/share ] || [ -L "$dir"/share/man ] || [ ! -d "$dir/share/man" ]; then
+        return;
+    fi;
+    echo "gzipping man pages under $dir/share/man/";
+    find "$dir"/share/man/ -type f -a '!' -regex '.*\.\(bz2\|gz\|xz\)$' -print0 | xargs -0 -n1 -P "$NIX_BUILD_CORES" gzip -n -f;
+    find "$dir"/share/man/ -type l -a '!' -regex '.*\.\(bz2\|gz\|xz\)$' -print0 | sort -z | while IFS= read -r -d '' f; do
+        local target;
+        target="$(readlink -f "$f")";
+        if [ -f "$target".gz ]; then
+            ln -sf "$target".gz "$f".gz && rm "$f";
+        fi;
+    done
+}
+_eval ()
+{
+ 
+    if declare -F "$1" > /dev/null 2>&1; then
+        "$@";
+    else
+        eval "$1";
+    fi
+}
+_multioutPropagateDev ()
+{
+ 
+    if [ "$(getAllOutputNames)" = "out" ]; then
+        return;
+    fi;
+    local outputFirst;
+    for outputFirst in $(getAllOutputNames);
+    do
+        break;
+    done;
+    local propagaterOutput="$outputDev";
+    if [ -z "$propagaterOutput" ]; then
+        propagaterOutput="$outputFirst";
+    fi;
+    local outputsToPropagate=();
+    if declare -p propagatedBuildOutputs &> /dev/null; then
+        concatTo outputsToPropagate propagatedBuildOutputs;
+    else
+        local po_dirty="$outputBin $outputInclude $outputLib";
+        set +o pipefail;
+        readarray -t outputsToPropagate < <(echo "$po_dirty" | tr -s ' ' '\n' | grep -v -F "$propagaterOutput" | sort -u);
+        set -o pipefail;
+    fi;
+    if [[ "${#outputsToPropagate[@]}" -eq 0 ]]; then
+        return;
+    fi;
+    mkdir -p "${!propagaterOutput}"/nix-support;
+    for output in "${outputsToPropagate[@]}";
+    do
+        echo -n " ${!output}" >> "${!propagaterOutput}"/nix-support/propagated-build-inputs;
+    done
+}
+_pruneLibtoolFiles ()
+{
+ 
+    if [ "${dontPruneLibtoolFiles-}" ] || [ ! -e "$prefix" ]; then
+        return;
+    fi;
+    find "$prefix" -type f -name '*.la' -exec grep -q '^# Generated by .*libtool' {} \; -exec grep -q "^old_library=''" {} \; -exec sed -i {} -e "/^dependency_libs='[^']/ c dependency_libs='' #pruned" \;
+}
+_updateSourceDateEpochFromSourceRoot ()
+{
+ 
+    if [ -n "$sourceRoot" ]; then
+        updateSourceDateEpoch "$sourceRoot";
+    fi
+}
+appendToVar ()
+{
+ 
+    local -n nameref="$1";
+    local useArray type;
+    if [ -n "$__structuredAttrs" ]; then
+        useArray=true;
+    else
+        useArray=false;
+    fi;
+    if type=$(declare -p "$1" 2> /dev/null); then
+        case "${type#* }" in 
+            -A*)
+                echo "appendToVar(): ERROR: trying to use appendToVar on an associative array, use variable+=([\"X\"]=\"Y\") instead." 1>&2;
+                return 1
+            ;;
+            -a*)
+                useArray=true
+            ;;
+            *)
+                useArray=false
+            ;;
+        esac;
+    fi;
+    shift;
+    if $useArray; then
+        nameref=(${nameref+"${nameref[@]}"} "$@");
+    else
+        nameref="${nameref-} $*";
+    fi
+}
+nixChattyLog ()
+{
+ 
+    _nixLogWithLevel 5 "$*"
 }
 nixLog ()
 {
@@ -1910,96 +1651,138 @@ nixLog ()
     fi;
     printf "%s: %s\n" "$callerName" "$*" >&"$NIX_LOG_FD"
 }
-nixWarnLog ()
+substituteInPlace ()
 {
  
-    _nixLogWithLevel 1 "$*"
-}
-stripDirs ()
-{
- 
-    local cmd="$1";
-    local ranlibCmd="$2";
-    local paths="$3";
-    local stripFlags="$4";
-    local excludeFlags=();
-    local pathsNew=;
-    [ -z "$cmd" ] && echo "stripDirs: Strip command is empty" 1>&2 && exit 1;
-    [ -z "$ranlibCmd" ] && echo "stripDirs: Ranlib command is empty" 1>&2 && exit 1;
-    local pattern;
-    if [ -n "${stripExclude:-}" ]; then
-        for pattern in "${stripExclude[@]}";
-        do
-            excludeFlags+=(-a '!' '(' -name "$pattern" -o -wholename "$prefix/$pattern" ')');
-        done;
-    fi;
-    local p;
-    for p in ${paths};
+    local -a fileNames=();
+    for arg in "$@";
     do
-        if [ -e "$prefix/$p" ]; then
-            pathsNew="${pathsNew} $prefix/$p";
+        if [[ "$arg" = "--"* ]]; then
+            break;
         fi;
+        fileNames+=("$arg");
+        shift;
     done;
-    paths=${pathsNew};
-    if [ -n "${paths}" ]; then
-        echo "stripping (with command $cmd and flags $stripFlags) in$paths";
-        local striperr;
-        striperr="$(mktemp --tmpdir="$TMPDIR" 'striperr.XXXXXX')";
-        find $paths -type f "${excludeFlags[@]}" -a '!' -path "$prefix/lib/debug/*" -printf '%D-%i,%p\0' | sort -t, -k1,1 -u -z | cut -d, -f2- -z | xargs -r -0 -n1 -P "$NIX_BUILD_CORES" -- $cmd $stripFlags 2> "$striperr" || exit_code=$?;
-        [[ "$exit_code" = 123 || -z "$exit_code" ]] || ( cat "$striperr" 1>&2 && exit 1 );
-        rm "$striperr";
-        find $paths -name '*.a' -type f -exec $ranlibCmd '{}' \; 2> /dev/null;
-    fi
+    if ! [[ "${#fileNames[@]}" -gt 0 ]]; then
+        echo "substituteInPlace called without any files to operate on (files must come before options!)" 1>&2;
+        return 1;
+    fi;
+    for file in "${fileNames[@]}";
+    do
+        substitute "$file" "$file" "$@";
+    done
 }
-_updateSourceDateEpochFromSourceRoot ()
+addToSearchPathWithCustomDelimiter ()
 {
  
-    if [ -n "$sourceRoot" ]; then
-        updateSourceDateEpoch "$sourceRoot";
+    local delimiter="$1";
+    local varName="$2";
+    local dir="$3";
+    if [[ -d "$dir" && "${!varName:+${delimiter}${!varName}${delimiter}}" != *"${delimiter}${dir}${delimiter}"* ]]; then
+        export "${varName}=${!varName:+${!varName}${delimiter}}${dir}";
     fi
 }
-concatStringsSep ()
+echoCmd ()
 {
  
-    local sep="$1";
-    local name="$2";
-    local type oldifs;
-    if type=$(declare -p "$name" 2> /dev/null); then
-        local -n nameref="$name";
-        case "${type#* }" in 
-            -A*)
-                echo "concatStringsSep(): ERROR: trying to use concatStringsSep on an associative array." 1>&2;
-                return 1
-            ;;
-            -a*)
-                local IFS="$(printf '\036')"
-            ;;
-            *)
-                local IFS=" "
-            ;;
-        esac;
-        local ifs_separated="${nameref[*]}";
-        echo -n "${ifs_separated//"$IFS"/"$sep"}";
+    printf "%s:" "$1";
+    shift;
+    printf ' %q' "$@";
+    echo
+}
+genericBuild ()
+{
+ 
+    export GZIP_NO_TIMESTAMPS=1;
+    if [ -f "${buildCommandPath:-}" ]; then
+        source "$buildCommandPath";
+        return;
+    fi;
+    if [ -n "${buildCommand:-}" ]; then
+        eval "$buildCommand";
+        return;
+    fi;
+    definePhases;
+    for curPhase in ${phases[*]};
+    do
+        runPhase "$curPhase";
+    done
+}
+nixNoticeLog ()
+{
+ 
+    _nixLogWithLevel 2 "$*"
+}
+updateSourceDateEpoch ()
+{
+ 
+    local path="$1";
+    [[ $path == -* ]] && path="./$path";
+    local -a res=($(find "$path" -type f -not -newer "$NIX_BUILD_TOP/.." -printf '%T@ "%p"\0' | sort -n --zero-terminated | tail -n1 --zero-terminated | head -c -1));
+    local time="${res[0]//\.[0-9]*/}";
+    local newestFile="${res[1]}";
+    if [ "${time:-0}" -gt "$SOURCE_DATE_EPOCH" ]; then
+        echo "setting SOURCE_DATE_EPOCH to timestamp $time of file $newestFile";
+        export SOURCE_DATE_EPOCH="$time";
+        local now="$(date +%s)";
+        if [ "$time" -gt $((now - 60)) ]; then
+            echo "warning: file $newestFile may be generated; SOURCE_DATE_EPOCH may be non-deterministic";
+        fi;
     fi
 }
-getTargetRoleWrapper ()
+pkgConfigWrapper_addPkgConfigPath ()
 {
  
-    case $targetOffset in 
-        -1)
-            export NIX_BINTOOLS_WRAPPER_TARGET_BUILD_x86_64_unknown_linux_gnu=1
-        ;;
-        0)
-            export NIX_BINTOOLS_WRAPPER_TARGET_HOST_x86_64_unknown_linux_gnu=1
-        ;;
-        1)
-            export NIX_BINTOOLS_WRAPPER_TARGET_TARGET_x86_64_unknown_linux_gnu=1
-        ;;
-        *)
-            echo "binutils-wrapper-2.46: used as improper sort of dependency" 1>&2;
-            return 1
-        ;;
-    esac
+    local role_post;
+    getHostRoleEnvHook;
+    addToSearchPath "PKG_CONFIG_PATH${role_post}" "$1/lib/pkgconfig";
+    addToSearchPath "PKG_CONFIG_PATH${role_post}" "$1/share/pkgconfig"
+}
+_multioutConfig ()
+{
+ 
+    if [ "$(getAllOutputNames)" = "out" ] || [ -z "${setOutputFlags-1}" ]; then
+        return;
+    fi;
+    if [ -z "${shareDocName:-}" ]; then
+        local confScript="${configureScript:-}";
+        if [ -z "$confScript" ] && [ -x ./configure ]; then
+            confScript=./configure;
+        fi;
+        if [ -f "$confScript" ]; then
+            local shareDocName="$(sed -n "s/^PACKAGE_TARNAME='\(.*\)'$/\1/p" < "$confScript")";
+        fi;
+        if [ -z "$shareDocName" ] || echo "$shareDocName" | grep -q '[^a-zA-Z0-9_-]'; then
+            shareDocName="$(echo "$name" | sed 's/-[^a-zA-Z].*//')";
+        fi;
+    fi;
+    prependToVar configureFlags --bindir="${!outputBin}"/bin --sbindir="${!outputBin}"/sbin --includedir="${!outputInclude}"/include --mandir="${!outputMan}"/share/man --infodir="${!outputInfo}"/share/info --docdir="${!outputDoc}"/share/doc/"${shareDocName}" --libdir="${!outputLib}"/lib --libexecdir="${!outputLib}"/libexec --localedir="${!outputLib}"/share/locale;
+    prependToVar installFlags pkgconfigdir="${!outputDev}"/lib/pkgconfig m4datadir="${!outputDev}"/share/aclocal aclocaldir="${!outputDev}"/share/aclocal
+}
+patchELF ()
+{
+ 
+    local dir="$1";
+    [ -e "$dir" ] || return 0;
+    echo "shrinking RPATHs of ELF executables and libraries in $dir";
+    local i;
+    while IFS= read -r -d '' i; do
+        if [[ "$i" =~ .build-id ]]; then
+            continue;
+        fi;
+        if ! isELF "$i"; then
+            continue;
+        fi;
+        echo "shrinking $i";
+        patchelf --shrink-rpath "$i" || true;
+    done < <(find "$dir" -type f -print0)
+}
+_overrideFirst ()
+{
+ 
+    if [ -z "${!1-}" ]; then
+        _assignFirst "$@";
+    fi
 }
 unpackPhase ()
 {
@@ -2059,98 +1842,54 @@ unpackPhase ()
     fi;
     runHook postUnpack
 }
-addCMakeParams ()
+addToSearchPath ()
 {
  
-    addToSearchPath NIXPKGS_CMAKE_PREFIX_PATH $1
+    addToSearchPathWithCustomDelimiter ":" "$@"
 }
-addToSearchPathWithCustomDelimiter ()
+_moveSbin ()
 {
  
-    local delimiter="$1";
-    local varName="$2";
-    local dir="$3";
-    if [[ -d "$dir" && "${!varName:+${delimiter}${!varName}${delimiter}}" != *"${delimiter}${dir}${delimiter}"* ]]; then
-        export "${varName}=${!varName:+${!varName}${delimiter}}${dir}";
-    fi
-}
-substitute ()
-{
- 
-    local input="$1";
-    local output="$2";
-    shift 2;
-    if [ ! -f "$input" ]; then
-        echo "substitute(): ERROR: file '$input' does not exist" 1>&2;
-        return 1;
+    if [ "${dontMoveSbin-}" = 1 ]; then
+        return;
     fi;
-    local content;
-    consumeEntire content < "$input";
-    if [ -e "$output" ]; then
-        chmod +w "$output";
+    if [ ! -e "$prefix/sbin" -o -L "$prefix/sbin" ]; then
+        return;
     fi;
-    substituteStream content "file '$input'" "$@" > "$output"
-}
-substituteStream ()
-{
- 
-    local var=$1;
-    local description=$2;
-    shift 2;
-    while (( "$#" )); do
-        local replace_mode="$1";
-        case "$1" in 
-            --replace)
-                if ! "$_substituteStream_has_warned_replace_deprecation"; then
-                    echo "substituteStream() in derivation $name: WARNING: '--replace' is deprecated, use --replace-{fail,warn,quiet}. ($description)" 1>&2;
-                    _substituteStream_has_warned_replace_deprecation=true;
-                fi;
-                replace_mode='--replace-warn'
-            ;&
-            --replace-quiet | --replace-warn | --replace-fail)
-                pattern="$2";
-                replacement="$3";
-                shift 3;
-                if ! [[ "${!var}" == *"$pattern"* ]]; then
-                    if [ "$replace_mode" == --replace-warn ]; then
-                        printf "substituteStream() in derivation $name: WARNING: pattern %q doesn't match anything in %s\n" "$pattern" "$description" 1>&2;
-                    else
-                        if [ "$replace_mode" == --replace-fail ]; then
-                            printf "substituteStream() in derivation $name: ERROR: pattern %q doesn't match anything in %s\n" "$pattern" "$description" 1>&2;
-                            return 1;
-                        fi;
-                    fi;
-                fi;
-                eval "$var"'=${'"$var"'//"$pattern"/"$replacement"}'
-            ;;
-            --subst-var)
-                local varName="$2";
-                shift 2;
-                if ! [[ "$varName" =~ ^[a-zA-Z_][a-zA-Z0-9_]*$ ]]; then
-                    echo "substituteStream() in derivation $name: ERROR: substitution variables must be valid Bash names, \"$varName\" isn't." 1>&2;
-                    return 1;
-                fi;
-                if [ -z ${!varName+x} ]; then
-                    echo "substituteStream() in derivation $name: ERROR: variable \$$varName is unset" 1>&2;
-                    return 1;
-                fi;
-                pattern="@$varName@";
-                replacement="${!varName}";
-                eval "$var"'=${'"$var"'//"$pattern"/"$replacement"}'
-            ;;
-            --subst-var-by)
-                pattern="@$2@";
-                replacement="$3";
-                eval "$var"'=${'"$var"'//"$pattern"/"$replacement"}';
-                shift 3
-            ;;
-            *)
-                echo "substituteStream() in derivation $name: ERROR: Invalid command line argument: $1" 1>&2;
-                return 1
-            ;;
-        esac;
+    echo "moving $prefix/sbin/* to $prefix/bin";
+    mkdir -p $prefix/bin;
+    shopt -s dotglob;
+    for i in $prefix/sbin/*;
+    do
+        mv "$i" $prefix/bin;
     done;
-    printf "%s" "${!var}"
+    shopt -u dotglob;
+    rmdir $prefix/sbin;
+    ln -s bin $prefix/sbin
+}
+_allFlags ()
+{
+ 
+    export system pname name version;
+    while IFS='' read -r varName; do
+        nixTalkativeLog "@${varName}@ -> ${!varName}";
+        args+=("--subst-var" "$varName");
+    done < <(awk 'BEGIN { for (v in ENVIRON) if (v ~ /^[a-z][a-zA-Z0-9_]*$/) print v }')
+}
+printPhases ()
+{
+ 
+    definePhases;
+    local phase;
+    for phase in ${phases[*]};
+    do
+        printf '%s\n' "$phase";
+    done
+}
+nixErrorLog ()
+{
+ 
+    _nixLogWithLevel 0 "$*"
 }
 definePhases ()
 {
@@ -2159,84 +1898,24 @@ definePhases ()
         phases="${prePhases[*]:-} unpackPhase patchPhase ${preConfigurePhases[*]:-}             configurePhase ${preBuildPhases[*]:-} buildPhase checkPhase             ${preInstallPhases[*]:-} installPhase ${preFixupPhases[*]:-} fixupPhase installCheckPhase             ${preDistPhases[*]:-} distPhase ${postPhases[*]:-}";
     fi
 }
-_makeSymlinksRelative ()
+nixWarnLog ()
 {
  
-    local prefixes;
-    prefixes=();
-    for output in $(getAllOutputNames);
-    do
-        [ ! -e "${!output}" ] && continue;
-        prefixes+=("${!output}");
-    done;
-    find "${prefixes[@]}" -type l -printf '%H\0%p\0' | xargs -0 -n2 -r -P "$NIX_BUILD_CORES" sh -c '
-      output="$1"
-      link="$2"
-
-      linkTarget=$(readlink "$link")
-
-      # only touch links that point inside the same output tree
-      [[ $linkTarget == "$output"/* ]] || exit 0
-
-      if [ ! -e "$linkTarget" ]; then
-        echo "the symlink $link is broken, it points to $linkTarget (which is missing)"
-      fi
-
-      echo "making symlink relative: $link"
-      ln -snrf "$linkTarget" "$link"
-    ' _
+    _nixLogWithLevel 1 "$*"
 }
-appendToVar ()
+bintoolsWrapper_addLDVars ()
 {
  
-    local -n nameref="$1";
-    local useArray type;
-    if [ -n "$__structuredAttrs" ]; then
-        useArray=true;
-    else
-        useArray=false;
+    local role_post;
+    getHostRoleEnvHook;
+    if [[ -d "$1/lib64" && ! -L "$1/lib64" ]]; then
+        export NIX_LDFLAGS${role_post}+=" -L$1/lib64";
     fi;
-    if type=$(declare -p "$1" 2> /dev/null); then
-        case "${type#* }" in 
-            -A*)
-                echo "appendToVar(): ERROR: trying to use appendToVar on an associative array, use variable+=([\"X\"]=\"Y\") instead." 1>&2;
-                return 1
-            ;;
-            -a*)
-                useArray=true
-            ;;
-            *)
-                useArray=false
-            ;;
-        esac;
-    fi;
-    shift;
-    if $useArray; then
-        nameref=(${nameref+"${nameref[@]}"} "$@");
-    else
-        nameref="${nameref-} $*";
-    fi
-}
-nixTalkativeLog ()
-{
- 
-    _nixLogWithLevel 4 "$*"
-}
-showPhaseHeader ()
-{
- 
-    local phase="$1";
-    echo "Running phase: $phase";
-    if [[ -z ${NIX_LOG_FD-} ]]; then
-        return;
-    fi;
-    printf "@nix { \"action\": \"setPhase\", \"phase\": \"%s\" }\n" "$phase" >&"$NIX_LOG_FD"
-}
-_addRpathPrefix ()
-{
- 
-    if [ "${NIX_NO_SELF_RPATH:-0}" != 1 ]; then
-        export NIX_LDFLAGS="-rpath $1/lib ${NIX_LDFLAGS-}";
+    if [[ -d "$1/lib" ]]; then
+        local -a glob=($1/lib/lib*);
+        if [ "${#glob[*]}" -gt 0 ]; then
+            export NIX_LDFLAGS${role_post}+=" -L$1/lib";
+        fi;
     fi
 }
 _assignFirst ()
@@ -2267,10 +1946,192 @@ _assignFirst ()
     fi;
     return 1
 }
-getTargetRoleEnvHook ()
+runPhase ()
 {
  
-    getRole "$depTargetOffset"
+    local curPhase="$*";
+    if [[ "$curPhase" = unpackPhase && -n "${dontUnpack:-}" ]]; then
+        return;
+    fi;
+    if [[ "$curPhase" = patchPhase && -n "${dontPatch:-}" ]]; then
+        return;
+    fi;
+    if [[ "$curPhase" = configurePhase && -n "${dontConfigure:-}" ]]; then
+        return;
+    fi;
+    if [[ "$curPhase" = buildPhase && -n "${dontBuild:-}" ]]; then
+        return;
+    fi;
+    if [[ "$curPhase" = checkPhase && -z "${doCheck:-}" ]]; then
+        return;
+    fi;
+    if [[ "$curPhase" = installPhase && -n "${dontInstall:-}" ]]; then
+        return;
+    fi;
+    if [[ "$curPhase" = fixupPhase && -n "${dontFixup:-}" ]]; then
+        return;
+    fi;
+    if [[ "$curPhase" = installCheckPhase && -z "${doInstallCheck:-}" ]]; then
+        return;
+    fi;
+    if [[ "$curPhase" = distPhase && -z "${doDist:-}" ]]; then
+        return;
+    fi;
+    showPhaseHeader "$curPhase";
+    dumpVars;
+    local startTime endTime;
+    startTime=$(date +"%s");
+    eval "${!curPhase:-$curPhase}";
+    endTime=$(date +"%s");
+    showPhaseFooter "$curPhase" "$startTime" "$endTime";
+    if [ "$curPhase" = unpackPhase ]; then
+        [ -n "${sourceRoot:-}" ] && chmod +x -- "${sourceRoot}";
+        cd -- "${sourceRoot:-.}";
+    fi
+}
+nixTalkativeLog ()
+{
+ 
+    _nixLogWithLevel 4 "$*"
+}
+dumpVars ()
+{
+ 
+    if [[ "${noDumpEnvVars:-0}" != 1 && -d "$NIX_BUILD_TOP" ]]; then
+        local old_umask;
+        old_umask=$(umask);
+        umask 0077;
+        export 2> /dev/null > "$NIX_BUILD_TOP/env-vars";
+        umask "$old_umask";
+    fi
+}
+activatePackage ()
+{
+ 
+    local pkg="$1";
+    local -r hostOffset="$2";
+    local -r targetOffset="$3";
+    (( hostOffset <= targetOffset )) || exit 1;
+    if [ -f "$pkg" ]; then
+        nixTalkativeLog "sourcing setup hook '$pkg'";
+        source "$pkg";
+    fi;
+    if [[ -z "${strictDeps-}" || "$hostOffset" -le -1 ]]; then
+        addToSearchPath _PATH "$pkg/bin";
+    fi;
+    if (( hostOffset <= -1 )); then
+        addToSearchPath _XDG_DATA_DIRS "$pkg/share";
+    fi;
+    if [[ "$hostOffset" -eq 0 && -d "$pkg/bin" ]]; then
+        addToSearchPath _HOST_PATH "$pkg/bin";
+    fi;
+    if [[ -f "$pkg/nix-support/setup-hook" ]]; then
+        nixTalkativeLog "sourcing setup hook '$pkg/nix-support/setup-hook'";
+        source "$pkg/nix-support/setup-hook";
+    fi
+}
+checkPhase ()
+{
+ 
+    runHook preCheck;
+    if [[ -z "${foundMakefile:-}" ]]; then
+        echo "no Makefile or custom checkPhase, doing nothing";
+        runHook postCheck;
+        return;
+    fi;
+    if [[ -z "${checkTarget:-}" ]]; then
+        if make -n ${makefile:+-f $makefile} check > /dev/null 2>&1; then
+            checkTarget="check";
+        else
+            if make -n ${makefile:+-f $makefile} test > /dev/null 2>&1; then
+                checkTarget="test";
+            fi;
+        fi;
+    fi;
+    if [[ -z "${checkTarget:-}" ]]; then
+        echo "no check/test target in ${makefile:-Makefile}, doing nothing";
+    else
+        local flagsArray=(${enableParallelChecking:+-j${NIX_BUILD_CORES}} SHELL="$SHELL");
+        concatTo flagsArray makeFlags makeFlagsArray checkFlags=VERBOSE=y checkFlagsArray checkTarget;
+        echoCmd 'check flags' "${flagsArray[@]}";
+        make ${makefile:+-f $makefile} "${flagsArray[@]}";
+        unset flagsArray;
+    fi;
+    runHook postCheck
+}
+cmakeConfigurePhase ()
+{
+ 
+    runHook preConfigure;
+    : ${cmakeBuildDir:=build};
+    export CTEST_OUTPUT_ON_FAILURE=1;
+    if [ -n "${enableParallelChecking-1}" ]; then
+        export CTEST_PARALLEL_LEVEL=$NIX_BUILD_CORES;
+    fi;
+    if [ -z "${dontUseCmakeBuildDir-}" ]; then
+        mkdir -p "$cmakeBuildDir";
+        cd "$cmakeBuildDir";
+        : ${cmakeDir:=..};
+    else
+        : ${cmakeDir:=.};
+    fi;
+    if [ -z "${dontAddPrefix-}" ]; then
+        prependToVar cmakeFlags "-DCMAKE_INSTALL_PREFIX=$prefix";
+    fi;
+    prependToVar cmakeFlags "-DCMAKE_CXX_COMPILER=$CXX";
+    prependToVar cmakeFlags "-DCMAKE_C_COMPILER=$CC";
+    prependToVar cmakeFlags "-DCMAKE_AR=$(command -v $AR)";
+    prependToVar cmakeFlags "-DCMAKE_RANLIB=$(command -v $RANLIB)";
+    prependToVar cmakeFlags "-DCMAKE_STRIP=$(command -v $STRIP)";
+    prependToVar cmakeFlags "-DCMAKE_INSTALL_NAME_DIR=${!outputLib}/lib";
+    if [[ -z "$shareDocName" ]]; then
+        local cmakeLists="${cmakeDir}/CMakeLists.txt";
+        if [[ -f "$cmakeLists" ]]; then
+            local shareDocName="$(grep --only-matching --perl-regexp --ignore-case '\bproject\s*\(\s*"?\K([^[:space:]")]+)' < "$cmakeLists" | head -n1)";
+        fi;
+        if [[ -z "$shareDocName" ]] || echo "$shareDocName" | grep -q '[^a-zA-Z0-9_+-]'; then
+            if [[ -n "${pname-}" ]]; then
+                shareDocName="$pname";
+            else
+                shareDocName="$(echo "$name" | sed 's/-[^a-zA-Z].*//')";
+            fi;
+        fi;
+    fi;
+    prependToVar cmakeFlags "-DCMAKE_INSTALL_BINDIR=${!outputBin}/bin";
+    prependToVar cmakeFlags "-DCMAKE_INSTALL_SBINDIR=${!outputBin}/sbin";
+    prependToVar cmakeFlags "-DCMAKE_INSTALL_INCLUDEDIR=${!outputInclude}/include";
+    prependToVar cmakeFlags "-DCMAKE_INSTALL_MANDIR=${!outputMan}/share/man";
+    prependToVar cmakeFlags "-DCMAKE_INSTALL_INFODIR=${!outputInfo}/share/info";
+    prependToVar cmakeFlags "-DCMAKE_INSTALL_DOCDIR=${!outputDoc}/share/doc/${shareDocName}";
+    prependToVar cmakeFlags "-DCMAKE_INSTALL_LIBDIR=${!outputLib}/lib";
+    prependToVar cmakeFlags "-DCMAKE_INSTALL_LIBEXECDIR=${!outputLib}/libexec";
+    prependToVar cmakeFlags "-DCMAKE_INSTALL_LOCALEDIR=${!outputLib}/share/locale";
+    if [ -z "${doCheck-}" ]; then
+        prependToVar cmakeFlags "-DBUILD_TESTING=OFF";
+    fi;
+    prependToVar cmakeFlags "-DCMAKE_BUILD_TYPE=${cmakeBuildType:-Release}";
+    prependToVar cmakeFlags "-DCMAKE_EXPORT_NO_PACKAGE_REGISTRY=ON";
+    prependToVar cmakeFlags "-DCMAKE_FIND_USE_PACKAGE_REGISTRY=OFF";
+    prependToVar cmakeFlags "-DCMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY=OFF";
+    if [ "${buildPhase-}" = ninjaBuildPhase ]; then
+        prependToVar cmakeFlags "-GNinja";
+    fi;
+    local flagsArray=();
+    concatTo flagsArray cmakeFlags cmakeFlagsArray;
+    echoCmd 'cmake flags' "${flagsArray[@]}";
+    cmake "$cmakeDir" "${flagsArray[@]}";
+    if ! [[ -v enableParallelBuilding ]]; then
+        enableParallelBuilding=1;
+        echo "cmake: enabled parallel building";
+    fi;
+    if [[ "$enableParallelBuilding" -ne 0 ]]; then
+        export CMAKE_BUILD_PARALLEL_LEVEL=$NIX_BUILD_CORES;
+    fi;
+    if ! [[ -v enableParallelInstalling ]]; then
+        enableParallelInstalling=1;
+        echo "cmake: enabled parallel installing";
+    fi;
+    runHook postConfigure
 }
 configurePhase ()
 {
@@ -2326,6 +2187,142 @@ configurePhase ()
     fi;
     runHook postConfigure
 }
+getTargetRoleWrapper ()
+{
+ 
+    case $targetOffset in 
+        -1)
+            export NIX_BINTOOLS_WRAPPER_TARGET_BUILD_x86_64_unknown_linux_gnu=1
+        ;;
+        0)
+            export NIX_BINTOOLS_WRAPPER_TARGET_HOST_x86_64_unknown_linux_gnu=1
+        ;;
+        1)
+            export NIX_BINTOOLS_WRAPPER_TARGET_TARGET_x86_64_unknown_linux_gnu=1
+        ;;
+        *)
+            echo "binutils-wrapper-2.46: used as improper sort of dependency" 1>&2;
+            return 1
+        ;;
+    esac
+}
+isMachO ()
+{
+ 
+    local fn="$1";
+    local fd;
+    local magic;
+    exec {fd}< "$fn";
+    LANG=C read -r -n 4 -u "$fd" magic;
+    exec {fd}>&-;
+    if [[ "$magic" = $(echo -ne "\xfe\xed\xfa\xcf") || "$magic" = $(echo -ne "\xcf\xfa\xed\xfe") ]]; then
+        return 0;
+    else
+        if [[ "$magic" = $(echo -ne "\xfe\xed\xfa\xce") || "$magic" = $(echo -ne "\xce\xfa\xed\xfe") ]]; then
+            return 0;
+        else
+            if [[ "$magic" = $(echo -ne "\xca\xfe\xba\xbe") || "$magic" = $(echo -ne "\xbe\xba\xfe\xca") ]]; then
+                return 0;
+            else
+                return 1;
+            fi;
+        fi;
+    fi
+}
+noBrokenSymlinks ()
+{
+ 
+    local -r output="${1:?}";
+    local path;
+    local pathParent;
+    local symlinkTarget;
+    local -i numDanglingSymlinks=0;
+    local -i numReflexiveSymlinks=0;
+    local -i numUnreadableSymlinks=0;
+    if [[ ! -e $output ]]; then
+        nixWarnLog "skipping non-existent output $output";
+        return 0;
+    fi;
+    nixInfoLog "running on $output";
+    while IFS= read -r -d '' path; do
+        pathParent="$(dirname "$path")";
+        if ! symlinkTarget="$(readlink "$path")"; then
+            nixErrorLog "the symlink $path is unreadable";
+            numUnreadableSymlinks+=1;
+            continue;
+        fi;
+        if [[ $symlinkTarget == /* ]]; then
+            nixInfoLog "symlink $path points to absolute target $symlinkTarget";
+        else
+            nixInfoLog "symlink $path points to relative target $symlinkTarget";
+            symlinkTarget="$(realpath --no-symlinks --canonicalize-missing "$pathParent/$symlinkTarget")";
+        fi;
+        if [[ $symlinkTarget = "$TMPDIR"/* ]]; then
+            nixErrorLog "the symlink $path points to $TMPDIR directory: $symlinkTarget";
+            numDanglingSymlinks+=1;
+            continue;
+        fi;
+        if [[ $symlinkTarget != "$NIX_STORE"/* ]]; then
+            nixInfoLog "symlink $path points outside the Nix store; ignoring";
+            continue;
+        fi;
+        if [[ $path == "$symlinkTarget" ]]; then
+            nixErrorLog "the symlink $path is reflexive";
+            numReflexiveSymlinks+=1;
+        else
+            if [[ ! -e $symlinkTarget ]]; then
+                nixErrorLog "the symlink $path points to a missing target: $symlinkTarget";
+                numDanglingSymlinks+=1;
+            else
+                nixDebugLog "the symlink $path is irreflexive and points to a target which exists";
+            fi;
+        fi;
+    done < <(find "$output" -type l -print0);
+    if ((numDanglingSymlinks > 0 || numReflexiveSymlinks > 0 || numUnreadableSymlinks > 0)); then
+        nixErrorLog "found $numDanglingSymlinks dangling symlinks, $numReflexiveSymlinks reflexive symlinks and $numUnreadableSymlinks unreadable symlinks";
+        exit 1;
+    fi;
+    return 0
+}
+noBrokenSymlinksInAllOutputs ()
+{
+ 
+    if [[ -z ${dontCheckForBrokenSymlinks-} ]]; then
+        for output in $(getAllOutputNames);
+        do
+            noBrokenSymlinks "${!output}";
+        done;
+    fi
+}
+addCMakeParams ()
+{
+ 
+    addToSearchPath NIXPKGS_CMAKE_PREFIX_PATH $1
+}
+_multioutDevs ()
+{
+ 
+    if [ "$(getAllOutputNames)" = "out" ] || [ -z "${moveToDev-1}" ]; then
+        return;
+    fi;
+    moveToOutput include "${!outputInclude}";
+    moveToOutput lib/pkgconfig "${!outputDev}";
+    moveToOutput share/pkgconfig "${!outputDev}";
+    moveToOutput lib/cmake "${!outputDev}";
+    moveToOutput share/aclocal "${!outputDev}";
+    for f in "${!outputDev}"/{lib,share}/pkgconfig/*.pc;
+    do
+        echo "Patching '$f' includedir to output ${!outputInclude}";
+        sed -i "/^includedir=/s,=\${prefix},=${!outputInclude}," "$f";
+    done
+}
+_addRpathPrefix ()
+{
+ 
+    if [ "${NIX_NO_SELF_RPATH:-0}" != 1 ]; then
+        export NIX_LDFLAGS="-rpath $1/lib ${NIX_LDFLAGS-}";
+    fi
+}
 ccWrapper_addCVars ()
 {
  
@@ -2345,67 +2342,70 @@ ccWrapper_addCVars ()
         export NIX_CFLAGS_COMPILE${role_post}+=" -fmacro-prefix-map=$1=$scrubbed";
     fi
 }
-nixErrorLog ()
+_defaultUnpack ()
 {
  
-    _nixLogWithLevel 0 "$*"
-}
-nixNoticeLog ()
-{
- 
-    _nixLogWithLevel 2 "$*"
-}
-fixupPhase ()
-{
- 
-    local output;
-    for output in $(getAllOutputNames);
-    do
-        if [ -e "${!output}" ]; then
-            chmod -R u+w,u-s,g-s "${!output}";
+    local fn="$1";
+    local destination;
+    if [ -d "$fn" ]; then
+        destination="$(stripHash "$fn")";
+        if [ -e "$destination" ]; then
+            echo "Cannot copy $fn to $destination: destination already exists!";
+            echo "Did you specify two \"srcs\" with the same \"name\"?";
+            return 1;
         fi;
-    done;
-    runHook preFixup;
-    local output;
-    for output in $(getAllOutputNames);
-    do
-        prefix="${!output}" runHook fixupOutput;
-    done;
-    recordPropagatedDependencies;
-    if [ -n "${setupHook:-}" ]; then
-        mkdir -p "${!outputDev}/nix-support";
-        substituteAll "$setupHook" "${!outputDev}/nix-support/setup-hook";
-    fi;
-    if [ -n "${setupHooks:-}" ]; then
-        mkdir -p "${!outputDev}/nix-support";
-        local hook;
-        for hook in ${setupHooks[@]};
-        do
-            local content;
-            consumeEntire content < "$hook";
-            substituteAllStream content "file '$hook'" >> "${!outputDev}/nix-support/setup-hook";
-            unset -v content;
-        done;
-        unset -v hook;
-    fi;
-    if [ -n "${propagatedUserEnvPkgs[*]:-}" ]; then
-        mkdir -p "${!outputBin}/nix-support";
-        printWords "${propagatedUserEnvPkgs[@]}" > "${!outputBin}/nix-support/propagated-user-env-packages";
-    fi;
-    runHook postFixup
+        cp -r --preserve=timestamps --reflink=auto -- "$fn" "$destination";
+    else
+        case "$fn" in 
+            *.tar.xz | *.tar.lzma | *.txz)
+                ( XZ_OPT="--threads=$NIX_BUILD_CORES" xz -d < "$fn";
+                true ) | tar xf - --mode=+w --warning=no-timestamp
+            ;;
+            *.tar | *.tar.* | *.tgz | *.tbz2 | *.tbz)
+                tar xf "$fn" --mode=+w --warning=no-timestamp
+            ;;
+            *)
+                return 1
+            ;;
+        esac;
+    fi
 }
-addToSearchPath ()
+consumeEntire ()
 {
  
-    addToSearchPathWithCustomDelimiter ":" "$@"
+    if IFS='' read -r -d '' "$1"; then
+        echo "consumeEntire(): ERROR: Input null bytes, won't process" 1>&2;
+        return 1;
+    fi
 }
-echoCmd ()
+runHook ()
 {
  
-    printf "%s:" "$1";
+    local hookName="$1";
     shift;
-    printf ' %q' "$@";
-    echo
+    local hooksSlice="${hookName%Hook}Hooks[@]";
+    local hook;
+    for hook in "_callImplicitHook 0 $hookName" ${!hooksSlice+"${!hooksSlice}"};
+    do
+        _logHook "$hookName" "$hook" "$@";
+        _eval "$hook" "$@";
+    done;
+    return 0
+}
+isScript ()
+{
+ 
+    local fn="$1";
+    local fd;
+    local magic;
+    exec {fd}< "$fn";
+    LANG=C read -r -n 2 -u "$fd" magic;
+    exec {fd}>&-;
+    if [[ "$magic" =~ \#! ]]; then
+        return 0;
+    else
+        return 1;
+    fi
 }
 PATH="$PATH${nix_saved_PATH:+:$nix_saved_PATH}"
 XDG_DATA_DIRS="$XDG_DATA_DIRS${nix_saved_XDG_DATA_DIRS:+:$nix_saved_XDG_DATA_DIRS}"
